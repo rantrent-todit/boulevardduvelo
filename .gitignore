@@ -22,3 +22,13 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# IDE & AI Assistant metadata
+.agents/
+.claude/
+.windsurf/
+.vscode/
+skills-lock.json
+plan.md
+prd.md
+
