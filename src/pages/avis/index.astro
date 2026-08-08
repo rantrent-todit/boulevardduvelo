@@ -1,0 +1,36 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+import CarteApercu from '../../components/CarteApercu.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+
+const allProduits = await getCollection('produits');
+
+const breadcrumbItems = [
+	{ label: "Accueil", href: "/" },
+	{ label: "Avis" }
+];
+---
+
+<Layout title="Tous nos avis sur les vélos électriques — boulevardduvelo.fr">
+	<div class="container mx-auto px-4 py-8">
+		<Breadcrumb items={breadcrumbItems} />
+		
+		<h1 class="text-4xl font-bold mb-4">Tous nos avis produits</h1>
+		<p class="text-slate-600 mb-12 max-w-2xl">
+			Consultez nos tests complets et découvrez les points forts et points faibles de chaque modèle de vélo électrique.
+		</p>
+
+		<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+			{allProduits.map(produit => (
+				<CarteApercu 
+					slug={produit.id}
+					titre={produit.data.titre}
+					description={produit.data.description_courte}
+					image={produit.data.image_url}
+					categories={produit.data.categories}
+				/>
+			))}
+		</div>
+	</div>
+</Layout>

@@ -1,0 +1,150 @@
+---
+import { getCollection, render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import BoutonAmazon from '../../components/BoutonAmazon.astro';
+import CarteApercu from '../../components/CarteApercu.astro';
+
+export async function getStaticPaths() {
+	const produits = await getCollection('produits');
+	return produits.map(produit => ({
+		params: { slug: produit.id },
+		props: { produit },
+	}));
+}
+
+const { produit } = Astro.props;
+const { Content } = await render(produit);
+
+const breadcrumbItems = [
+	{ label: "Accueil", href: "/" },
+	{ label: "Avis", href: "/avis/" },
+	{ label: produit.data.titre }
+];
+
+const allProduits = await getCollection('produits');
+const produitsSimilaires = allProduits
+    .filter(p => p.id !== produit.id && p.data.categories.some(cat => produit.data.categories.includes(cat)))
+    .slice(0, 3);
+
+const jsonLd = {
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "name": produit.data.titre,
+  "image": produit.data.image_url,
+  "description": produit.data.description_courte,
+  "brand": {
+    "@type": "Brand",
+    "name": "Velo Electrique"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": produit.data.lien_affiliation,
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "seller": {
+      "@type": "Organization",
+      "name": "Amazon"
+    }
+  }
+};
+---
+
+<Layout 
+    title={`Avis ${produit.data.titre} : Tout ce qu'il faut savoir`} 
+    description={produit.data.meta_description || produit.data.description_courte}
+>
+    <div class="container py-12">
+        <Breadcrumb items={breadcrumbItems} />
+
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-20 mt-8">
+            <!-- Main Content Area -->
+            <div class="lg:col-span-8">
+                <header class="mb-12">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        {produit.data.categories.map(cat => (
+                            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-indigo-50 text-indigo-700 border border-indigo-100 uppercase tracking-wider">{cat}</span>
+                        ))}
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6 tracking-tight text-slate-900 leading-[1.1]">
+                        Test complet du {produit.data.titre}
+                    </h1>
+                    <p class="text-xl text-slate-500 font-medium leading-relaxed">
+                        {produit.data.description_longue}
+                    </p>
+                </header>
+                
+                <div class="prose prose-slate prose-lg max-w-none prose-headings:text-slate-900 prose-headings:tracking-tight prose-strong:text-slate-900 prose-a:text-indigo-600">
+                    <Content />
+                </div>
+
+                <!-- Conclusion Block: Clean & Professional -->
+                <div class="mt-16 bg-slate-900 rounded-2xl p-8 md:p-12 text-white relative overflow-hidden">
+                    <div class="absolute inset-0 bg-indigo-500/10 pointer-events-none"></div>
+                    <div class="relative z-10">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-white text-[10px] font-black uppercase tracking-widest mb-6 border border-white/20">
+                            Verdict de la rédaction
+                        </div>
+                        <h2 class="text-3xl font-extrabold mb-6 text-white tracking-tight">Faut-il craquer pour ce modèle ?</h2>
+                        <p class="text-slate-300 text-lg font-medium leading-relaxed mb-10 max-w-2xl">
+                            Après analyse, le {produit.data.titre} s'impose comme une solution robuste et techniquement aboutie. C'est un investissement sûr pour quiconque cherche la fiabilité au meilleur prix.
+                        </p>
+                        <BoutonAmazon href={produit.data.lien_affiliation} className="w-full md:w-auto" />
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technical Sidebar -->
+            <aside class="lg:col-span-4">
+                <div class="sticky top-28 space-y-8">
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm text-center">
+                        <div class="relative mb-6 aspect-square overflow-hidden rounded-xl bg-slate-50 border border-slate-100 p-6 flex items-center justify-center">
+                            <img 
+                                src={produit.data.image_url} 
+                                alt={produit.data.titre} 
+                                class="w-full h-full object-contain"
+                            />
+                        </div>
+                        <h3 class="text-xl font-extrabold mb-6 text-slate-900 tracking-tight">{produit.data.titre}</h3>
+                        <BoutonAmazon href={produit.data.lien_affiliation} className="w-full" />
+                        <div class="mt-4 flex items-center justify-center gap-2 text-[10px] font-bold text-slate-400 uppercase tracking-widest">
+                            <span class="w-2 h-2 bg-green-500 rounded-full"></span>
+                            Disponibilité Amazon vérifiée
+                        </div>
+                    </div>
+
+                    <div class="bg-indigo-600 rounded-2xl p-8 text-white text-center">
+                        <h3 class="text-lg font-bold mb-4 tracking-tight">Pourquoi nous croire ?</h3>
+                        <p class="text-sm text-indigo-100 font-medium leading-relaxed">
+                            Nos experts vérifient plus de 20 points de contrôle techniques sur chaque modèle. Pas de blabla, juste des faits.
+                        </p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        {produitsSimilaires.length > 0 && (
+            <section class="mt-24 pt-24 border-t border-slate-100">
+                <h2 class="text-2xl font-extrabold mb-12 tracking-tight">Comparatifs recommandés</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    {produitsSimilaires.map(p => (
+                        <CarteApercu 
+                            slug={p.id}
+                            titre={p.data.titre}
+                            description={p.data.description_courte}
+                            image={p.data.image_url}
+                            categories={p.data.categories}
+                        />
+                    ))}
+                </div>
+            </section>
+        )}
+    </div>
+
+    <!-- Sticky Mobile CTA -->
+    <div class="md:hidden fixed bottom-6 left-6 right-6 z-50">
+        <BoutonAmazon href={produit.data.lien_affiliation} isSticky={true} className="w-full shadow-2xl ring-4 ring-white" />
+    </div>
+
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+</Layout>

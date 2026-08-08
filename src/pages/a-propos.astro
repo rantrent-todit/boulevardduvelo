@@ -1,0 +1,46 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+
+const breadcrumbItems = [
+	{ label: "Accueil", href: "/" },
+	{ label: "À propos" }
+];
+---
+
+<Layout title="À propos — boulevardduvelo.fr" description="Découvrez l'histoire de boulevardduvelo.fr et notre engagement pour vous aider à choisir le meilleur vélo électrique.">
+	<div class="container mx-auto px-4 py-8">
+		<Breadcrumb items={breadcrumbItems} />
+		
+        <div class="max-w-3xl mx-auto py-12">
+            <h1 class="text-4xl font-bold mb-8">Notre Histoire & Engagement</h1>
+            
+            <div class="prose lg:prose-lg prose-slate">
+                <p>
+                    Bienvenue sur <strong>boulevardduvelo.fr</strong>, votre guide spécialisé dans la mobilité électrique urbaine et de loisir.
+                </p>
+                <p>
+                    Passionnés de cyclisme et convaincus que le vélo électrique est la solution de transport la plus écologique et efficace pour nos villes, nous avons créé ce site pour simplifier votre choix.
+                </p>
+
+                <h2>Pourquoi boulevardduvelo.fr ?</h2>
+                <p>
+                    Le marché du vélo à assistance électrique (VAE) explose, et il est parfois difficile de s'y retrouver entre les différentes marques, technologies de moteurs et capacités de batteries. Notre mission est de décortiquer les fiches techniques et de synthétiser les avis utilisateurs pour vous proposer des comparatifs clairs et impartiaux.
+                </p>
+
+                <h2>Notre modèle économique</h2>
+                <p>
+                    Pour maintenir ce site gratuit et produire des contenus de qualité, nous utilisons l'affiliation. Lorsque vous cliquez sur un bouton "Vérifiez le prix sur Amazon" et que vous effectuez un achat, nous percevons une petite commission sans aucun surcoût pour vous.
+                </p>
+                <p>
+                    Cette transparence est au cœur de notre démarche E-E-A-T (Expertise, Expérience, Autorité, Fiabilité) demandée par Google pour garantir un contenu utile et honnête.
+                </p>
+
+                <h2>Nous contacter</h2>
+                <p>
+                    Une question ? Un modèle que vous aimeriez voir analysé ? N'hésitez pas à nous suivre dans nos aventures cyclistes.
+                </p>
+            </div>
+        </div>
+	</div>
+</Layout>

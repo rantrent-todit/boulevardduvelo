@@ -1,0 +1,115 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+import CarteApercu from '../components/CarteApercu.astro';
+import { slugify } from '../utils/slugify';
+
+const allProduits = await getCollection('produits');
+const recentProduits = allProduits.slice(0, 6);
+
+// Extract unique categories
+const categories = [...new Set(allProduits.flatMap(p => p.data.categories))];
+---
+
+<Layout>
+	<!-- Hero Section: Clean & SaaS Style -->
+	<section class="relative bg-white pt-24 pb-32 overflow-hidden">
+        <!-- Subtle grid background -->
+        <div class="absolute inset-0 z-0 pointer-events-none opacity-[0.03]" style="background-image: linear-gradient(#000 1px, transparent 1px), linear-gradient(90deg, #000 1px, transparent 1px); background-size: 40px 40px;"></div>
+        
+		<div class="container relative z-10 text-center">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold border border-indigo-100 mb-8 animate-fade-in">
+                <span class="flex h-2 w-2 rounded-full bg-indigo-600"></span>
+                Guide d'achat 2026
+            </div>
+            
+			<h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight text-slate-900 max-w-4xl mx-auto leading-[1.1]">
+				Le vélo électrique, <span class="text-indigo-600">analysé avec précision.</span>
+			</h1>
+			<p class="text-xl text-slate-500 mb-12 max-w-2xl mx-auto leading-relaxed">
+				Fini les doutes. Nous décortiquons les caractéristiques techniques des meilleurs vélos électriques pour vous aider à faire le bon choix.
+			</p>
+			<div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+				<a href="/avis/" class="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-4 px-10 rounded-xl transition-all shadow-lg shadow-indigo-200 active:scale-95">
+					Explorer les tests
+				</a>
+				<a href="/guide-achat/" class="w-full sm:w-auto bg-white hover:bg-slate-50 text-slate-900 font-bold py-4 px-10 rounded-xl border border-slate-200 transition-all active:scale-95">
+					Guide complet
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<!-- Recent Products -->
+	<section class="py-24 bg-slate-50/50">
+		<div class="container">
+			<div class="flex flex-col md:flex-row justify-between items-end gap-6 mb-16">
+				<div class="max-w-xl">
+					<h2 class="text-3xl md:text-4xl font-extrabold mb-4 tracking-tight">Nos dernières analyses</h2>
+					<p class="text-slate-500 text-lg leading-relaxed">Découvrez les modèles que nos experts ont testés récemment.</p>
+				</div>
+				<a href="/avis/" class="text-indigo-600 font-bold hover:text-indigo-700 flex items-center gap-2 transition-colors">
+					Tout voir 
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+                    </svg>
+				</a>
+			</div>
+
+			<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
+				{recentProduits.map(produit => (
+					<CarteApercu 
+						slug={produit.id}
+						titre={produit.data.titre}
+						description={produit.data.description_courte}
+						image={produit.data.image_url}
+						categories={produit.data.categories}
+					/>
+				))}
+			</div>
+		</div>
+	</section>
+
+	<!-- Categories -->
+	<section class="py-24 bg-white">
+		<div class="container">
+            <div class="max-w-2xl mx-auto text-center mb-16">
+			    <h2 class="text-3xl font-extrabold mb-4 tracking-tight">Recherche par usage</h2>
+                <p class="text-slate-500">Choisissez votre terrain de jeu pour voir notre sélection dédiée.</p>
+            </div>
+			<div class="flex flex-wrap justify-center gap-3">
+				{categories.map(cat => (
+					<a 
+						href={`/comparatifs/${slugify(cat)}/`} 
+						class="bg-white border border-slate-200 hover:border-indigo-600 hover:text-indigo-600 px-6 py-3 rounded-xl font-bold transition-all shadow-sm hover:shadow-md active:scale-95"
+					>
+						{cat}
+					</a>
+				))}
+			</div>
+		</div>
+	</section>
+
+    <!-- Expertise Section: Minimal Cards -->
+    <section class="py-24 border-t border-slate-100">
+        <div class="container">
+            <div class="grid md:grid-cols-3 gap-12 lg:gap-20">
+                { [
+                    { title: "Indépendance totale", desc: "Nous ne recevons aucune commission des marques. Seule la qualité des produits guide nos tests.", icon: "M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" },
+                    { title: "Analyses certifiées", desc: "Chaque fiche technique est vérifiée point par point pour vous garantir une information fiable.", icon: "M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" },
+                    { title: "Transparence", desc: "Notre modèle d'affiliation nous permet de rester gratuit sans compromettre notre impartialité.", icon: "M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" }
+                ].map(item => (
+                    <div class="flex flex-col">
+                        <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d={item.icon} />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">{item.title}</h3>
+                        <p class="text-slate-500 leading-relaxed font-medium">{item.desc}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+</Layout>

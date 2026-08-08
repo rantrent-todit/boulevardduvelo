@@ -1,0 +1,118 @@
+---
+import '../styles/global.css';
+
+interface Props {
+	title?: string;
+	description?: string;
+	image?: string;
+	canonicalURL?: URL;
+}
+
+const {
+	title = "Boulevard du Vélo - Le guide du vélo électrique",
+	description = "Retrouvez les meilleurs avis et comparatifs sur les vélos électriques pour la ville et le tout-terrain.",
+	image = "/og-image.jpg",
+	canonicalURL = new URL(Astro.url.pathname, Astro.site),
+} = Astro.props;
+
+const siteName = "boulevardduvelo.fr";
+---
+
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+
+		<!-- SEO -->
+		<title>{title}</title>
+		<meta name="description" content={description} />
+		<link rel="canonical" href={canonicalURL} />
+
+		<!-- Open Graph / Facebook -->
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content={canonicalURL} />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:image" content={new URL(image, Astro.url)} />
+
+		<!-- Twitter -->
+		<meta property="twitter:card" content="summary_large_image" />
+		<meta property="twitter:url" content={canonicalURL} />
+		<meta property="twitter:title" content={title} />
+		<meta property="twitter:description" content={description} />
+		<meta property="twitter:image" content={new URL(image, Astro.url)} />
+	</head>
+	<body class="flex flex-col min-h-screen bg-white">
+		<header class="bg-white/80 backdrop-blur-md border-b border-slate-100 sticky top-0 z-50">
+			<div class="container py-4 flex justify-between items-center">
+				<a href="/" class="text-xl font-bold text-slate-900 tracking-tight flex items-center gap-2 group">
+                    <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center transition-transform group-hover:scale-105">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <span>Boulevard<span class="text-indigo-600">duVélo</span></span>
+                </a>
+				<nav class="hidden md:flex items-center space-x-8">
+					{[
+                        { label: 'Accueil', href: '/' },
+                        { label: 'Avis', href: '/avis/' },
+                        { label: 'Comparatifs', href: '/comparatifs/' },
+                        { label: 'Guide', href: '/guide-achat/' }
+                    ].map(link => (
+                        <a href={link.href} class="text-sm font-semibold text-slate-500 hover:text-indigo-600 transition-colors">
+                            {link.label}
+                        </a>
+                    ))}
+				</nav>
+                <div class="md:hidden">
+                    <button class="text-slate-900">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+			</div>
+		</header>
+
+		<main class="flex-grow">
+			<slot />
+		</main>
+
+		<footer class="bg-slate-50 border-t border-slate-100 py-20 mt-20">
+			<div class="container">
+                <div class="grid md:grid-cols-4 gap-12 mb-16">
+                    <div class="md:col-span-2">
+                        <a href="/" class="text-xl font-bold tracking-tight mb-6 block text-slate-900">Boulevard<span class="text-indigo-600">duVélo</span></a>
+                        <p class="text-slate-500 font-medium leading-relaxed max-w-sm">Le guide de référence pour choisir votre futur vélo électrique. Analyses objectives et données techniques certifiées.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-900 mb-6">Plateforme</h4>
+                        <nav class="flex flex-col gap-4 text-sm font-semibold">
+                            <a href="/avis/" class="text-slate-500 hover:text-indigo-600 transition-colors">Derniers avis</a>
+                            <a href="/comparatifs/" class="text-slate-500 hover:text-indigo-600 transition-colors">Comparatifs</a>
+                            <a href="/guide-achat/" class="text-slate-500 hover:text-indigo-600 transition-colors">Guide d'achat</a>
+                        </nav>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-900 mb-6">Légal</h4>
+                        <nav class="flex flex-col gap-4 text-sm font-semibold">
+                            <a href="/a-propos/" class="text-slate-500 hover:text-indigo-600 transition-colors">À propos</a>
+                            <a href="/mentions-legales/" class="text-slate-500 hover:text-indigo-600 transition-colors">Mentions légales</a>
+                        </nav>
+                    </div>
+                </div>
+
+                <div class="pt-8 border-t border-slate-200/60 flex flex-col md:flex-row justify-between items-center gap-6">
+                    <p class="text-xs font-semibold text-slate-400">© {new Date().getFullYear()} {siteName}. Propriété de Boulevard du Vélo.</p>
+                    <div class="text-[10px] font-bold text-slate-400 uppercase tracking-widest text-center md:text-right max-w-md">
+                        <p>Partenaire Amazon : nous réalisons un bénéfice sur les achats remplissant les conditions requises.</p>
+                    </div>
+                </div>
+			</div>
+		</footer>
+	</body>
+</html>

@@ -1,0 +1,38 @@
+---
+interface Props {
+	items: { label: string; href?: string }[];
+}
+
+const { items } = Astro.props;
+
+const jsonLd = {
+	"@context": "https://schema.org",
+	"@type": "BreadcrumbList",
+	"itemListElement": items.map((item, index) => ({
+		"@type": "ListItem",
+		"position": index + 1,
+		"name": item.label,
+		"item": item.href ? new URL(item.href, Astro.site).toString() : undefined
+	}))
+};
+---
+
+<nav aria-label="Breadcrumb" class="my-6">
+	<ol class="flex flex-wrap items-center text-sm text-slate-500 gap-2">
+		{items.map((item, index) => (
+			<li class="flex items-center">
+				{index > 0 && <span class="mx-2 text-slate-300">/</span>}
+				{item.href ? (
+					<a href={item.href} class="hover:text-blue-600 transition-colors whitespace-nowrap overflow-hidden text-ellipsis max-w-[150px] md:max-w-none">
+						{item.label}
+					</a>
+				) : (
+					<span class="font-medium text-slate-900 whitespace-nowrap overflow-hidden text-ellipsis max-w-[200px] md:max-w-none" aria-current="page">
+						{item.label}
+					</span>
+				)}
+			</li>
+		))}
+	</ol>
+	<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+</nav>

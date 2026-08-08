@@ -1,0 +1,51 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+
+const breadcrumbItems = [
+	{ label: "Accueil", href: "/" },
+	{ label: "Guide d'achat" }
+];
+---
+
+<Layout title="Guide d'achat Vélo Électrique : Comment bien choisir ? — boulevardduvelo.fr" description="Toutes les clés pour choisir votre vélo électrique : moteur, batterie, autonomie, types d'usage. Nos experts vous guident.">
+	<div class="container mx-auto px-4 py-8">
+		<Breadcrumb items={breadcrumbItems} />
+		
+        <div class="max-w-4xl mx-auto py-12">
+            <h1 class="text-4xl font-bold mb-8">Comment bien choisir son vélo électrique ?</h1>
+            
+            <div class="prose lg:prose-lg prose-slate">
+                <p class="lead">Passer au vélo à assistance électrique (VAE) est une décision qui change la vie. Pour vos trajets domicile-travail ou pour vos sorties sportives, voici les critères essentiels à prendre en compte.</p>
+                
+                <h2>1. Quel type d'usage pour votre vélo ?</h2>
+                <p>C'est la première question à se poser. Votre choix ne sera pas le même pour faire 5 km en ville que pour gravir des cols de montagne.</p>
+                <ul>
+                    <li><strong>VAE Urbain :</strong> Conçu pour le confort, avec un cadre ouvert (col de cygne), garde-boues et porte-bagages.</li>
+                    <li><strong>VTT Électrique (VTTAE) :</strong> Pour les chemins accidentés, avec des suspensions performantes et un moteur puissant.</li>
+                    <li><strong>VTC Électrique :</strong> Polyvalent, il est à l'aise aussi bien en ville que sur les chemins de campagne.</li>
+                    <li><strong>Vélo Pliant Électrique :</strong> Idéal pour l'intermodalité (train + vélo) ou si vous manquez de place de stockage.</li>
+                </ul>
+
+                <h2>2. Moteur et Couple : Le cœur du vélo</h2>
+                <p>La puissance d'un VAE est limitée à 250W par la loi. La différence se fait sur le couple moteur (exprimé en Nm) :</p>
+                <ul>
+                    <li><strong>40 à 50 Nm :</strong> Parfait pour le plat et les petites pentes en ville.</li>
+                    <li><strong>60 à 70 Nm :</strong> Pour les villes vallonnées ou les randonnées sportives.</li>
+                    <li><strong>80 Nm et plus :</strong> Pour le VTT de montagne et les montées très raides.</li>
+                </ul>
+
+                <h2>3. La Batterie et l'Autonomie</h2>
+                <p>La capacité d'une batterie s'exprime en Wh (Watt-heures). Plus ce chiffre est élevé, plus vous pourrez rouler longtemps.</p>
+                <ul>
+                    <li><strong>400 Wh :</strong> Environ 40-60 km d'autonomie.</li>
+                    <li><strong>500 Wh :</strong> Le standard actuel pour 60-80 km.</li>
+                    <li><strong>625 Wh et + :</strong> Pour les longues distances ou les gros dénivelés (80-120 km).</li>
+                </ul>
+
+                <h2>4. Le budget à prévoir</h2>
+                <p>Le prix d'un vélo électrique varie de 800€ à plus de 5000€. Pour un usage régulier et durable, nous conseillons d'investir au minimum 1200€ à 1500€ pour bénéficier de composants fiables.</p>
+            </div>
+        </div>
+	</div>
+</Layout>

@@ -1,0 +1,39 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+
+const breadcrumbItems = [
+	{ label: "Accueil", href: "/" },
+	{ label: "Mentions légales" }
+];
+---
+
+<Layout title="Mentions Légales & Affiliation — boulevardduvelo.fr">
+	<div class="container mx-auto px-4 py-8">
+		<Breadcrumb items={breadcrumbItems} />
+		
+        <div class="max-w-3xl mx-auto py-12">
+            <h1 class="text-4xl font-bold mb-8">Mentions Légales</h1>
+            
+            <div class="prose prose-slate">
+                <h2>1. Présentation du site</h2>
+                <p>En vertu de l'article 6 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique, il est précisé aux utilisateurs du site boulevardduvelo.fr l'identité des différents intervenants dans le cadre de sa réalisation et de son suivi :</p>
+                <ul>
+                    <li><strong>Propriétaire :</strong> boulevardduvelo.fr</li>
+                    <li><strong>Hébergeur :</strong> o2switch — Chemin des Pardiaux, 63000 Clermont-Ferrand</li>
+                </ul>
+
+                <h2>2. Transparence et Affiliation Amazon</h2>
+                <p>Le site boulevardduvelo.fr participe au Programme Partenaire d’Amazon EU, un programme d’affiliation conçu pour permettre à des sites de percevoir une rémunération grâce à la création de liens vers Amazon.fr.</p>
+                <p><strong>En tant que Partenaire Amazon, boulevardduvelo.fr réalise un bénéfice sur les achats remplissant les conditions requises.</strong></p>
+                <p>Cela signifie que lorsque vous cliquez sur un lien Amazon sur notre site et effectuez un achat, nous recevons une petite commission. Ce montant n'impacte en rien le prix final que vous payez sur Amazon.</p>
+
+                <h2>3. Cookies et Données personnelles</h2>
+                <p>Le site boulevardduvelo.fr n'utilise aucun cookie de tracking interne. Cependant, lorsque vous cliquez sur un lien d'affiliation Amazon, un cookie est déposé par Amazon sur votre navigateur pour une durée de 24h afin de valider l'origine de l'achat.</p>
+
+                <h2>4. Limitation de responsabilité</h2>
+                <p>Les informations publiées sur boulevardduvelo.fr sont indicatives. Nous nous efforçons de maintenir ces informations à jour, mais nous ne pouvons garantir l'exactitude des prix et de la disponibilité des produits sur Amazon. Le prix final et les caractéristiques techniques à prendre en compte sont ceux affichés sur le site Amazon.fr au moment de l'achat.</p>
+            </div>
+        </div>
+	</div>
+</Layout>

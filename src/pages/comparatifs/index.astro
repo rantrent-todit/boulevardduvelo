@@ -1,0 +1,41 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import { slugify } from '../../utils/slugify';
+
+const allProduits = await getCollection('produits');
+const categories = [...new Set(allProduits.flatMap(p => p.data.categories))].sort();
+
+const breadcrumbItems = [
+	{ label: "Accueil", href: "/" },
+	{ label: "Comparatifs" }
+];
+---
+
+<Layout title="Tous nos comparatifs de vélos électriques — boulevardduvelo.fr">
+	<div class="container mx-auto px-4 py-8">
+		<Breadcrumb items={breadcrumbItems} />
+		
+		<h1 class="text-4xl font-bold mb-4">Nos comparatifs par catégorie</h1>
+		<p class="text-slate-600 mb-12 max-w-2xl">
+			Découvrez nos sélections des meilleurs modèles par usage : ville, montagne, route ou pliants.
+		</p>
+
+		<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+			{categories.map(cat => (
+				<a 
+                    href={`/comparatifs/${slugify(cat)}/`} 
+                    class="group bg-white border border-slate-200 rounded-3xl p-8 hover:border-blue-600 hover:shadow-lg transition-all flex justify-between items-center"
+                >
+                    <span class="text-xl font-bold group-hover:text-blue-600 transition-colors">{cat}</span>
+                    <div class="w-10 h-10 bg-slate-50 rounded-full flex items-center justify-center group-hover:bg-blue-50 group-hover:text-blue-600 transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </div>
+                </a>
+			))}
+		</div>
+	</div>
+</Layout>

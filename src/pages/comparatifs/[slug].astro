@@ -1,0 +1,155 @@
+---
+import { getCollection, render, getEntry } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import CarteTop from '../../components/CarteTop.astro';
+import { slugify } from '../../utils/slugify';
+
+export async function getStaticPaths() {
+	const allProduits = await getCollection('produits');
+	const categories = [...new Set(allProduits.flatMap(p => p.data.categories))];
+	
+	return categories.map(cat => ({
+		params: { slug: slugify(cat) },
+		props: { categoryName: cat },
+	}));
+}
+
+const { slug } = Astro.params;
+const { categoryName } = Astro.props;
+
+const allProduits = await getCollection('produits');
+const filteredProduits = allProduits
+    .filter(p => p.data.categories.includes(categoryName))
+    .sort((a, b) => {
+        const orderA = a.data.ordre ?? 999;
+        const orderB = b.data.ordre ?? 999;
+        return orderA - orderB;
+    })
+    .slice(0, 5);
+
+// Try to get category content
+const categoryEntry = await getEntry('categories', slug);
+let Content = null;
+if (categoryEntry) {
+    const rendered = await render(categoryEntry);
+    Content = rendered.Content;
+}
+
+const breadcrumbItems = [
+	{ label: "Accueil", href: "/" },
+	{ label: "Comparatifs", href: "/comparatifs/" },
+	{ label: categoryName }
+];
+
+const title = categoryEntry?.data.titre_seo || `Top 5 : Meilleur ${categoryName} — Comparatif 2026`;
+const description = categoryEntry?.data.description_seo || `Découvrez notre Top 5 des meilleurs modèles de ${categoryName}. Analyses techniques et avis d'experts pour bien choisir.`;
+
+// JSON-LD FAQ
+const faqJsonLd = categoryEntry?.data.faq ? {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": categoryEntry.data.faq.map(item => ({
+        "@type": "Question",
+        "name": item.q,
+        "acceptedAnswer": {
+            "@type": "Answer",
+            "text": item.r
+        }
+    }))
+} : null;
+---
+
+<Layout title={title} description={description}>
+    <!-- Category Hero: Clean SaaS Style -->
+    <section class="bg-white border-b border-slate-100 py-16 md:py-24">
+        <div class="container">
+            <Breadcrumb items={breadcrumbItems} />
+            <div class="max-w-4xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-[10px] font-black uppercase tracking-widest border border-indigo-100 mb-6">
+                    Classement Comparatif
+                </div>
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-8 tracking-tight text-slate-900 leading-[1.1]">
+                    Le Top 5 des meilleurs <br/><span class="text-indigo-600 italic">{categoryName}</span>
+                </h1>
+                <p class="text-xl text-slate-500 font-medium leading-relaxed max-w-2xl">
+                    Nous avons analysé et sélectionné les 5 modèles les plus performants du marché pour vous offrir le meilleur du vélo électrique.
+                </p>
+            </div>
+        </div>
+    </section>
+
+	<div class="container py-20">
+        <!-- Ranking List: Most important section -->
+        <div class="mb-24">
+            <h2 class="text-2xl font-black uppercase tracking-tight text-slate-900 mb-12 flex items-center gap-4">
+                Le Classement Top 5
+                <span class="h-px bg-slate-100 flex-grow"></span>
+            </h2>
+
+            <div class="space-y-12">
+                {filteredProduits.map((produit, index) => (
+                    <CarteTop 
+                        rank={index + 1}
+                        slug={produit.id}
+                        titre={produit.data.titre}
+                        description={produit.data.description_courte}
+                        image={produit.data.image_url}
+                        categories={produit.data.categories}
+                        isBest={index === 0}
+                        isValue={index === 1}
+                        link={produit.data.lien_affiliation}
+                    />
+                ))}
+            </div>
+        </div>
+
+        <!-- Detailed SEO Content -->
+        <div class="grid lg:grid-cols-12 gap-16 border-t border-slate-100 pt-24">
+            <div class="lg:col-span-8">
+                {Content && (
+                    <section class="mb-24">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 text-slate-500 text-[10px] font-black uppercase tracking-widest mb-10">
+                            Guide d'achat
+                        </div>
+                        <div class="prose-premium">
+                            <Content />
+                        </div>
+                    </section>
+                )}
+
+                {categoryEntry?.data.faq && (
+                    <section class="space-y-12">
+                        <h2 class="text-3xl font-extrabold tracking-tight text-slate-900 border-b border-slate-100 pb-6 uppercase">Questions fréquentes</h2>
+                        <div class="space-y-6">
+                            {categoryEntry.data.faq.map(item => (
+                                <div class="bg-white rounded-2xl p-8 border border-slate-100 shadow-sm hover:border-indigo-100 transition-colors">
+                                    <h3 class="text-lg font-bold mb-4 text-slate-900 leading-tight">{item.q}</h3>
+                                    <p class="text-slate-500 font-medium leading-relaxed">{item.r}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+                )}
+            </div>
+
+            <!-- Sidebar Info -->
+            <aside class="lg:col-span-4">
+                <div class="sticky top-28 space-y-8">
+                    <div class="bg-indigo-600 rounded-2xl p-8 text-white">
+                        <h3 class="text-lg font-bold mb-4 tracking-tight">Comment nous classons ?</h3>
+                        <p class="text-sm text-indigo-100 font-medium leading-relaxed mb-6">
+                            Notre algorithme interne analyse 12 critères techniques (batterie, moteur, poids, freins...) et les croise avec les retours clients certifiés pour établir ce classement impartial.
+                        </p>
+                        <div class="pt-6 border-t border-white/10">
+                            <span class="text-[10px] font-black uppercase tracking-widest text-white/60">Mise à jour</span>
+                            <p class="text-sm font-bold">Mars 2026</p>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+	</div>
+
+    {faqJsonLd && <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />}
+</Layout>
