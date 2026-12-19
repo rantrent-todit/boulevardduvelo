@@ -7,7 +7,7 @@ import PointsFortsFaibles from '../../components/PointsFortsFaibles.astro';
 import BlocAvisClientsVerifies from '../../components/BlocAvisClientsVerifies.astro';
 import StickyMobileCta from '../../components/StickyMobileCta.astro';
 import { slugify } from '../../utils/slugify';
-import { formatCategoryLabel } from '../../utils/formatCategory';
+import { formatCategoryLabel, getCategoryUrl } from '../../utils/formatCategory';
 import { siteConfig } from '../../config/site.config';
 import { sortProductsByQuality, findBestAlternative } from '../../utils/rankProducts';
 
@@ -230,7 +230,7 @@ if (realRating) {
         <div class="flex flex-wrap gap-2 mb-3">
           {product.data.categories?.map(cat => (
             <a 
-              href={`/comparatifs/${slugify(cat)}/`}
+              href={getCategoryUrl(slugify(cat))}
               class="px-3 py-1 bg-slate-100 text-slate-700 hover:bg-brand-light hover:text-brand text-xs font-bold rounded-full uppercase tracking-wider transition-colors"
             >
               {formatCategoryLabel(cat)}

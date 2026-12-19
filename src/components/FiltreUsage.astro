@@ -1,5 +1,6 @@
 ---
 import { slugify } from '../utils/slugify';
+import { getCategoryUrl } from '../utils/formatCategory';
 
 interface Props {
   categories: string[];
@@ -70,7 +71,7 @@ function getVisual(name: string) {
       
       return (
         <a 
-          href={`/comparatifs/${slug}/`}
+          href={getCategoryUrl(slug)}
           class="bg-white border border-gray-200/90 rounded-2xl p-5 hover:border-brand hover:shadow-lg transition-all duration-200 group flex items-start gap-4 relative overflow-hidden"
         >
           <div class="w-12 h-12 flex-shrink-0 bg-stone-100 group-hover:bg-brand text-stone-700 group-hover:text-white rounded-xl flex items-center justify-center transition-colors shadow-sm">

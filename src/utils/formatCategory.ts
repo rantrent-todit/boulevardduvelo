@@ -26,3 +26,9 @@ export function formatCategoryLabel(slug: string): string {
     .replace(/\bVelo\b/g, 'Vélo')
     .replace(/\bElectrique\b/g, 'Électrique');
 }
+
+export const HOME_CATEGORY_SLUG = 'velo-electrique-pour-femme';
+
+export function getCategoryUrl(slug: string): string {
+  return slug === HOME_CATEGORY_SLUG ? '/' : `/comparatifs/${slug}/`;
+}

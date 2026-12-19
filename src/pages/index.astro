@@ -4,14 +4,17 @@ import CarteApercu from '../components/CarteApercu.astro';
 import BlocVerdictTop3 from '../components/BlocVerdictTop3.astro';
 import BadgeConfiance from '../components/BadgeConfiance.astro';
 import BoutonAmazon from '../components/BoutonAmazon.astro';
-import { getCollection } from 'astro:content';
+import { getCollection, getEntry, render } from 'astro:content';
 import { slugify } from '../utils/slugify';
-import { formatCategoryLabel } from '../utils/formatCategory';
+import { formatCategoryLabel, HOME_CATEGORY_SLUG } from '../utils/formatCategory';
 import { siteConfig } from '../config/site.config';
 import { selectTopProducts } from '../utils/rankProducts';
 
 const allProducts = await getCollection('produits');
-const rankedHomeBikes = selectTopProducts(allProducts, {
+const homeCategoryProducts = allProducts.filter(p =>
+  (p.data.categories || []).some(c => slugify(c) === HOME_CATEGORY_SLUG || c === HOME_CATEGORY_SLUG)
+);
+const rankedHomeBikes = selectTopProducts(homeCategoryProducts, {
   limit: 6,
   onlyBikes: true,
   includeDraisiennes: false,
@@ -21,6 +24,9 @@ const rankedHomeBikes = selectTopProducts(allProducts, {
 const topPickProduct = rankedHomeBikes[0];
 const top3HomeBikes = rankedHomeBikes.slice(0, 3);
 const otherProducts = rankedHomeBikes.length > 3 ? rankedHomeBikes.slice(3, 6) : [];
+
+const homeCategoryEntry = await getEntry('categories', HOME_CATEGORY_SLUG);
+const HomeGuideContent = homeCategoryEntry ? (await render(homeCategoryEntry)).Content : null;
 
 const categoryContent = await getCollection('categories');
 const categoryMap = new Map();
@@ -36,13 +42,28 @@ for (const rawName of allProducts.flatMap(p => p.data.categories || [])) {
     categoryMap.set(s, rawName);
   }
 }
+const priorityOrder = [
+  'velo-electrique-biplace',
+  'velo-electrique-sans-pedale',
+  'velo-electrique-tout-suspendu',
+  'velo-electrique-style-moto',
+  'velo-electrique-haut-de-gamme',
+];
 const allCategories = Array.from(categoryMap.entries())
+  .filter(([slug]) => slug !== HOME_CATEGORY_SLUG)
   .map(([slug, name]) => {
     const count = allProducts.filter(p => (p.data.categories || []).some(c => slugify(c) === slug || c === slug)).length;
     return { slug, name, count };
   })
   .filter(c => c.count > 0)
-  .sort((a, b) => b.count - a.count);
+  .sort((a, b) => {
+    const idxA = priorityOrder.indexOf(a.slug);
+    const idxB = priorityOrder.indexOf(b.slug);
+    if (idxA !== -1 || idxB !== -1) {
+      return (idxA === -1 ? 99 : idxA) - (idxB === -1 ? 99 : idxB);
+    }
+    return b.count - a.count;
+  });
 
 const siteUrl = siteConfig.siteDomain.replace(/\/$/, '');
 
@@ -56,25 +77,15 @@ const homeH1 = siteConfig.homeH1 || derivedKeyword;
 const homeTagline = siteConfig.homeTagline || siteConfig.tagline || "Le guide comparatif et nos tests vérifiés indépendants";
 const homeDescription = siteConfig.homeDescription || siteConfig.description;
 
-// FAQ par défaut enrichie pour le référencement et Schema.org FAQPage (intemporelle, zéro date)
-const faqItems = [
-  {
-    q: "Comment notre équipe sélectionne-t-elle les modèles présentés dans nos comparatifs ?",
-    r: "Notre protocole d'analyse repose sur une étude comparative rigoureuse des caractéristiques techniques, des retours d'expérience vérifiés d'utilisateurs sur le long terme, et de nos tests vérifiés indépendants. Nous évaluons en priorité la fiabilité des composants, l'ergonomie d'utilisation et le rapport qualité-prix réel."
-  },
-  {
-    q: "Quels sont les critères décisifs à étudier avant de finaliser un achat ?",
-    r: "Les trois critères indispensables sont la qualité des matériaux de conception, l'adéquation exacte entre vos besoins réels et les performances annoncées, ainsi que la disponibilité des pièces de rechange et le sérieux du service après-vente du fabricant."
-  },
-  {
-    q: "Les prix affichés sur le comparatif sont-ils actualisés ?",
-    r: "Les liens d'accès partenaires redirigent directement vers les distributeurs officiels vérifiés où les tarifs, promotions et disponibilités des stocks sont actualisés en temps réel afin de vous garantir les conditions d'achat les plus avantageuses."
-  },
-  {
-    q: "Comment entretenir durablement son équipement pour maximiser sa durée de vie ?",
-    r: "Un entretien régulier préventif, comprenant le nettoyage après chaque utilisation, le respect scrupuleux des préconisations du fabricant et le stockage dans un environnement sec et tempéré, permet d'éviter l'usure prématurée et de préserver un niveau de performance optimal au fil des années."
-  }
-];
+// FAQ technique dédiée au vélo électrique femme (issue de la catégorie pilier)
+const faqItems = (homeCategoryEntry?.data.faq && homeCategoryEntry.data.faq.length > 0)
+  ? homeCategoryEntry.data.faq
+  : [
+    {
+      q: "Comment notre équipe sélectionne-t-elle les vélos électriques pour femme présentés ?",
+      r: "Notre protocole repose sur une analyse technique rigoureuse (géométrie du cadre bas, couple moteur, capacité batterie en Wh, freinage hydraulique) croisée avec les retours d'expérience vérifiés d'utilisatrices."
+    }
+  ];
 
 const websiteSchema = {
   "@context": "https://schema.org",
@@ -251,9 +262,9 @@ const websiteSchema = {
     <section id="categories" class="my-14 scroll-mt-24">
       <div class="flex flex-wrap sm:flex-nowrap items-baseline sm:items-center justify-between gap-2 mb-6 sm:mb-8">
         <div>
-          <span class="text-xs font-black uppercase tracking-wider text-brand">Catégories & Usages</span>
+          <span class="text-xs font-black uppercase tracking-wider text-brand">Autres Catégories & Usages</span>
           <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight mt-1 !my-0">
-            Trouvez selon votre besoin
+            Nos autres comparatifs de vélos électriques
           </h2>
         </div>
         <a href="/comparatifs/" class="text-xs sm:text-sm font-extrabold text-brand hover:text-brand-hover whitespace-nowrap flex-shrink-0">
@@ -261,8 +272,8 @@ const websiteSchema = {
         </a>
       </div>
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        {allCategories.slice(0, 9).map(cat => (
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        {allCategories.slice(0, 8).map(cat => (
           <a 
             href={`/comparatifs/${cat.slug}/`}
             class="bg-white border border-slate-200/90 rounded-2xl p-5 hover:border-brand hover:shadow-lg transition-all flex items-center justify-between group"
@@ -284,53 +295,21 @@ const websiteSchema = {
   <article id="guide-achat" class="my-16 bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-10 lg:p-12 shadow-sm scroll-mt-24">
     <header class="max-w-3xl mb-10">
       <span class="text-xs font-black uppercase tracking-wider bg-brand-light text-brand px-3 py-1 rounded-full inline-block mb-3">
-        Critères d'Évaluation Technique
+        Guide d'Achat Expert
       </span>
       <h2 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight leading-tight !my-0">
-        Guide d'Achat : Les Clés pour Choisir le Meilleur Équipement
+        Comment choisir le meilleur vélo électrique pour femme ?
       </h2>
       <p class="text-base sm:text-lg text-slate-600 mt-4 leading-relaxed">
-        Sélectionner le produit idéal exige de regarder au-delà des arguments commerciaux pour identifier les critères techniques qui font une réelle différence dans la pratique quotidienne.
+        Géométrie du cadre bas, motorisation, capacité réelle de la batterie en Wh et freinage : tous les critères techniques décisifs pour sélectionner un VAE féminin fiable et confortable.
       </p>
     </header>
 
-    <div class="space-y-10 text-slate-700 text-sm sm:text-base leading-relaxed">
-      <section>
-        <h3 class="text-xl sm:text-2xl font-black text-slate-900 mb-4 tracking-tight">
-          1. Définir précisément votre fréquence d'usage et votre niveau d'exigence
-        </h3>
-        <p class="mb-4">
-          La première erreur commise lors de l'achat d'un matériel réside dans le surdimensionnement ou, au contraire, la sous-évaluation des contraintes d'utilisation. Pour un besoin occasionnel, la simplicité de manipulation, la compacité et la facilité de rangement priment sur les options techniques complexes. À l'inverse, pour une utilisation fréquente ou intensive, l'accent doit être mis sans compromis sur la robustesse mécanique des composants, la précision des réglages fins et la résistance à l'usure prématurée.
-        </p>
-      </section>
-
-      <section>
-        <h3 class="text-xl sm:text-2xl font-black text-slate-900 mb-4 tracking-tight">
-          2. La qualité de fabrication et le choix des matériaux de structure
-        </h3>
-        <p class="mb-4">
-          La durabilité d'un modèle se mesure directement à la qualité de ses assemblages. Privilégiez toujours des structures intégrant des métaux usinés (alliages d'aluminium moulé sous pression, acier ou fonte) aux endroits soumis à de fortes contraintes mécaniques, plutôt que des pièces maîtresses entièrement conçues en polymères plastiques. La rigidité structurelle garantit non seulement la longévité de l'appareil, mais assure également une reproductibilité constante des résultats au fil des utilisations répétées.
-        </p>
-      </section>
-
-      <section>
-        <h3 class="text-xl sm:text-2xl font-black text-slate-900 mb-4 tracking-tight">
-          3. L'ergonomie générale, le confort d'utilisation et la sécurité
-        </h3>
-        <p class="mb-4">
-          Un matériel performant doit avant tout être agréable et intuitif à manier. Les organes de commande doivent tomber naturellement sous la main, les molettes et curseurs de réglage doivent comporter des graduations lisibles et précises, et les dispositifs de sécurité doivent fonctionner de manière fluide sans entraver le travail de l'opérateur. L'expérience d'utilisation quotidienne dépend directement de ces détails d'ergonomie qui préviennent la fatigue et renforcent la précision.
-        </p>
-      </section>
-
-      <section>
-        <h3 class="text-xl sm:text-2xl font-black text-slate-900 mb-4 tracking-tight">
-          4. L'écosystème, les accessoires disponibles et le service après-vente
-        </h3>
-        <p>
-          L'achat d'un équipement ne s'arrête pas à la boîte d'origine. Un modèle de marque reconnue vous assure une compatibilité étendue avec de nombreux accessoires d'extension, la garantie de trouver aisément des pièces d'usure de rechange pendant plusieurs années, et une valeur résiduelle supérieure sur le marché de l'occasion en cas de revente.
-        </p>
-      </section>
-    </div>
+    {HomeGuideContent && (
+      <div class="prose prose-slate max-w-none prose-headings:font-black prose-headings:text-slate-900 prose-headings:tracking-tight prose-h2:text-2xl prose-h2:mt-10 prose-h2:mb-4 prose-h3:text-xl prose-h3:mt-7 prose-h3:mb-3 prose-p:text-slate-700 prose-p:leading-relaxed prose-li:text-slate-700 prose-strong:text-slate-900 prose-a:text-brand">
+        <HomeGuideContent />
+      </div>
+    )}
   </article>
 
   <!-- FOIRE AUX QUESTIONS EXPERTE (SCHEMA FAQPAGE) -->
@@ -380,7 +359,7 @@ const websiteSchema = {
         <div>
           <span class="text-xs font-black uppercase tracking-wider text-slate-500">Laboratoire & Tests Vérifiés</span>
           <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight mt-1 !my-0">
-            Autres modèles analysés par la rédaction
+            Autres vélos électriques pour femme analysés
           </h2>
         </div>
         <a href="/avis/" class="text-sm font-extrabold text-brand hover:text-brand-hover">

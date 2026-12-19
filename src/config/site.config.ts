@@ -35,11 +35,11 @@ export const siteConfig: SiteConfig = {
   tagline: "Guide d'achat indépendant, tests vérifiés et comparatifs de vélos électriques",
   description: "Comparez les meilleurs vélos électriques urbains, VTTAE tout suspendus, modèles pliants, batteries et kits de conversion. Tests vérifiés et guides indépendants.",
   contactEmail: `contact@${resolvedHost}`,
-  primaryKeyword: "Meilleur vélo électrique",
-  homeSeoTitle: "Meilleur vélo électrique : Comparatif, Tests Vérifiés & Guide d'Achat",
-  homeH1: "Meilleur vélo électrique",
-  homeTagline: "Le guide comparatif indépendant et nos tests vérifiés de vélos électriques",
-  homeDescription: "Découvrez notre comparatif indépendant des meilleurs vélos électriques, batteries et kits VAE : tests vérifiés, avis clients et guide d'achat complet.",
+  primaryKeyword: "Meilleur vélo électrique femme",
+  homeSeoTitle: "Meilleur vélo électrique femme : Comparatif, Tests & Guide d'Achat",
+  homeH1: "Meilleur vélo électrique femme",
+  homeTagline: "Comparatif indépendant, tests vérifiés et sélection des modèles à cadre bas",
+  homeDescription: "Découvrez notre comparatif des meilleurs vélos électriques pour femme : tests vérifiés, sélection en stock (cadre bas, urbain, VTC) et guide d'achat complet.",
   affiliate: {
     amazonTag: "amazonwp0b-21",
     disclaimer: "En tant que Partenaire Amazon, Boulevard du Vélo réalise un bénéfice sur les achats remplissant les conditions requises."

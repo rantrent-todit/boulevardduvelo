@@ -4,7 +4,7 @@ import Layout from '../../layouts/Layout.astro';
 import BlocVerdictTop3 from '../../components/BlocVerdictTop3.astro';
 import BadgeConfiance from '../../components/BadgeConfiance.astro';
 import { slugify } from '../../utils/slugify';
-import { formatCategoryLabel } from '../../utils/formatCategory';
+import { formatCategoryLabel, HOME_CATEGORY_SLUG } from '../../utils/formatCategory';
 import { selectTopProducts } from '../../utils/rankProducts';
 
 export async function getStaticPaths() {
@@ -40,8 +40,10 @@ export async function getStaticPaths() {
     }
   }
 
-  // 3. Associer les produits à chaque catégorie avec un matching robuste
-  return Array.from(pathsMap.values()).map(catEntry => {
+  // 3. Associer les produits à chaque catégorie avec un matching robuste (en excluant la catégorie portée par la Home /)
+  return Array.from(pathsMap.values())
+    .filter(catEntry => catEntry.slug !== HOME_CATEGORY_SLUG)
+    .map(catEntry => {
     const products = allProducts.filter(p => {
       const pCats = p.data.categories || [];
       return pCats.some(c => slugify(c) === catEntry.slug || c === catEntry.slug);

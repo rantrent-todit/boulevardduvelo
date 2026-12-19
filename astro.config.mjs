@@ -20,6 +20,9 @@ export default defineConfig({
     '/avis/yose-power-kit-de-conversion-vae/': '/avis/yose-power-kit-de-conversion-velo-electrique/',
     '/comparatifs/velo-longtail-electrique/': '/comparatifs/velo-electrique-biplace/',
     '/comparatifs/velo-electrique-2-places/': '/comparatifs/velo-electrique-biplace/',
+    '/comparatifs/velo-electrique-pour-femme/': '/',
+    '/velo-electrique-pour-femme/': '/',
+    '/velo-electrique-sans-pedale/': '/comparatifs/velo-electrique-sans-pedale/',
   },
   integrations: [tailwind(), sitemap()],
 });

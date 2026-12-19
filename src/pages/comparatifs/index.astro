@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
 import { slugify } from '../../utils/slugify';
-import { formatCategoryLabel } from '../../utils/formatCategory';
+import { formatCategoryLabel, getCategoryUrl, HOME_CATEGORY_SLUG } from '../../utils/formatCategory';
 import { siteConfig } from '../../config/site.config';
 
 const allProducts = await getCollection('produits');
@@ -12,7 +12,9 @@ const categoryContent = await getCollection('categories');
 const categoryMap = new Map();
 
 for (const cat of categoryContent) {
-  const name = cat.data.titre_h1 || formatCategoryLabel(cat.id);
+  const name = cat.id === HOME_CATEGORY_SLUG
+    ? 'Meilleur vélo électrique femme'
+    : (cat.data.titre_h1 || formatCategoryLabel(cat.id));
   categoryMap.set(cat.id, {
     slug: cat.id,
     name
@@ -57,7 +59,7 @@ const collectionSchema = {
     "itemListElement": allCategories.map((c, idx) => ({
       "@type": "ListItem",
       "position": idx + 1,
-      "url": `${siteUrl}/comparatifs/${c.slug}/`,
+      "url": `${siteUrl}${getCategoryUrl(c.slug)}`,
       "name": c.name
     }))
   }
@@ -94,7 +96,7 @@ const collectionSchema = {
   <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
     {allCategories.map(cat => (
       <a 
-        href={`/comparatifs/${cat.slug}/`}
+        href={getCategoryUrl(cat.slug)}
         class="group bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs hover:border-brand hover:shadow-md transition-all flex flex-col justify-between"
       >
         <div>
