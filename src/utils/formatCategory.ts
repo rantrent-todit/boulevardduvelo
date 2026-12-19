@@ -22,5 +22,7 @@ export function formatCategoryLabel(slug: string): string {
     .replace(/\b2 En 1\b/gi, '2-en-1')
     .replace(/\b3 En 1\b/gi, '3-en-1')
     .replace(/\bEmousseurs?\b/gi, m => m.toLowerCase().endsWith('s') ? 'Émousseurs' : 'Émousseur')
-    .replace(/\bAutotractes?\b/gi, m => m.toLowerCase().endsWith('s') ? 'Autotractés' : 'Autotracté');
+    .replace(/\bAutotractes?\b/gi, m => m.toLowerCase().endsWith('s') ? 'Autotractés' : 'Autotracté')
+    .replace(/\bVelo\b/g, 'Vélo')
+    .replace(/\bElectrique\b/g, 'Électrique');
 }
