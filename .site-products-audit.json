@@ -1,0 +1,1215 @@
+{
+  "folderName": "boulevardduvelo",
+  "siteName": "Boulevard du Vélo",
+  "domain": "https://boulevardduvelo.fr",
+  "lastUpdated": "2026-12-19T15:02:41.487Z",
+  "summary": {
+    "total": 62,
+    "relevantCount": 62,
+    "irrelevantCount": 0,
+    "longTitlesCount": 0
+  },
+  "products": [
+    {
+      "file": "27m204-velo-electrique-275.md",
+      "slug": "27m204-velo-electrique-275",
+      "title": "27M204 Vélo Électrique 27,5\\",
+      "titleLength": 28,
+      "imageUrl": "https://m.media-amazon.com/images/I/71+xBKByVPL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0D66QBX11/?tag=amazonwp0b-21",
+      "shortDesc": "Test complet du 27M204 Vélo Électrique 27,5\\",
+      "categories": [
+        "velo-electrique-tout-suspendu"
+      ],
+      "words": 2171,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique complet correspondant directement à la catégorie cible vélo électrique tout suspendu.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "27M204 Vélo Électrique 27,5 Pouces",
+      "titleReason": "Remplacement du caractère de fin corrompu (\\) par 'Pouces' pour un titre propre et lisible."
+    },
+    {
+      "file": "argento-mini-max-gt.md",
+      "slug": "argento-mini-max-gt",
+      "title": "Argento Mini Max GT",
+      "titleLength": 19,
+      "imageUrl": "https://m.media-amazon.com/images/I/717-OK9pyoL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B09X782BS9/?tag=amazonwp0b-21",
+      "shortDesc": "Vélo électrique pliant en aluminium au design rouge et noir, équipé d'un moteur 250 W, d'une batterie 615 Wh et de pneus 20 pouces crantés.",
+      "categories": [
+        "velo-electrique-haut-de-gamme"
+      ],
+      "words": 2080,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique pliant complet correspondant directement à la thématique et à la catégorie cible du site.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Argento Mini Max GT",
+      "titleReason": "Titre déjà court, élégant et conforme (marque et modèle)."
+    },
+    {
+      "file": "batterie-36v-14ah-megamo.md",
+      "slug": "batterie-36v-14ah-megamo",
+      "title": "Batterie 36V 14Ah Megamo",
+      "titleLength": 24,
+      "imageUrl": "https://m.media-amazon.com/images/I/41N7GFB-DkL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0BRCM727R/?tag=amazonwp0b-21",
+      "shortDesc": "Découvrez notre test vérifié de la batterie 36V 14Ah Megamo de 504Wh : cellules A+, autonomie réelle, compatibilité Ridon 10 et verdict complet.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2004,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie complète pour vélo électrique correspondant directement à la catégorie cible dédiée aux batteries.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Batterie 36V 14Ah Megamo",
+      "titleReason": "Titre déjà court, clair et bien structuré."
+    },
+    {
+      "file": "batterie-36v-9ah-pour-velo-electrique.md",
+      "slug": "batterie-36v-9ah-pour-velo-electrique",
+      "title": "Batterie 36V 9Ah pour vélo électrique",
+      "titleLength": 37,
+      "imageUrl": "https://m.media-amazon.com/images/I/51hhSHaahTL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0B5Q76WTH/?tag=amazonwp0b-21",
+      "shortDesc": "Batterie 36V 9Ah (324 Wh) pour vélo électrique avec boîtier robuste, BMS intelligent et indicateur LED. Idéale en remplacement fiable au quotidien.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2189,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie complète pour vélo électrique correspondant directement à la catégorie cible dédiée aux batteries.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Batterie 36V 9Ah pour vélo électrique",
+      "titleReason": "Titre déjà concis et informatif."
+    },
+    {
+      "file": "batterie-36v-lithium-ion-9ah-20ah.md",
+      "slug": "batterie-36v-lithium-ion-9ah-20ah",
+      "title": "Batterie 36V Lithium-ION 9Ah-20Ah",
+      "titleLength": 33,
+      "imageUrl": "https://m.media-amazon.com/images/I/61s6UJXQgiL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0BKKF9Y31/?tag=amazonwp0b-21",
+      "shortDesc": "Batterie VAE 36V Lithium-ION compacte (9Ah à 20Ah) avec gaine PVC étanche et prise XT60. Découvrez notre test vérifié et notre avis d'expert.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2084,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie complète pour vélo électrique correspondant directement à la catégorie cible dédiée aux batteries.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Batterie 36V Lithium-Ion 9Ah-20Ah",
+      "titleReason": "Titre déjà court ; harmonisation typographique sur 'Lithium-Ion'."
+    },
+    {
+      "file": "batterie-au-lithium-hailong-36v-104ah.md",
+      "slug": "batterie-au-lithium-hailong-36v-104ah",
+      "title": "Batterie au Lithium Hailong 36V 10.4Ah",
+      "titleLength": 38,
+      "imageUrl": "https://m.media-amazon.com/images/I/51J7liLlsvL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B07NS5WYC6/?tag=amazonwp0b-21",
+      "shortDesc": "Batterie cadre Hailong 36V 10.4Ah (385Wh) légère de 2,7 kg avec prise 4 broches, idéale pour conversions VAE et trajets quotidiens fiables.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2061,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie complète au format Hailong correspondant directement à la catégorie cible dédiée aux batteries.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Batterie au Lithium Hailong 36V 10.4Ah",
+      "titleReason": "Titre déjà court, précis et bien structuré."
+    },
+    {
+      "file": "batterie-ebike-24v-12ah.md",
+      "slug": "batterie-ebike-24v-12ah",
+      "title": "Batterie Ebike 24V 12Ah",
+      "titleLength": 23,
+      "imageUrl": "https://m.media-amazon.com/images/I/61fPp-5wGgL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0FB8WPXMZ/?tag=amazonwp0b-21",
+      "shortDesc": "Test vérifié de la Batterie Ebike 24V 12Ah : format 380x86x87 mm compatible Phylion Zhenlong, cellules lithium-ion, BMS complet et avis détaillé.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2001,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie complète pour vélo électrique correspondant directement à la catégorie cible dédiée aux batteries.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Batterie Ebike 24V 12Ah",
+      "titleReason": "Titre déjà court et précis."
+    },
+    {
+      "file": "batterie-ebike-48v-hailong-15ah.md",
+      "slug": "batterie-ebike-48v-hailong-15ah",
+      "title": "Batterie Ebike 48V Hailong 15Ah",
+      "titleLength": 31,
+      "imageUrl": "https://m.media-amazon.com/images/I/61-b0GzOs0L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0CDPN1G6F/?tag=amazonwp0b-21",
+      "shortDesc": "Batterie lithium 48V 15Ah au format Hailong avec BMS 30A et cellules 13S5P, idéale pour moteurs VAE de 250W à 1000W sur route et chemins.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2190,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie complète 48V au format Hailong correspondant directement à la catégorie cible dédiée aux batteries.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Batterie Ebike 48V Hailong 15Ah",
+      "titleReason": "Titre déjà court, clair et structuré."
+    },
+    {
+      "file": "batterie-electrique-hailong-36v-15ah.md",
+      "slug": "batterie-electrique-hailong-36v-15ah",
+      "title": "Batterie Electrique Hailong 36V 15Ah",
+      "titleLength": 36,
+      "imageUrl": "https://m.media-amazon.com/images/I/61Z15681qrL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0CZQKXXPR/?tag=amazonwp0b-21",
+      "shortDesc": "Test vérifié de la batterie électrique Hailong 36V 15Ah : autonomie de 540 Wh, fixation sur cadre, sécurité antivol et avis d'expert VAE.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2173,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie complète 36V au format Hailong correspondant directement à la catégorie cible dédiée aux batteries.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Batterie Électrique Hailong 36V 15Ah",
+      "titleReason": "Titre déjà court ; ajout de l'accent sur 'Électrique'."
+    },
+    {
+      "file": "batterie-li-ion-24v-12ah.md",
+      "slug": "batterie-li-ion-24v-12ah",
+      "title": "Batterie Li-ION 24V 12Ah",
+      "titleLength": 24,
+      "imageUrl": "https://m.media-amazon.com/images/I/61eCjZKLksL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0BKK8M1F6/?tag=amazonwp0b-21",
+      "shortDesc": "Batterie Li-ION 24V 12Ah compacte de 1,4 kg avec connecteur XT60 et gaine PVC étanche : une alimentation fiable pour vélo électrique et kit VAE.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2158,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie complète 24V pour vélo électrique correspondant directement à la catégorie cible dédiée aux batteries.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Batterie Li-Ion 24V 12Ah",
+      "titleReason": "Titre déjà court ; harmonisation typographique sur 'Li-Ion'."
+    },
+    {
+      "file": "batterie-li-ion-24v-175ah.md",
+      "slug": "batterie-li-ion-24v-175ah",
+      "title": "Batterie Li-Ion 24V 17.5Ah",
+      "titleLength": 26,
+      "imageUrl": "https://m.media-amazon.com/images/I/61nZylvVfuL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0BKKJJY4P/?tag=amazonwp0b-21",
+      "shortDesc": "Test vérifié de la batterie Li-Ion 24V 17.5Ah : autonomie, connecteur XT60, étanchéité PVC et fiabilité sur vélo électrique et kit VAE.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2491,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie complète 24V pour vélo électrique correspondant directement à la catégorie cible dédiée aux batteries.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Batterie Li-Ion 24V 17.5Ah",
+      "titleReason": "Titre déjà court et parfaitement formaté."
+    },
+    {
+      "file": "batterie-lithium-ion-36v-12ah.md",
+      "slug": "batterie-lithium-ion-36v-12ah",
+      "title": "Batterie Lithium-ION 36V 12Ah",
+      "titleLength": 29,
+      "imageUrl": "https://m.media-amazon.com/images/I/61Fvham2MvL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0BKK6FXSC/?tag=amazonwp0b-21",
+      "shortDesc": "Batterie Lithium-ION 36V 12Ah compacte de 1950 g sous gaine PVC étanche, compatible moteurs 50W à 1000W pour VAE, VTTAE et kits de conversion.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2258,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie complète 36V pour vélo électrique correspondant directement à la catégorie cible dédiée aux batteries.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Batterie Lithium-Ion 36V 12Ah",
+      "titleReason": "Titre déjà court ; harmonisation typographique sur 'Lithium-Ion'."
+    },
+    {
+      "file": "batterie-lithium-richbit-top-860-36v.md",
+      "slug": "batterie-lithium-richbit-top-860-36v",
+      "title": "Batterie Lithium RichBit TOP-860 36V",
+      "titleLength": 36,
+      "imageUrl": "https://m.media-amazon.com/images/I/51Al2NeRtPL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0DVSZ48K5/?tag=amazonwp0b-21",
+      "shortDesc": "Test vérifié de la batterie lithium RichBit TOP-860 36V 12Ah : format compact pour vélo pliant, architecture 10S4P, autonomie et fiabilité.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2405,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie complète pour vélo électrique correspondant directement à la catégorie cible des batteries pour VAE.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Batterie Lithium RichBit TOP-860 36V",
+      "titleReason": "Titre déjà court, précis et bien structuré."
+    },
+    {
+      "file": "batterie-phylion-xh370-10j13j-36v-13ah.md",
+      "slug": "batterie-phylion-xh370-10j13j-36v-13ah",
+      "title": "Batterie Phylion XH370-10J/13J 36V 13Ah",
+      "titleLength": 39,
+      "imageUrl": "https://m.media-amazon.com/images/I/41Vl1PtNraL._AC_SL1300_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0C49FPPVD/?tag=amazonwp0b-21",
+      "shortDesc": "Batterie lithium-ion 36V 13Ah (468 Wh) Phylion XH370-10J/13J pour VAE Peugeot et Kreidler : format compact, autonomie solide et fiabilité durable.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2129,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie lithium-ion complète pour VAE, pleinement conforme à la catégorie cible des batteries pour vélos électriques.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Batterie Phylion XH370-10J/13J 36V 13Ah",
+      "titleReason": "Titre déjà concis avec la marque, la référence et la capacité."
+    },
+    {
+      "file": "batterie-remplacement-36v-13ah.md",
+      "slug": "batterie-remplacement-36v-13ah",
+      "title": "Batterie Remplacement 36V 13Ah",
+      "titleLength": 30,
+      "imageUrl": "https://m.media-amazon.com/images/I/61zMKogWyHL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0FNK4512F/?tag=amazonwp0b-21",
+      "shortDesc": "Batterie de remplacement 36V 13Ah (468 Wh) avec BMS intégré et format 414 x 93 x 62 mm. Fiable et robuste pour redonner vie à votre VAE.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2288,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie complète avec BMS intégré pour vélo électrique, conforme à la catégorie cible des batteries pour VAE.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Batterie de Remplacement VAE 36V 13Ah",
+      "titleReason": "Formulation plus naturelle en français tout en restant courte et explicite."
+    },
+    {
+      "file": "boitier-superieur-retro-38l.md",
+      "slug": "boitier-superieur-retro-38l",
+      "title": "Boîtier Supérieur Retro 38L",
+      "titleLength": 27,
+      "imageUrl": "https://m.media-amazon.com/images/I/61Pq4ZroCpL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0DMTLS12G/?tag=amazonwp0b-21",
+      "shortDesc": "Top case rigide en ABS de 38 litres au style rétro pour vélo électrique. Protection contre les chocs, verrouillage intégré et grand volume.",
+      "categories": [
+        "sacoche-pour-velo-electrique"
+      ],
+      "words": 2131,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Top case rigide complet de 38L pour vélo électrique, cohérent avec la catégorie cible dédiée à la bagagerie et sacoches pour VAE.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Top Case Rigide Rétro 38L",
+      "titleReason": "Correction de la traduction littérale 'Boîtier Supérieur' par un terme plus naturel et vendeur."
+    },
+    {
+      "file": "citybike-c5-centro.md",
+      "slug": "citybike-c5-centro",
+      "title": "CityBike C5 Centro",
+      "titleLength": 18,
+      "imageUrl": "https://m.media-amazon.com/images/I/61su4Aw1B-L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0CFVFCPNZ/?tag=amazonwp0b-21",
+      "shortDesc": "Vélo électrique urbain polyvalent à moteur central 70 Nm et cadre bas en aluminium, conçu pour allier confort, stabilité et aisance en côte.",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "words": 2193,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique urbain complet à moteur central et cadre bas, parfaitement adapté aux catégories cibles.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "CityBike C5 Centro",
+      "titleReason": "Titre déjà court, élégant et direct."
+    },
+    {
+      "file": "cysum-cityrun.md",
+      "slug": "cysum-cityrun",
+      "title": "Cysum Cityrun",
+      "titleLength": 13,
+      "imageUrl": "https://m.media-amazon.com/images/I/61XpMvxWhgL._AC_SL1050_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0D8NTSRL1/?tag=amazonwp0b-21",
+      "shortDesc": "Vélo électrique urbain en aluminium de 26 pouces avec moteur 250W et fourche suspendue, pensé pour des trajets quotidiens fluides et confortables.",
+      "categories": [
+        "velo-electrique-pour-femme"
+      ],
+      "words": 2350,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique urbain complet de 26 pouces, parfaitement conforme à la thématique du site.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Cysum Cityrun",
+      "titleReason": "Titre déjà parfait, court et clair."
+    },
+    {
+      "file": "cysum-x-city-26.md",
+      "slug": "cysum-x-city-26",
+      "title": "Cysum X-City 26''",
+      "titleLength": 17,
+      "imageUrl": "https://m.media-amazon.com/images/I/713pI2mQTXL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0F28ZXMTQ/?tag=amazonwp0b-21",
+      "shortDesc": "Vélo électrique urbain à cadre bas aluminium, moteur 250 W et couple de 45 Nm : découvrez notre avis vérifié sur le Cysum X-City 26''.",
+      "categories": [
+        "velo-electrique-pour-femme"
+      ],
+      "words": 2526,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique urbain complet à cadre bas, pleinement conforme à la catégorie cible.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Cysum X-City 26''",
+      "titleReason": "Titre déjà concis et bien structuré."
+    },
+    {
+      "file": "cysum-x-city.md",
+      "slug": "cysum-x-city",
+      "title": "Cysum X-City",
+      "titleLength": 12,
+      "imageUrl": "https://m.media-amazon.com/images/I/61M3QSXi+OL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0FQNQ6KWB/?tag=amazonwp0b-21",
+      "shortDesc": "Découvrez le Cysum X-City, vélo électrique urbain à cadre bas en aluminium avec panier avant, porte-bagages arrière et posture droite confortable.",
+      "categories": [
+        "velo-electrique-pour-femme"
+      ],
+      "words": 2415,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique urbain complet à cadre bas avec équipements de ville, conforme à la thématique.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Cysum X-City",
+      "titleReason": "Titre déjà court et percutant."
+    },
+    {
+      "file": "draisienne-electrique-riribike-rtx3-24v.md",
+      "slug": "draisienne-electrique-riribike-rtx3-24v",
+      "title": "Draisienne Électrique RIRIBIKE RTX3 24V",
+      "titleLength": 39,
+      "imageUrl": "https://m.media-amazon.com/images/I/61A7Gnp6rXL._AC_SL1447_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0F1DH67HY/?tag=amazonwp0b-21",
+      "shortDesc": "Draisienne électrique 24V pour enfants avec moteur 100W, double mode de vitesse (7,5 et 15 km/h), frein à disque et selle réglable en PU.",
+      "categories": [
+        "velo-electrique-sans-pedale"
+      ],
+      "words": 2181,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique sans pédale complet (draisienne électrique), conforme à la catégorie cible dédiée.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Draisienne Électrique RIRIBIKE RTX3 24V",
+      "titleReason": "Titre déjà clair, concis et informatif."
+    },
+    {
+      "file": "draisienne-electrique-riribike-rtx3.md",
+      "slug": "draisienne-electrique-riribike-rtx3",
+      "title": "Draisienne électrique RIRIBIKE RTX3",
+      "titleLength": 35,
+      "imageUrl": "https://m.media-amazon.com/images/I/71b1HwTJA7L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0F1DGDFGG/?tag=amazonwp0b-21",
+      "shortDesc": "Draisienne électrique RIRIBIKE RTX3 avec cadre acier, moteur 100W, siège PU réglable et frein à disque pour initier les jeunes enfants.",
+      "categories": [
+        "velo-electrique-sans-pedale"
+      ],
+      "words": 2060,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Draisienne électrique complète correspondant directement à la catégorie cible des vélos électriques sans pédale.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Draisienne Électrique RIRIBIKE RTX3",
+      "titleReason": "Uniformisation de la typographie sur un titre déjà court et précis."
+    },
+    {
+      "file": "draisienne-electrique-riribike-rtx6-24v.md",
+      "slug": "draisienne-electrique-riribike-rtx6-24v",
+      "title": "Draisienne électrique RIRIBIKE RTX6 24V",
+      "titleLength": 39,
+      "imageUrl": "https://m.media-amazon.com/images/I/61ATZq1zCiL._AC_SL1407_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0F197LRWF/?tag=amazonwp0b-21",
+      "shortDesc": "Draisienne électrique RIRIBIKE RTX6 24V : cadre aluminium léger, frein à disque et selle PU réglable. Notre test vérifié et avis complet.",
+      "categories": [
+        "velo-electrique-sans-pedale"
+      ],
+      "words": 2200,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Draisienne électrique complète avec cadre aluminium, conforme à la catégorie cible des vélos électriques sans pédale.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Draisienne Électrique RIRIBIKE RTX6 24V",
+      "titleReason": "Uniformisation de la typographie sur un titre déjà court et clair."
+    },
+    {
+      "file": "dyu-d3s-velo-electrique-pliant-14.md",
+      "slug": "dyu-d3s-velo-electrique-pliant-14",
+      "title": "DYU D3S Vélo Électrique Pliant 14\\",
+      "titleLength": 34,
+      "imageUrl": "https://m.media-amazon.com/images/I/71TRINocJ+L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0FP5G69J4/?tag=amazonwp0b-21",
+      "shortDesc": "Vélo électrique pliant 14 pouces ultra-compact de 19,7 kg avec moteur sans balais 30 Nm, freins à disque avant/arrière et phare LED StVZO.",
+      "categories": [
+        "velo-electrique-pour-femme"
+      ],
+      "words": 2148,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique pliant complet de 14 pouces, parfaitement dans la thématique du site.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "DYU D3S Vélo Électrique Pliant 14 pouces",
+      "titleReason": "Correction du caractère d'échappement parasite en fin de titre tout en conservant une longueur optimale."
+    },
+    {
+      "file": "e-bike-r8se.md",
+      "slug": "e-bike-r8se",
+      "title": "E-bike R8SE",
+      "titleLength": 11,
+      "imageUrl": "https://m.media-amazon.com/images/I/81oE6+X3xlL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0DDP5JKPS/?tag=amazonwp0b-21",
+      "shortDesc": "Test vérifié du E-bike R8SE : cadre bas en aluminium, moteur arrière 750W de 75 Nm et batterie amovible 720Wh. Analyse complète et avis.",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "words": 2128,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique complet à cadre bas correspondant aux catégories vélo électrique pour femme et haut de gamme.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "E-bike R8SE",
+      "titleReason": "Titre déjà court, clair et structuré (Marque + Modèle)."
+    },
+    {
+      "file": "eleglide-mopride-2.md",
+      "slug": "eleglide-mopride-2",
+      "title": "Eleglide Mopride 2",
+      "titleLength": 18,
+      "imageUrl": "https://m.media-amazon.com/images/I/71MJ1u8P2GL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0CQC25F7V/?tag=amazonwp0b-21",
+      "shortDesc": "Découvrez notre test vérifié du VTTAE Eleglide Mopride 2 : cadre aluminium 29 pouces, couple de 55 Nm, autonomie et comportement tout-terrain.",
+      "categories": [
+        "velo-electrique-tout-suspendu"
+      ],
+      "words": 2341,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "VTT électrique complet de 29 pouces parfaitement adapté à la thématique du site.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Eleglide Mopride 2",
+      "titleReason": "Titre déjà concis et percutant (Marque + Modèle)."
+    },
+    {
+      "file": "eleglide-t1-step-thru.md",
+      "slug": "eleglide-t1-step-thru",
+      "title": "Eleglide T1 Step-Thru",
+      "titleLength": 21,
+      "imageUrl": "https://m.media-amazon.com/images/I/71KgnniH5sL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B09ZP6ZLNF/?tag=amazonwp0b-21",
+      "shortDesc": "VTC électrique à enjambement bas, moteur 250 W (45 Nm) et batterie amovible 36V 12,5Ah offrant jusqu'à 100 km d'autonomie en ville et balade.",
+      "categories": [
+        "velo-electrique-pour-femme"
+      ],
+      "words": 2241,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "VTC électrique complet à enjambement bas conforme à la catégorie vélo électrique pour femme.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Eleglide T1 Step-Thru",
+      "titleReason": "Titre déjà court et précis (Marque + Modèle)."
+    },
+    {
+      "file": "eleglide-t2-velo-electrique.md",
+      "slug": "eleglide-t2-velo-electrique",
+      "title": "Eleglide T2 Vélo Électrique",
+      "titleLength": 27,
+      "imageUrl": "https://m.media-amazon.com/images/I/71016yUWL1L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0F3DCVHNW/?tag=amazonwp0b-21",
+      "shortDesc": "Test vérifié du vélo électrique Eleglide T2 : cadre aluminium, freins à disque hydrauliques, moteur 250W et éclairage StVZO pour vos trajets.",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "words": 2429,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique urbain complet parfaitement en phase avec la thématique du site.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Eleglide T2 Vélo Électrique",
+      "titleReason": "Titre court, lisible et sans bourrage de mots-clés."
+    },
+    {
+      "file": "emotorad-plymouth.md",
+      "slug": "emotorad-plymouth",
+      "title": "EMotorad Plymouth",
+      "titleLength": 17,
+      "imageUrl": "https://m.media-amazon.com/images/I/518RNyuPtYL._AC_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0D93VSGZ3/?tag=amazonwp0b-21",
+      "shortDesc": "Découvrez notre test vérifié du EMotorad Plymouth : cadre bas aluminium 6061, moteur 250W, batterie amovible 420 Wh et autonomie 80 km.",
+      "categories": [
+        "velo-electrique-pour-femme"
+      ],
+      "words": 2212,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique complet à cadre bas correspondant à la catégorie vélo électrique pour femme.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "EMotorad Plymouth",
+      "titleReason": "Titre déjà court et clair (Marque + Modèle)."
+    },
+    {
+      "file": "emotorad-t-rex-air.md",
+      "slug": "emotorad-t-rex-air",
+      "title": "EMotorad T-Rex Air",
+      "titleLength": 18,
+      "imageUrl": "https://m.media-amazon.com/images/I/61U-ZLzrJyL._AC_SL1080_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0DTKQ66YL/?tag=amazonwp0b-21",
+      "shortDesc": "Test vérifié du EMotorad T-Rex Air : VTT électrique robuste à pneus 29x2.4, cadre acier 16,5 pouces et fourche 100 mm. Notre avis complet.",
+      "categories": [
+        "velo-electrique-tout-suspendu"
+      ],
+      "words": 2151,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "VTT électrique complet parfaitement adapté à la thématique du comparatif.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "EMotorad T-Rex Air",
+      "titleReason": "Titre déjà concis et bien formaté (Marque + Modèle)."
+    },
+    {
+      "file": "emotorad-toledo.md",
+      "slug": "emotorad-toledo",
+      "title": "EMotorad Toledo",
+      "titleLength": 15,
+      "imageUrl": "https://m.media-amazon.com/images/I/61QU649EvpL._AC_SL1080_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0DSJR1R1N/?tag=amazonwp0b-21",
+      "shortDesc": "Découvrez notre test vérifié du VAE pliable EMotorad Toledo : cadre en aluminium 6061, moteur 36V 250W et pliage en trois étapes ultra-rapide.",
+      "categories": [
+        "velo-electrique-pour-femme"
+      ],
+      "words": 2333,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique pliable complet correspondant aux équipements attendus sur le site.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "EMotorad Toledo",
+      "titleReason": "Titre déjà court et percutant (Marque + Modèle)."
+    },
+    {
+      "file": "hypergogo-challenger-12-plus.md",
+      "slug": "hypergogo-challenger-12-plus",
+      "title": "HYPERGOGO Challenger 12 Plus",
+      "titleLength": 28,
+      "imageUrl": "https://m.media-amazon.com/images/I/61h17n2sLgL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0DLJY2KSF/?tag=amazonwp0b-21",
+      "shortDesc": "Moto électrique enfant style rétro à 3 vitesses jusqu'à 16 km/h, cadre en alliage de fer, pneus pleins 12 pouces, Bluetooth et LED RGB.",
+      "categories": [
+        "velo-electrique-style-moto",
+        "velo-electrique-sans-pedale"
+      ],
+      "words": 2320,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Deux-roues électrique complet sans pédale de style moto, conforme aux catégories cibles du site.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "HYPERGOGO Challenger 12 Plus",
+      "titleReason": "Titre déjà court, clair et sans mots-clés superflus."
+    },
+    {
+      "file": "legend-ebikes-etna.md",
+      "slug": "legend-ebikes-etna",
+      "title": "Legend Ebikes Etna",
+      "titleLength": 18,
+      "imageUrl": "https://m.media-amazon.com/images/I/710ukpuhUcL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B07PX73NLP/?tag=amazonwp0b-21",
+      "shortDesc": "VTTAE tout-suspendu pliable de 27,5 pouces avec moteur 250 W et batterie 36 V. Un vélo électrique polyvalent conçu pour la ville et les chemins.",
+      "categories": [
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "words": 2121,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "VTTAE tout-suspendu pliable complet parfaitement aligné avec les catégories tout suspendu et haut de gamme.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Legend Ebikes Etna",
+      "titleReason": "Titre déjà court et élégant (Marque + Modèle)."
+    },
+    {
+      "file": "legend-ebikes-milano.md",
+      "slug": "legend-ebikes-milano",
+      "title": "LEGEND EBIKES Milano",
+      "titleLength": 20,
+      "imageUrl": "https://m.media-amazon.com/images/I/71ypXmzA54L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0778Q5F7V/?tag=amazonwp0b-21",
+      "shortDesc": "Vélo électrique urbain polyvalent en aluminium, le LEGEND EBIKES Milano allie moteur 250 W, freins hydrauliques et confort sur roues 26 pouces.",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "words": 2617,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique urbain complet conforme aux catégories vélo électrique pour femme et haut de gamme.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "LEGEND EBIKES Milano",
+      "titleReason": "Titre déjà concis et bien structuré (Marque + Modèle)."
+    },
+    {
+      "file": "legend-ebikes-monza.md",
+      "slug": "legend-ebikes-monza",
+      "title": "LEGEND EBIKES Monza",
+      "titleLength": 19,
+      "imageUrl": "https://m.media-amazon.com/images/I/71BkoBTA55L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0778P5YST/?tag=amazonwp0b-21",
+      "shortDesc": "Vélo électrique pliant en aluminium renforcé de 25 kg avec moteur 250W, capteur 32 impulsions et roues 20 pouces, pensé pour la mobilité urbaine.",
+      "categories": [
+        "velo-electrique-haut-de-gamme",
+        "velo-electrique-pour-femme"
+      ],
+      "words": 1913,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique pliant complet parfaitement adapté à la thématique du site.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "LEGEND EBIKES Monza",
+      "titleReason": "Titre déjà court et clair (Marque + Modèle)."
+    },
+    {
+      "file": "legend-ebikes-siena.md",
+      "slug": "legend-ebikes-siena",
+      "title": "LEGEND EBIKES Siena",
+      "titleLength": 19,
+      "imageUrl": "https://m.media-amazon.com/images/I/71iWQe+lKFL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B07NJVS811/?tag=amazonwp0b-21",
+      "shortDesc": "Découvrez notre test vérifié du LEGEND EBIKES Siena : un vélo électrique pliable 24 pouces agile, confortable et bien équipé pour la ville.",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "words": 2174,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique pliable complet correspondant aux catégories vélo électrique pour femme et haut de gamme.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "LEGEND EBIKES Siena",
+      "titleReason": "Titre déjà court et bien formaté (Marque + Modèle)."
+    },
+    {
+      "file": "lohang-velo-electrique-adulte.md",
+      "slug": "lohang-velo-electrique-adulte",
+      "title": "Lohang Vélo Électrique Adulte",
+      "titleLength": 29,
+      "imageUrl": "https://m.media-amazon.com/images/I/71SBWP-LQ0L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0D9NV8TLB/?tag=amazonwp0b-21",
+      "shortDesc": "Découvrez notre test vérifié du Lohang Vélo Électrique Adulte : moteur 90 Nm, batterie 48 V 22 Ah, freins hydrauliques et pneus 26 pouces.",
+      "categories": [
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "words": 2275,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique adulte complet avec moteur 90 Nm et batterie 48 V, parfaitement aligné avec les catégories cibles du site.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Lohang Vélo Électrique Adulte",
+      "titleReason": "Titre déjà court, clair et sans bourrage de mots-clés."
+    },
+    {
+      "file": "lohang-velo-electrique-adultes-26-pouces.md",
+      "slug": "lohang-velo-electrique-adultes-26-pouces",
+      "title": "Lohang Vélo Électrique Adultes 26 Pouces",
+      "titleLength": 40,
+      "imageUrl": "https://m.media-amazon.com/images/I/71nK3f2hsFL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0DFQBQ7Z1/?tag=amazonwp0b-21",
+      "shortDesc": "VTT électrique tout-suspendu 26 pouces à double moteur, fourche double épaule et châssis robuste, pensé pour les terrains exigeants et variés.",
+      "categories": [
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "words": 1902,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "VTT électrique tout-suspendu complet de 26 pouces à double moteur, directement pertinent pour la thématique.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Lohang Vélo Électrique Adultes 26 Pouces",
+      "titleReason": "Titre déjà concis et bien structuré."
+    },
+    {
+      "file": "lohang-vtt-electrique-26-pouces.md",
+      "slug": "lohang-vtt-electrique-26-pouces",
+      "title": "Lohang VTT Électrique 26 pouces",
+      "titleLength": 31,
+      "imageUrl": "https://m.media-amazon.com/images/I/71pX0p1NM0L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0DFYTKLZB/?tag=amazonwp0b-21",
+      "shortDesc": "VTT électrique tout-suspendu 26 pouces avec cadre aluminium, moteur brushless 80 N·m et freins à disque hydrauliques pour tous les terrains.",
+      "categories": [
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "words": 2306,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "VTT électrique tout-suspendu complet avec cadre aluminium et moteur 80 N·m, totalement conforme aux catégories cibles.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Lohang VTT Électrique 26 pouces",
+      "titleReason": "Titre court, précis et adapté au catalogue."
+    },
+    {
+      "file": "nilox-e-bike-x8-plus.md",
+      "slug": "nilox-e-bike-x8-plus",
+      "title": "Nilox E-Bike X8 Plus",
+      "titleLength": 20,
+      "imageUrl": "https://m.media-amazon.com/images/I/71h5Jubi9EL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B09STYG3LB/?tag=amazonwp0b-21",
+      "shortDesc": "Vélo électrique pliant fat bike à pneus 20x4 pouces, moteur brushless 250W, freins à disque doubles et cadre aluminium robuste pour trajets mixtes.",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "words": 2270,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique pliant fat bike complet de 250 W, parfaitement conforme à la thématique du site.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Nilox E-Bike X8 Plus",
+      "titleReason": "Titre idéal combinant marque et modèle de façon concise."
+    },
+    {
+      "file": "oryxearth-pedelec.md",
+      "slug": "oryxearth-pedelec",
+      "title": "Oryxearth Pedelec",
+      "titleLength": 17,
+      "imageUrl": "https://m.media-amazon.com/images/I/710R8DhVz+L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0FG2CBYD4/?tag=amazonwp0b-21",
+      "shortDesc": "Notre avis vérifié sur l'Oryxearth Pedelec : vélo électrique 250 W polyvalent avec cadre en aluminium, pneus 27,5 pouces et suspension avant.",
+      "categories": [
+        "velo-electrique-style-moto",
+        "velo-electrique-tout-suspendu"
+      ],
+      "words": 2143,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique polyvalent complet de 250 W en 27,5 pouces, pleinement pertinent pour le comparatif.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Oryxearth Pedelec",
+      "titleReason": "Titre très court et propre, aucune modification nécessaire."
+    },
+    {
+      "file": "season-batterie-de-rechange-ebike-36v.md",
+      "slug": "season-batterie-de-rechange-ebike-36v",
+      "title": "SEASON Batterie de rechange Ebike 36V",
+      "titleLength": 37,
+      "imageUrl": "https://m.media-amazon.com/images/I/51frcxVBuJL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0DRVGWF4F/?tag=amazonwp0b-21",
+      "shortDesc": "Batterie de rechange VAE 36V 12,8 Ah à cellules DMEGC 2600 mAh et port 5 broches, conçue pour prolonger l'autonomie des vélos NCM, LLobe et Fitifito.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 1939,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie complète 36 V 12,8 Ah pour vélo électrique, correspondant directement à la catégorie cible dédiée aux batteries VAE.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "SEASON Batterie de rechange Ebike 36V",
+      "titleReason": "Titre déjà court et explicite."
+    },
+    {
+      "file": "season-e-bike-batterie-36v-104ah14ah.md",
+      "slug": "season-e-bike-batterie-36v-104ah14ah",
+      "title": "SEASON E-Bike Batterie 36V 10.4Ah/14Ah",
+      "titleLength": 38,
+      "imageUrl": "https://m.media-amazon.com/images/I/41gbmn-UNpS._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B09XHKDB8X/?tag=amazonwp0b-21",
+      "shortDesc": "Batterie lithium 36V compacte (10.4Ah ou 14Ah) avec cellules A Grade et BMS 20A, conçue pour les moteurs VAE de 250W à 500W au quotidien.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2553,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie lithium complète 36 V (10,4 Ah ou 14 Ah) pour moteurs VAE, pleinement conforme à la catégorie cible batteries.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "SEASON E-Bike Batterie 36V 10.4Ah/14Ah",
+      "titleReason": "Titre court et informatif sur la tension et la capacité."
+    },
+    {
+      "file": "season-e-bike-batterie-36v.md",
+      "slug": "season-e-bike-batterie-36v",
+      "title": "SEASON E-Bike Batterie 36V",
+      "titleLength": 26,
+      "imageUrl": "https://m.media-amazon.com/images/I/51lduG0p0oL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0CWRHYNPD/?tag=amazonwp0b-21",
+      "shortDesc": "Batterie lithium 36V compacte de 2,5 kg à cellules DMEGC 2600 mAh et BMS 20A, certifiée CE, ROHS et UN38.3 pour vélos électriques et kits VAE.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2288,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie lithium complète 36 V avec BMS intégré pour vélos électriques, parfaitement adaptée à la catégorie cible batteries.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "SEASON E-Bike Batterie 36V",
+      "titleReason": "Titre court, clair et sans surcharge."
+    },
+    {
+      "file": "season-ebike-kit-de-conversion.md",
+      "slug": "season-ebike-kit-de-conversion",
+      "title": "SEASON Ebike Kit de Conversion",
+      "titleLength": 30,
+      "imageUrl": "https://m.media-amazon.com/images/I/61JOGBHaqaL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0D9YB5377/?tag=amazonwp0b-21",
+      "shortDesc": "Test vérifié du kit de conversion SEASON Ebike 28 pouces : moteur moyeu arrière 250W/350W, couple 40 Nm et batterie 36V 13Ah ou 18Ah.",
+      "categories": [
+        "roues-electrique-pour-velo",
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2197,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Kit de conversion électrique complet avec roue motorisée 28 pouces et batterie 36 V, en adéquation directe avec les catégories roues électriques et batteries.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "SEASON Ebike Kit de Conversion",
+      "titleReason": "Titre concis et fidèle au produit."
+    },
+    {
+      "file": "season-hailong-batterie-36v.md",
+      "slug": "season-hailong-batterie-36v",
+      "title": "SEASON Hailong Batterie 36V",
+      "titleLength": 27,
+      "imageUrl": "https://m.media-amazon.com/images/I/51a-uFwwcKL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B07V36X716/?tag=amazonwp0b-21",
+      "shortDesc": "Batterie lithium-ion 36V au format Hailong avec cellules 2600 mAh en 10S5P et BMS intégré pour kits de conversion et vélos électriques.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2071,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie lithium-ion complète 36 V au format Hailong avec BMS intégré, correspondant à la catégorie cible batteries pour VAE.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "SEASON Hailong Batterie 36V",
+      "titleReason": "Titre déjà court, précis et bien formulé."
+    },
+    {
+      "file": "touroll-j1.md",
+      "slug": "touroll-j1",
+      "title": "Touroll J1",
+      "titleLength": 10,
+      "imageUrl": "https://m.media-amazon.com/images/I/71UBS1FcGrL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0D5HNT7RJ/?tag=amazonwp0b-21",
+      "shortDesc": "Vélo électrique polyvalent en aluminium, le Touroll J1 associe batterie 15,6 Ah, pneus 27,5 pouces et porte-bagages pour la ville et les chemins.",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "words": 2289,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique complet et polyvalent en aluminium avec batterie 15,6 Ah, parfaitement conforme au site.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Touroll J1",
+      "titleReason": "Titre ultra-court et élégant (marque et modèle)."
+    },
+    {
+      "file": "touroll-s2-pro.md",
+      "slug": "touroll-s2-pro",
+      "title": "Touroll S2 Pro",
+      "titleLength": 14,
+      "imageUrl": "https://m.media-amazon.com/images/I/71QDrzkSWML._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0GGHF277W/?tag=amazonwp0b-21",
+      "shortDesc": "Test vérifié du vélo électrique pliable Touroll S2 Pro : moteur 250W, couple 55 Nm, pneus fatbike 20x4.0 pouces et cadre aluminium bas.",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "words": 2325,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique pliable complet de type fat bike à cadre bas, totalement conforme aux catégories cibles.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Touroll S2 Pro",
+      "titleReason": "Titre déjà optimal, court et percutant."
+    },
+    {
+      "file": "touroll-u1-velo-electrique.md",
+      "slug": "touroll-u1-velo-electrique",
+      "title": "Touroll U1 Vélo Électrique",
+      "titleLength": 26,
+      "imageUrl": "https://m.media-amazon.com/images/I/71Uf576mvaL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0D5PVVSVH/?tag=amazonwp0b-21",
+      "shortDesc": "VTT électrique Touroll U1 à roues 29 pouces, moteur brushless 250 W (45 Nm) et pneus CST 2,25 pouces. Découvrez notre test vérifié complet.",
+      "categories": [
+        "velo-electrique-tout-suspendu"
+      ],
+      "words": 2337,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "VTT électrique complet de 29 pouces parfaitement aligné avec la thématique du site.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Touroll U1 Vélo Électrique",
+      "titleReason": "Titre court, clair et structuré avec la marque et le modèle."
+    },
+    {
+      "file": "touroll-urbano-3.md",
+      "slug": "touroll-urbano-3",
+      "title": "Touroll Urbano 3",
+      "titleLength": 16,
+      "imageUrl": "https://m.media-amazon.com/images/I/71iUN4FHcVL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0FCFRQKDX/?tag=amazonwp0b-21",
+      "shortDesc": "Test complet du Touroll Urbano 3 : moteur central 70 Nm, batterie 468 Wh et freins hydrauliques. Découvrez notre avis vérifié sur ce VAE urbain.",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "words": 2315,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo à assistance électrique urbain complet correspondant aux catégories cibles.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Touroll Urbano 3",
+      "titleReason": "Titre concis et efficace, aucune modification nécessaire."
+    },
+    {
+      "file": "urbanglide-draisienne-e-bike-140-black.md",
+      "slug": "urbanglide-draisienne-e-bike-140-black",
+      "title": "UrbanGlide Draisienne e-Bike 140 Black",
+      "titleLength": 38,
+      "imageUrl": "https://m.media-amazon.com/images/I/61nipT05FHL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B07N7PKC5V/?tag=amazonwp0b-21",
+      "shortDesc": "Découvrez notre test vérifié de l'UrbanGlide Draisienne e-Bike 140 Black : format compact de 12 kg, vitesse de 25 km/h et avis complet.",
+      "categories": [
+        "velo-electrique-sans-pedale"
+      ],
+      "words": 2039,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Draisienne électrique complète correspondant à la catégorie cible des vélos électriques sans pédale.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "UrbanGlide Draisienne e-Bike 140 Black",
+      "titleReason": "Titre équilibré incluant la marque, le type de produit et la référence."
+    },
+    {
+      "file": "urbanglide-ebike-140.md",
+      "slug": "urbanglide-ebike-140",
+      "title": "URBANGLIDE eBike 140",
+      "titleLength": 20,
+      "imageUrl": "https://m.media-amazon.com/images/I/51tQhJY3y7L._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0DBVSS18G/?tag=amazonwp0b-21",
+      "shortDesc": "Test vérifié de la draisienne électrique URBANGLIDE eBike 140 : châssis aluminium pliable, vitesse de 25 km/h et autonomie urbaine de 18 km.",
+      "categories": [
+        "velo-electrique-sans-pedale"
+      ],
+      "words": 1913,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Draisienne électrique complète pliable adaptée à la catégorie vélo électrique sans pédale.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "URBANGLIDE eBike 140",
+      "titleReason": "Titre déjà court et directement exploitable."
+    },
+    {
+      "file": "velo-electrique-20x40-pouces-a20pro.md",
+      "slug": "velo-electrique-20x40-pouces-a20pro",
+      "title": "Vélo électrique 20x4.0 Pouces A20PRO",
+      "titleLength": 36,
+      "imageUrl": "https://m.media-amazon.com/images/I/81PR4GMwN2L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0DSN6ZJXT/?tag=amazonwp0b-21",
+      "shortDesc": "Fat bike électrique 20x4.0 pouces tout-suspendu avec cadre aluminium 6061, moteur 75 Nm et batterie 48V 20Ah offrant jusqu'à 100 km d'autonomie.",
+      "categories": [
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-style-moto"
+      ],
+      "words": 2022,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Fat bike électrique tout-suspendu complet en adéquation avec les catégories du site.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Vélo électrique 20x4.0 Pouces A20PRO",
+      "titleReason": "Titre de longueur maîtrisée mentionnant le format des roues et le modèle."
+    },
+    {
+      "file": "velo-electrique-28-eg31.md",
+      "slug": "velo-electrique-28-eg31",
+      "title": "Vélo Électrique 28' EG31",
+      "titleLength": 24,
+      "imageUrl": "https://m.media-amazon.com/images/I/71UZr+lMo0L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0CL9LP9HD/?tag=amazonwp0b-21",
+      "shortDesc": "Vélo électrique urbain 28 pouces en acier au carbone avec moteur 250 W, batterie 36 V et autonomie jusqu'à 90 km pour vos trajets quotidiens.",
+      "categories": [
+        "velo-electrique-pour-femme"
+      ],
+      "words": 1915,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique urbain complet de 28 pouces conforme à la ligne éditoriale.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Vélo Électrique 28' EG31",
+      "titleReason": "Titre court et clair, déjà optimisé."
+    },
+    {
+      "file": "velo-electrique-a20-pliable.md",
+      "slug": "velo-electrique-a20-pliable",
+      "title": "Vélo Électrique A20 Pliable",
+      "titleLength": 27,
+      "imageUrl": "https://m.media-amazon.com/images/I/812d7KCCT9L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0CXJBKHLM/?tag=amazonwp0b-21",
+      "shortDesc": "Vélo électrique pliable tout-suspendu à pneus fat 20x4.0 et batterie 48V 20Ah. Confort tout-terrain, freins 160 mm et format compact au quotidien.",
+      "categories": [
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-style-moto"
+      ],
+      "words": 2310,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique pliable tout-suspendu complet correspondant aux catégories cibles.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Vélo Électrique A20 Pliable",
+      "titleReason": "Titre concis mettant en avant le modèle et sa caractéristique principale."
+    },
+    {
+      "file": "velo-electrique-double-moteur-52v.md",
+      "slug": "velo-electrique-double-moteur-52v",
+      "title": "Vélo Électrique Double Moteur 52V",
+      "titleLength": 33,
+      "imageUrl": "https://m.media-amazon.com/images/I/71KUtl5C+BL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0F18KS9SK/?tag=amazonwp0b-21",
+      "shortDesc": "Fatbike électrique 52V à double moteur brushless (2x80 Nm), batterie amovible 24Ah et pneus 20x4 pouces pour une traction tout-terrain maîtrisée.",
+      "categories": [
+        "velo-electrique-style-moto",
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "words": 2320,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Fatbike électrique complet à double moteur conforme aux comparatifs du site.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Vélo Électrique Double Moteur 52V",
+      "titleReason": "Titre court et descriptif soulignant la motorisation."
+    },
+    {
+      "file": "velo-electrique-pliable-1214.md",
+      "slug": "velo-electrique-pliable-1214",
+      "title": "Vélo Électrique Pliable 12''/14''",
+      "titleLength": 33,
+      "imageUrl": "https://m.media-amazon.com/images/I/71SvlvChxiL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0BR3L8K9W/?tag=amazonwp0b-21",
+      "shortDesc": "Test vérifié du Vélo Électrique Pliable 12''/14'' : cadre aluminium, moteur 250 W et batterie 36 V amovible pour une mobilité urbaine agile.",
+      "categories": [
+        "velo-electrique-sans-pedale"
+      ],
+      "words": 2279,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique compact et pliable complet adapté à la thématique mobilité électrique.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Vélo Électrique Pliable 12''/14''",
+      "titleReason": "Titre déjà court et lisible."
+    },
+    {
+      "file": "velo-electrique-pliant-ceaya-r8.md",
+      "slug": "velo-electrique-pliant-ceaya-r8",
+      "title": "Vélo Électrique Pliant CEAYA R8",
+      "titleLength": 31,
+      "imageUrl": "https://m.media-amazon.com/images/I/81l4k9sA+aL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0BVVTJWL8/?tag=amazonwp0b-21",
+      "shortDesc": "Test vérifié du vélo électrique pliant CEAYA R8 : cadre aluminium 6061, pneus larges 20x4.0 et moteur 80 Nm pour rouler sur tous les terrains.",
+      "categories": [
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-style-moto"
+      ],
+      "words": 2389,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Vélo électrique pliant tout-terrain complet conforme aux catégories cibles.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "Vélo Électrique Pliant CEAYA R8",
+      "titleReason": "Titre court et bien structuré avec la marque et le modèle."
+    },
+    {
+      "file": "vtt-electrique-a20pro.md",
+      "slug": "vtt-electrique-a20pro",
+      "title": "VTT Électrique A20PRO",
+      "titleLength": 21,
+      "imageUrl": "https://m.media-amazon.com/images/I/81RH-vGp3cL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0DWSLSPCF/?tag=amazonwp0b-21",
+      "shortDesc": "VTT électrique tout-suspendu en aluminium 6061 avec batterie 48V 20Ah, moteur brushless puissant et charge utile de 180 kg pour tous les terrains.",
+      "categories": [
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "words": 2095,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "VTT électrique tout-suspendu complet en accord avec les catégories du site.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "VTT Électrique A20PRO",
+      "titleReason": "Titre court, percutant et sans superflu."
+    },
+    {
+      "file": "yose-power-batterie-ebike-hailong.md",
+      "slug": "yose-power-batterie-ebike-hailong",
+      "title": "YOSE POWER Batterie Ebike Hailong",
+      "titleLength": 33,
+      "imageUrl": "https://m.media-amazon.com/images/I/41PKdLUGESL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B01ITGAXTY/?tag=amazonwp0b-21",
+      "shortDesc": "Batterie lithium Hailong YOSE POWER pour cadre diagonal, compatible moteurs 350W à 1000W, cellules de grade A, rail sécurisé et verrou antivol.",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "words": 2411,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Batterie lithium complète pour cadre diagonal, correspondant directement à la catégorie cible dédiée aux batteries pour vélos électriques (et non une simple pièce détachée).",
+      "isTitleTooLong": false,
+      "suggestedTitle": "YOSE POWER Batterie Ebike Hailong",
+      "titleReason": "Titre déjà court (33 caractères), clair et structuré avec la marque, le type de produit et le modèle."
+    },
+    {
+      "file": "yose-power-kit-conversion-velo-electrique.md",
+      "slug": "yose-power-kit-conversion-velo-electrique",
+      "title": "YOSE POWER Kit Conversion Vélo Électrique",
+      "titleLength": 41,
+      "imageUrl": "https://m.media-amazon.com/images/I/61JRFL-wJZL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B07N62QPWX/?tag=amazonwp0b-21",
+      "shortDesc": "Transformez votre vélo 26, 27,5 ou 28 pouces en VAE grâce au kit YOSE POWER 36V brushless. Une solution fiable, silencieuse et accessible.",
+      "categories": [
+        "roues-electrique-pour-velo"
+      ],
+      "words": 2241,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Kit de conversion électrique complet (36V brushless) permettant d'électrifier un vélo classique, parfaitement aligné avec la catégorie dédiée aux roues électriques pour vélo.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "YOSE POWER Kit Conversion VAE 36V",
+      "titleReason": "Longueur déjà correcte, mais légère optimisation avec l'ajout de la caractéristique clé (36V) pour différencier ce modèle de l'autre kit de la marque."
+    },
+    {
+      "file": "yose-power-kit-de-conversion-velo-electrique.md",
+      "slug": "yose-power-kit-de-conversion-velo-electrique",
+      "title": "YOSE POWER Kit de Conversion vélo électrique",
+      "titleLength": 44,
+      "imageUrl": "https://m.media-amazon.com/images/I/61zffdDF4rL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.fr/dp/B0D9Y37TCS/?tag=amazonwp0b-21",
+      "shortDesc": "Transformez votre vélo en VAE fiable avec le YOSE POWER Kit de Conversion vélo électrique 250W : moteur discret, montage guidé et certifié CE.",
+      "categories": [
+        "roues-electrique-pour-velo"
+      ],
+      "words": 2192,
+      "isRelevant": true,
+      "verdict": "CONFORME",
+      "reason": "Kit de conversion électrique complet 250W destiné à transformer un vélo classique en VAE, conforme à la catégorie dédiée aux roues électriques pour vélo.",
+      "isTitleTooLong": false,
+      "suggestedTitle": "YOSE POWER Kit Conversion VAE 250W",
+      "titleReason": "Longueur déjà correcte, mais harmonisation des majuscules et ajout de la puissance clé (250W) pour éviter la confusion avec l'autre kit YOSE POWER."
+    }
+  ]
+}
