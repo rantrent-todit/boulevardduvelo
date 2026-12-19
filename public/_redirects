@@ -1,0 +1,11 @@
+# Redirections 301 Cloudflare Pages — Anciens slugs produits dédoublonnés
+/avis/lohang-velo-electrique-vtt-26-pouces/ /avis/lohang-vtt-electrique-26-pouces/ 301
+/avis/lohang-velo-electrique-vtt-26/ /avis/lohang-vtt-electrique-26-pouces/ 301
+/avis/lohang-velo-electrique-vtt/ /avis/lohang-vtt-electrique-26-pouces/ 301
+/avis/lohang-vtt-electrique-26/ /avis/lohang-vtt-electrique-26-pouces/ 301
+/avis/lohang-vtt-electrique-adultes-26-pouces/ /avis/lohang-vtt-electrique-26-pouces/ 301
+/avis/touroll-j1j1-st-velo-electrique/ /avis/touroll-j1/ 301
+/avis/touroll-j1j1-st/ /avis/touroll-j1/ 301
+/avis/yose-power-kit-de-conversion-vae/ /avis/yose-power-kit-de-conversion-velo-electrique/ 301
+/comparatifs/velo-longtail-electrique/ /comparatifs/ 301
+/comparatifs/velo-electrique-2-places/ /comparatifs/ 301

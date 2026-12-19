@@ -1,118 +1,578 @@
 ---
 import '../styles/global.css';
+import { siteConfig } from '../config/site.config';
 
-interface Props {
-	title?: string;
-	description?: string;
-	image?: string;
-	canonicalURL?: URL;
+export interface BreadcrumbItem {
+  name: string;
+  url?: string;
 }
 
-const {
-	title = "Boulevard du Vélo - Le guide du vélo électrique",
-	description = "Retrouvez les meilleurs avis et comparatifs sur les vélos électriques pour la ville et le tout-terrain.",
-	image = "/og-image.jpg",
-	canonicalURL = new URL(Astro.url.pathname, Astro.site),
+interface Props {
+  title?: string;
+  description?: string;
+  ogImage?: string;
+  ogType?: 'website' | 'article';
+  noindex?: boolean;
+  disableTracking?: boolean;
+  breadcrumbs?: BreadcrumbItem[];
+}
+
+const { 
+  title = `${siteConfig.siteName} | ${siteConfig.tagline}`, 
+  description = siteConfig.description,
+  ogImage = "/favicon.svg",
+  ogType = "website",
+  noindex = false,
+  disableTracking = false,
+  breadcrumbs
 } = Astro.props;
 
-const siteName = "boulevardduvelo.fr";
+// Troncature et normalisation intelligente de la meta description (max 150-165 car.)
+let safeDescription = (description || siteConfig.description || "").trim().replace(/\s+/g, ' ');
+if (safeDescription.length > 155) {
+  const truncated = safeDescription.slice(0, 150);
+  const lastSpace = truncated.lastIndexOf(' ');
+  safeDescription = (lastSpace > 110 ? truncated.slice(0, lastSpace) : truncated) + '...';
+}
+
+const siteUrl = siteConfig.siteDomain.replace(/\/$/, '');
+const rawPath = Astro.url.pathname;
+const pathname = rawPath.endsWith('/') ? rawPath : `${rawPath}/`;
+const canonicalURL = new URL(pathname, siteUrl).href;
+
+const absoluteOgImage = ogImage.startsWith('http') 
+  ? ogImage 
+  : new URL(ogImage, siteUrl).href;
+
+const primaryColor = siteConfig.theme?.primaryColor || "#1e40af";
+const primaryHover = siteConfig.theme?.primaryHoverColor || "#1d4ed8";
+const accentColor = siteConfig.theme?.accentColor || "#f59e0b";
+
+// Dérivation dynamique des teintes d'arrière-plan et bordures
+const primaryLight = `${primaryColor}14`; // ~8% opacité
+const primaryBorder = `${primaryColor}33`; // ~20% opacité
+const accentHover = siteConfig.theme?.accentColor ? siteConfig.theme.accentColor : "#d97706";
+
+const breadcrumbItems = breadcrumbs && breadcrumbs.length > 0 
+  ? breadcrumbs.map((b, idx) => ({
+      "@type": "ListItem",
+      "position": idx + 1,
+      "name": b.name,
+      "item": b.url ? new URL(b.url.endsWith('/') ? b.url : `${b.url}/`, siteUrl).href : (idx === breadcrumbs.length - 1 ? canonicalURL : siteUrl)
+    }))
+  : [{
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": `${siteUrl}/`
+    }];
 ---
 
 <!doctype html>
-<html lang="fr" class="scroll-smooth">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="generator" content={Astro.generator} />
+<html lang="fr" class="bg-stone-50 text-slate-800" data-no-track={disableTracking ? "1" : undefined}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    
+    <title>{title}</title>
+    <meta name="description" content={safeDescription} />
+    <meta name="robots" content={noindex ? "noindex, nofollow" : "index, follow"} />
+    <link rel="canonical" href={canonicalURL} />
 
-		<!-- SEO -->
-		<title>{title}</title>
-		<meta name="description" content={description} />
-		<link rel="canonical" href={canonicalURL} />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content={siteConfig.siteName} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={safeDescription} />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:image" content={absoluteOgImage} />
 
-		<!-- Open Graph / Facebook -->
-		<meta property="og:type" content="website" />
-		<meta property="og:url" content={canonicalURL} />
-		<meta property="og:title" content={title} />
-		<meta property="og:description" content={description} />
-		<meta property="og:image" content={new URL(image, Astro.url)} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={safeDescription} />
+    <meta name="twitter:image" content={absoluteOgImage} />
 
-		<!-- Twitter -->
-		<meta property="twitter:card" content="summary_large_image" />
-		<meta property="twitter:url" content={canonicalURL} />
-		<meta property="twitter:title" content={title} />
-		<meta property="twitter:description" content={description} />
-		<meta property="twitter:image" content={new URL(image, Astro.url)} />
-	</head>
-	<body class="flex flex-col min-h-screen bg-white">
-		<header class="bg-white/80 backdrop-blur-md border-b border-slate-100 sticky top-0 z-50">
-			<div class="container py-4 flex justify-between items-center">
-				<a href="/" class="text-xl font-bold text-slate-900 tracking-tight flex items-center gap-2 group">
-                    <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center transition-transform group-hover:scale-105">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                        </svg>
-                    </div>
-                    <span>Boulevard<span class="text-indigo-600">duVélo</span></span>
-                </a>
-				<nav class="hidden md:flex items-center space-x-8">
-					{[
-                        { label: 'Accueil', href: '/' },
-                        { label: 'Avis', href: '/avis/' },
-                        { label: 'Comparatifs', href: '/comparatifs/' },
-                        { label: 'Guide', href: '/guide-achat/' }
-                    ].map(link => (
-                        <a href={link.href} class="text-sm font-semibold text-slate-500 hover:text-indigo-600 transition-colors">
-                            {link.label}
-                        </a>
-                    ))}
-				</nav>
-                <div class="md:hidden">
-                    <button class="text-slate-900">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-                        </svg>
-                    </button>
-                </div>
-			</div>
-		</header>
+    <slot name="extra-head" />
 
-		<main class="flex-grow">
-			<slot />
-		</main>
+    <style define:vars={{ primaryColor, primaryHover, accentColor, primaryLight, primaryBorder, accentHover }}>
+      :root {
+        --color-primary: var(--primaryColor);
+        --color-primary-hover: var(--primaryHover);
+        --color-accent: var(--accentColor);
+        --color-primary-light: var(--primaryLight);
+        --color-primary-border: var(--primaryBorder);
+        --color-accent-hover: var(--accentHover);
+      }
+    </style>
 
-		<footer class="bg-slate-50 border-t border-slate-100 py-20 mt-20">
-			<div class="container">
-                <div class="grid md:grid-cols-4 gap-12 mb-16">
-                    <div class="md:col-span-2">
-                        <a href="/" class="text-xl font-bold tracking-tight mb-6 block text-slate-900">Boulevard<span class="text-indigo-600">duVélo</span></a>
-                        <p class="text-slate-500 font-medium leading-relaxed max-w-sm">Le guide de référence pour choisir votre futur vélo électrique. Analyses objectives et données techniques certifiées.</p>
-                    </div>
-                    <div>
-                        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-900 mb-6">Plateforme</h4>
-                        <nav class="flex flex-col gap-4 text-sm font-semibold">
-                            <a href="/avis/" class="text-slate-500 hover:text-indigo-600 transition-colors">Derniers avis</a>
-                            <a href="/comparatifs/" class="text-slate-500 hover:text-indigo-600 transition-colors">Comparatifs</a>
-                            <a href="/guide-achat/" class="text-slate-500 hover:text-indigo-600 transition-colors">Guide d'achat</a>
-                        </nav>
-                    </div>
-                    <div>
-                        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-900 mb-6">Légal</h4>
-                        <nav class="flex flex-col gap-4 text-sm font-semibold">
-                            <a href="/a-propos/" class="text-slate-500 hover:text-indigo-600 transition-colors">À propos</a>
-                            <a href="/mentions-legales/" class="text-slate-500 hover:text-indigo-600 transition-colors">Mentions légales</a>
-                        </nav>
-                    </div>
-                </div>
+    <script type="application/ld+json" is:inline set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": breadcrumbItems
+    })} />
+  </head>
+  <body class="bg-[#fafaf8] text-slate-800 font-sans min-h-screen flex flex-col selection:bg-brand selection:text-white">
+    <!-- Barre éditoriale supérieure -->
+    <aside aria-label="Informations éditoriales" class="bg-slate-900 text-slate-300 text-[11px] py-1.5 px-4 border-b border-slate-800">
+      <div class="container mx-auto flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <span class="inline-flex items-center gap-1.5 text-emerald-400 font-bold">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+            Tests & Avis Vérifiés
+          </span>
+          <span class="hidden sm:inline text-slate-500">•</span>
+          <span class="hidden sm:inline text-slate-400">Analyses indépendantes</span>
+        </div>
+        <div class="text-slate-400 text-[11px] flex items-center gap-2">
+          <span>Transparence & comparatifs certifiés</span>
+        </div>
+      </div>
+    </aside>
 
-                <div class="pt-8 border-t border-slate-200/60 flex flex-col md:flex-row justify-between items-center gap-6">
-                    <p class="text-xs font-semibold text-slate-400">© {new Date().getFullYear()} {siteName}. Propriété de Boulevard du Vélo.</p>
-                    <div class="text-[10px] font-bold text-slate-400 uppercase tracking-widest text-center md:text-right max-w-md">
-                        <p>Partenaire Amazon : nous réalisons un bénéfice sur les achats remplissant les conditions requises.</p>
-                    </div>
-                </div>
-			</div>
-		</footer>
-	</body>
+    <!-- Header & Navigation -->
+    <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 relative md:sticky md:top-0 z-40 shadow-xs">
+      <div class="container mx-auto px-4 py-3 flex justify-between items-center max-w-7xl">
+        <a href="/" class="flex items-center gap-2.5 sm:gap-3 group min-w-0">
+          <img 
+            src="/favicon.svg" 
+            alt={siteConfig.siteName} 
+            class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl shadow-xs group-hover:scale-105 transition-transform object-contain flex-shrink-0" 
+            width="40" 
+            height="40"
+          />
+          <div class="min-w-0">
+            <span class="text-base sm:text-lg md:text-xl font-black text-slate-900 tracking-tight leading-none group-hover:text-brand transition-colors truncate block max-w-[190px] sm:max-w-none">
+              {siteConfig.siteName}
+            </span>
+            <span class="block text-[9px] sm:text-[10px] uppercase font-bold tracking-widest text-slate-500 mt-0.5 truncate">
+              Guide & Tests Vérifiés
+            </span>
+          </div>
+        </a>
+
+        <!-- Navigation Desktop -->
+        <nav class="hidden md:flex items-center space-x-7 font-bold text-sm text-slate-700">
+          <a href="/comparatifs/" class="hover:text-brand transition-colors">Comparatifs</a>
+          <a href="/avis/" class="hover:text-brand transition-colors">Avis & Tests Vérifiés</a>
+          <a href="/guide-achat/" class="hover:text-brand transition-colors">Guide d'achat</a>
+          <a 
+            href="/comparatifs/" 
+            class="bg-slate-900 hover:bg-brand text-white px-4 py-2 rounded-xl text-xs font-black shadow-sm transition-all hover:shadow hover:-translate-y-0.5 flex items-center gap-1.5"
+          >
+            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+            </svg>
+            Voir les Comparatifs
+          </a>
+        </nav>
+
+        <!-- Bouton Menu Mobile Hamburger -->
+        <button 
+          type="button" 
+          id="mobile-menu-btn"
+          class="md:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100 transition-colors flex-shrink-0 ml-2"
+          aria-label="Ouvrir le menu de navigation"
+        >
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Menu Mobile Drawer -->
+      <div 
+        id="mobile-drawer" 
+        class="hidden md:hidden border-t border-slate-200 bg-white px-5 py-4 shadow-xl"
+      >
+        <div class="flex flex-col space-y-3 font-bold text-sm text-slate-700">
+          <a href="/" class="py-2 hover:text-brand transition-colors border-b border-slate-100">Accueil</a>
+          <a href="/comparatifs/" class="py-2 hover:text-brand transition-colors border-b border-slate-100">Tous les Comparatifs</a>
+          <a href="/avis/" class="py-2 hover:text-brand transition-colors border-b border-slate-100">Avis & Tests Vérifiés</a>
+          <a href="/guide-achat/" class="py-2 hover:text-brand transition-colors border-b border-slate-100">Guide d'achat</a>
+          <a href="/a-propos/" class="py-2 hover:text-brand transition-colors border-b border-slate-100">À propos</a>
+          <a 
+            href="/comparatifs/" 
+            class="mt-2 text-center bg-brand text-white py-2.5 rounded-xl font-black text-xs shadow-sm flex items-center justify-center gap-1.5 hover:opacity-95"
+          >
+            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+            </svg>
+            Voir les Comparatifs
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-grow container mx-auto px-4 py-5 sm:py-6 md:py-10 max-w-7xl pb-24 md:pb-10">
+      <slot />
+    </main>
+
+    <!-- Footer épuré Bento -->
+    <footer class="bg-slate-950 text-white pt-14 pb-10 border-t border-slate-800 mt-20">
+      <div class="container mx-auto px-4 max-w-7xl">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+          <div class="md:col-span-2">
+            <span class="text-lg font-black text-white">{siteConfig.siteName}</span>
+            <p class="text-slate-400 text-sm leading-relaxed max-w-md mt-2">
+              {siteConfig.description}
+            </p>
+            <div class="mt-4 flex items-center gap-2 text-xs text-emerald-400 font-bold">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Méthodologie indépendante & tests vérifiés
+            </div>
+          </div>
+
+          <div>
+            <h4 class="font-extrabold mb-4 text-xs tracking-wider uppercase text-slate-300">Navigation</h4>
+            <ul class="space-y-2.5 text-sm text-slate-400">
+              <li><a href="/comparatifs/" class="hover:text-brand-accent transition-colors">Tous les comparatifs</a></li>
+              <li><a href="/avis/" class="hover:text-brand-accent transition-colors">Avis & tests vérifiés</a></li>
+              <li><a href="/guide-achat/" class="hover:text-brand-accent transition-colors">Guide d'achat VAE</a></li>
+              <li><a href="/a-propos/" class="hover:text-brand-accent transition-colors">À propos & Méthodologie</a></li>
+              <li><a href="/mentions-legales/" class="hover:text-brand-accent transition-colors">Mentions Légales & Cookies</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-extrabold mb-4 text-xs tracking-wider uppercase text-slate-300">Transparence</h4>
+            <p class="text-slate-400 text-xs leading-relaxed">
+              {siteConfig.affiliate?.disclaimer || "En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises."}
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-4 flex flex-col sm:flex-row items-center justify-between text-slate-400 text-xs gap-3">
+          <div>{siteConfig.siteName} — Guide d'achat et comparatif indépendant.</div>
+          <div class="flex items-center gap-4">
+            <a href="/mentions-legales/" class="hover:text-slate-300">Confidentialité</a>
+            <span>•</span>
+            <a href="/mentions-legales/" class="hover:text-slate-300">Mentions Légales</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script is:inline>
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const drawer = document.getElementById('mobile-drawer');
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener('click', () => {
+          drawer.classList.toggle('hidden');
+        });
+      }
+    </script>
+
+    <!-- SITE-FACTORY-TRACKER-START -->
+    <script is:inline>
+      (function () {
+        var FP_ENDPOINT = '/v1/m';
+        var ENDPOINT = 'https://affiliation-tracker.toditwp.workers.dev/e';
+        var PIXEL_FB = 'https://affiliation-tracker.toditwp.workers.dev/p';
+        var Q_KEY = '_sfq_v2';
+        var FP_KEY = '_sf_fp_v2';
+        var REF_KEY = '_sf_ref_v2';
+        var LAST_REF_KEY = '_sf_last_ref_v2';
+        var IGNORE_KEY = '_sf_ignore_v1';
+        var host = location.hostname.replace(/^www\./, '').toLowerCase();
+        if (
+          !host ||
+          host === 'localhost' ||
+          host === '127.0.0.1' ||
+          /^\d{1,3}(?:\.\d{1,3}){3}$/.test(host) ||
+          host.indexOf(':') !== -1 ||
+          host.indexOf('.') === -1 ||
+          /(?:^|\.)(?:pages\.dev|workers\.dev|vercel\.app|netlify\.app|github\.io|gitlab\.io|herokuapp\.com|onrender\.com|trycloudflare\.com|ngrok\.io|ngrok-free\.app|local|localhost|test|invalid|example|internal|lan|home)$/i.test(host) ||
+          !/\.[a-z]{2,24}$/i.test(host)
+        ) return;
+        if (document.documentElement && document.documentElement.hasAttribute('data-no-track')) return;
+        try {
+          var metaRobots = document.querySelector('meta[name="robots"]');
+          var isNoindex = metaRobots && /noindex/i.test(metaRobots.getAttribute('content') || '');
+          var h1El = document.querySelector('h1');
+          var h1Txt = h1El ? (h1El.textContent || '') : '';
+          if (isNoindex && (/\b404\b|introuvable/i.test(document.title || '') || /\b404\b|introuvable/i.test(h1Txt))) return;
+        } catch (e) {}
+        try {
+          var igQs = new URLSearchParams(location.search).get('sf_ignore');
+          if (igQs === '1') localStorage.setItem(IGNORE_KEY, '1');
+          else if (igQs === '0') localStorage.removeItem(IGNORE_KEY);
+          if (localStorage.getItem(IGNORE_KEY) === '1') return;
+        } catch (e) {}
+
+        function uid() {
+          return Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
+        }
+
+        function getFpMode() {
+          try { return sessionStorage.getItem(FP_KEY); } catch (e) { return null; }
+        }
+        function setFpMode(val) {
+          try { sessionStorage.setItem(FP_KEY, val); } catch (e) {}
+        }
+
+        function activePostEp() {
+          return getFpMode() === '0' ? ENDPOINT : FP_ENDPOINT;
+        }
+        function activePixelEp() {
+          return getFpMode() === '0' ? PIXEL_FB : FP_ENDPOINT;
+        }
+
+        function getSessionRef() {
+          var nowSec = Math.floor(Date.now() / 1000);
+          try {
+            var stored = sessionStorage.getItem(REF_KEY);
+            if (stored) {
+              try { localStorage.setItem(LAST_REF_KEY, JSON.stringify({ v: stored, ts: nowSec })); } catch (e) {}
+              return stored;
+            }
+          } catch (e) {}
+          var src = '';
+          try {
+            var qs = new URLSearchParams(location.search);
+            var utmSrc = qs.get('utm_source');
+            var utmMed = qs.get('utm_medium');
+            if (utmSrc) {
+              src = 'utm:' + utmSrc + (utmMed ? '/' + utmMed : '');
+            } else if (qs.get('srsltid')) {
+              src = 'google.com';
+            } else if (qs.get('gclid') || qs.get('gbraid') || qs.get('wbraid')) {
+              src = 'utm:google/cpc';
+            } else if (qs.get('fbclid')) {
+              src = 'facebook.com';
+            } else if (qs.get('msclkid')) {
+              src = 'utm:bing/cpc';
+            } else if (qs.get('ttclid')) {
+              src = 'tiktok.com';
+            }
+          } catch (e) {}
+          if (!src && document.referrer) {
+            try {
+              var rh = new URL(document.referrer).hostname.replace(/^www\./, '').toLowerCase();
+              if (rh && rh !== host) src = document.referrer;
+            } catch (e) {}
+          }
+          if (!src) {
+            try {
+              var lastRaw = localStorage.getItem(LAST_REF_KEY);
+              if (lastRaw) {
+                var lastObj = JSON.parse(lastRaw);
+                if (lastObj && lastObj.v && lastObj.ts && (nowSec - lastObj.ts) <= 1800) {
+                  src = lastObj.v;
+                }
+              }
+            } catch (e) {}
+          }
+          if (src) {
+            var cleanSrc = src.slice(0, 200);
+            try { sessionStorage.setItem(REF_KEY, cleanSrc); } catch (e) {}
+            try { localStorage.setItem(LAST_REF_KEY, JSON.stringify({ v: cleanSrc, ts: nowSec })); } catch (e) {}
+          }
+          return src;
+        }
+
+        function toB64Url(str) {
+          try {
+            var bytes = new TextEncoder().encode(str);
+            var bin = '';
+            for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+            return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+          } catch (e) {
+            return '';
+          }
+        }
+
+        function enqueue(payload) {
+          try {
+            var raw = localStorage.getItem(Q_KEY);
+            var list = raw ? JSON.parse(raw) : [];
+            if (!Array.isArray(list)) list = [];
+            var now = Math.floor(Date.now() / 1000);
+            list = list.filter(function (it) { return it && it.ts && (now - it.ts) < 86400; });
+            list.push(payload);
+            if (list.length > 20) list = list.slice(list.length - 20);
+            localStorage.setItem(Q_KEY, JSON.stringify(list));
+          } catch (e) {}
+        }
+
+        function sendPixel(payload) {
+          try {
+            var copy = Object.assign({}, payload, { tr: 'pixel' });
+            var b64 = toB64Url(JSON.stringify(copy));
+            if (b64 && b64.length < 3500) {
+              var img = new Image();
+              img.src = activePixelEp() + '?d=' + encodeURIComponent(b64);
+            }
+          } catch (e) {}
+        }
+
+        function sendFetch(ep, payload, onFail, check404) {
+          try {
+            var data = JSON.stringify(payload);
+            fetch(ep, {
+              method: 'POST',
+              body: data,
+              keepalive: true,
+              mode: ep === FP_ENDPOINT ? 'same-origin' : 'cors',
+              credentials: 'omit',
+              headers: { 'Content-Type': 'text/plain;charset=UTF-8' }
+            }).then(function (res) {
+              if (check404 && (res.status === 404 || res.status === 405)) {
+                setFpMode('0');
+                sendFetch(ENDPOINT, payload, onFail, false);
+                return;
+              }
+              if (check404 && res.status >= 200 && res.status < 300) {
+                setFpMode('1');
+              }
+              if (res.status >= 500 && onFail) onFail();
+            }).catch(function () {
+              if (onFail) onFail();
+            });
+          } catch (e) {
+            if (onFail) onFail();
+          }
+        }
+
+        function sendEvent(payload, isNavClick) {
+          payload.id = payload.id || uid();
+          payload.ts = payload.ts || Math.floor(Date.now() / 1000);
+          payload.sr = payload.sr || getSessionRef();
+          if (
+            navigator.webdriver ||
+            window._phantom ||
+            window.__nightmare ||
+            window.callPhantom ||
+            /HeadlessChrome/i.test(navigator.userAgent || '')
+          ) payload.wd = 1;
+
+          var fpMode = getFpMode();
+          // Sur le 1er pageview de la session, on sonde /v1/m via fetch pour auto-détecter Cloudflare Pages
+          if (!isNavClick && fpMode === null) {
+            payload.tr = 'fetch';
+            sendFetch(FP_ENDPOINT, payload, function () {
+              enqueue(payload);
+              sendPixel(payload);
+            }, true);
+            return;
+          }
+
+          var ep = activePostEp();
+          var sent = false;
+          if (navigator.sendBeacon) {
+            try {
+              payload.tr = payload.tr || 'beacon';
+              sent = navigator.sendBeacon(ep, new Blob([JSON.stringify(payload)], { type: 'text/plain;charset=UTF-8' }));
+            } catch (e) {
+              sent = false;
+            }
+          }
+          if (!sent) {
+            payload.tr = 'fetch';
+            sendFetch(ep, payload, function () {
+              enqueue(payload);
+              sendPixel(payload);
+            }, ep === FP_ENDPOINT && fpMode === null);
+          }
+        }
+
+        function flushQueue() {
+          try {
+            var raw = localStorage.getItem(Q_KEY);
+            if (!raw) return;
+            var list = JSON.parse(raw);
+            if (!Array.isArray(list) || !list.length) return;
+            localStorage.removeItem(Q_KEY);
+            var now = Math.floor(Date.now() / 1000);
+            var ep = activePostEp();
+            list.forEach(function (item) {
+              if (!item || !item.ts || (now - item.ts) >= 86400) return;
+              item.tr = 'retry';
+              sendFetch(ep, item, function () { enqueue(item); }, false);
+            });
+          } catch (e) {}
+        }
+
+        function detectPos(el) {
+          var explicit = el.getAttribute('data-track-pos');
+          if (explicit) return explicit;
+          if (el.closest('#sticky-mobile-cta')) return 'sticky-mobile';
+          if (el.closest('table')) return 'tableau-comparatif';
+          if (el.closest('article')) return 'article-cta';
+          return 'bouton-amazon';
+        }
+
+        function extractAsin(el, href) {
+          var explicit = el.getAttribute('data-asin');
+          if (explicit) return explicit.toUpperCase();
+          var m = href && href.match(/\/(?:dp|gp\/product|gp\/aw\/d|exec\/obidos\/ASIN)\/([A-Z0-9]{10})/i);
+          return m ? m[1].toUpperCase() : '';
+        }
+
+        function trackPageview() {
+          sendEvent({
+            t: 'pageview',
+            s: host,
+            p: location.pathname || '/',
+            r: document.referrer || ''
+          }, false);
+          setTimeout(flushQueue, 350);
+        }
+
+        if (document.visibilityState === 'prerender') {
+          document.addEventListener('prerenderingchange', trackPageview, { once: true });
+        } else {
+          trackPageview();
+        }
+
+        var lastClickKey = '';
+        var lastClickAt = 0;
+
+        function handleLinkInteraction(ev) {
+          if (ev.type === 'auxclick' && ev.button !== 1) return;
+          var link = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+          if (!link) return;
+          var href = link.getAttribute('href') || '';
+          var rel = (link.getAttribute('rel') || '').toLowerCase();
+          var isAff = rel.indexOf('sponsored') !== -1 || /(?:amazon\.|amzn\.to)/i.test(href);
+          if (!isAff) return;
+
+          var asin = extractAsin(link, href);
+          var pos = detectPos(link);
+          var key = (asin || href) + '|' + pos;
+          var nowMs = Date.now();
+          if (key === lastClickKey && (nowMs - lastClickAt) < 1500) return;
+          lastClickKey = key;
+          lastClickAt = nowMs;
+
+          var title = link.getAttribute('data-track-title') || '';
+          if (!title) {
+            var card = link.closest('tr, article, section, div');
+            var h = card ? card.querySelector('h1, h2, h3, h4') : null;
+            title = (h ? h.textContent : document.title) || '';
+          }
+
+          sendEvent({
+            t: 'click',
+            s: host,
+            p: location.pathname || '/',
+            u: href,
+            a: asin,
+            title: title.trim().slice(0, 180),
+            pos: pos,
+            r: document.referrer || ''
+          }, true);
+        }
+
+        document.addEventListener('click', handleLinkInteraction, { capture: true, passive: true });
+        document.addEventListener('auxclick', handleLinkInteraction, { capture: true, passive: true });
+      })();
+    </script>
+    <!-- SITE-FACTORY-TRACKER-END -->
+
+    <slot name="after-body" />
+  </body>
 </html>

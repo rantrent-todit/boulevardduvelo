@@ -1,18 +1,19 @@
-RewriteEngine On
-RewriteBase /
-
-# Force HTTPS
-RewriteCond %{HTTPS} off
-RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
-
-# 1. Empêcher les boucles infinies et supprimer index.html des URLs
-RewriteCond %{REQUEST_URI} ^(.*)/index\.html$
-RewriteRule ^(.*)index\.html$ /%1/ [R=301,L]
-
-# 2. Force le slash final (uniquement si ce n'est pas un fichier réel)
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_URI} !(\.[a-zA-Z0-9]{1,5}|/)$
-RewriteRule ^(.*)$ %{REQUEST_URI}/ [L,R=301]
-
-# 3. Gestion propre du 404
+# Gestion de la page 404
 ErrorDocument 404 /404.html
+
+# Compression Gzip
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript
+</IfModule>
+
+# Cache-Control pour les assets statiques
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 month"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+</IfModule>

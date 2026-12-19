@@ -1,18 +1,25 @@
-// @ts-check
 import { defineConfig } from 'astro/config';
-
-import tailwindcss from '@tailwindcss/vite';
-
+import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
+import { siteConfig } from './src/config/site.config';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://boulevardduvelo.fr/',
+  site: siteConfig.siteDomain,
+  output: 'static',
   trailingSlash: 'always',
-
-  vite: {
-    plugins: [tailwindcss()]
+  redirects: {
+    // Redirections 301 des anciens slugs produits dédoublonnés (même ASIN)
+    '/avis/lohang-velo-electrique-vtt-26-pouces/': '/avis/lohang-vtt-electrique-26-pouces/',
+    '/avis/lohang-velo-electrique-vtt-26/': '/avis/lohang-vtt-electrique-26-pouces/',
+    '/avis/lohang-velo-electrique-vtt/': '/avis/lohang-vtt-electrique-26-pouces/',
+    '/avis/lohang-vtt-electrique-26/': '/avis/lohang-vtt-electrique-26-pouces/',
+    '/avis/lohang-vtt-electrique-adultes-26-pouces/': '/avis/lohang-vtt-electrique-26-pouces/',
+    '/avis/touroll-j1j1-st-velo-electrique/': '/avis/touroll-j1/',
+    '/avis/touroll-j1j1-st/': '/avis/touroll-j1/',
+    '/avis/yose-power-kit-de-conversion-vae/': '/avis/yose-power-kit-de-conversion-velo-electrique/',
+    '/comparatifs/velo-longtail-electrique/': '/comparatifs/',
+    '/comparatifs/velo-electrique-2-places/': '/comparatifs/',
   },
-
-  integrations: [sitemap()]
+  integrations: [tailwind(), sitemap()],
 });

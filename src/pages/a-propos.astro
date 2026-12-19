@@ -1,46 +1,63 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Breadcrumb from '../components/Breadcrumb.astro';
+import { siteConfig } from '../config/site.config';
 
-const breadcrumbItems = [
-	{ label: "Accueil", href: "/" },
-	{ label: "À propos" }
+const breadcrumbs = [
+  { name: "Accueil", url: "/" },
+  { name: "À propos" }
 ];
 ---
 
-<Layout title="À propos — boulevardduvelo.fr" description="Découvrez l'histoire de boulevardduvelo.fr et notre engagement pour vous aider à choisir le meilleur vélo électrique.">
-	<div class="container mx-auto px-4 py-8">
-		<Breadcrumb items={breadcrumbItems} />
-		
-        <div class="max-w-3xl mx-auto py-12">
-            <h1 class="text-4xl font-bold mb-8">Notre Histoire & Engagement</h1>
-            
-            <div class="prose lg:prose-lg prose-slate">
-                <p>
-                    Bienvenue sur <strong>boulevardduvelo.fr</strong>, votre guide spécialisé dans la mobilité électrique urbaine et de loisir.
-                </p>
-                <p>
-                    Passionnés de cyclisme et convaincus que le vélo électrique est la solution de transport la plus écologique et efficace pour nos villes, nous avons créé ce site pour simplifier votre choix.
-                </p>
+<Layout
+  title={`À propos de ${siteConfig.siteName} : Notre Méthodologie & Transparence`}
+  description="Découvrez l'histoire de Boulevard du Vélo, notre méthodologie de tests indépendants sur les vélos électriques et notre transparence sur l'affiliation."
+  breadcrumbs={breadcrumbs}
+>
+  <article class="max-w-4xl mx-auto">
+    <header class="mb-10 bg-white rounded-3xl p-7 sm:p-10 border border-slate-200 shadow-xs">
+      <span class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-brand bg-brand-light px-3 py-1 rounded-full mb-4">
+        Transparence & Méthodologie E-E-A-T
+      </span>
+      <h1 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight leading-tight">
+        Notre Histoire & Engagement Éditorial
+      </h1>
+      <p class="mt-4 text-slate-600 text-base sm:text-lg leading-relaxed">
+        Bienvenue sur <strong>{siteConfig.siteName}</strong>, votre guide indépendant dédié à la mobilité à assistance électrique, aux vélos urbains, aux VTTAE, aux batteries et aux kits de conversion.
+      </p>
+    </header>
 
-                <h2>Pourquoi boulevardduvelo.fr ?</h2>
-                <p>
-                    Le marché du vélo à assistance électrique (VAE) explose, et il est parfois difficile de s'y retrouver entre les différentes marques, technologies de moteurs et capacités de batteries. Notre mission est de décortiquer les fiches techniques et de synthétiser les avis utilisateurs pour vous proposer des comparatifs clairs et impartiaux.
-                </p>
+    <div class="bg-white rounded-3xl p-7 sm:p-10 border border-slate-200 shadow-xs prose prose-slate max-w-none prose-headings:font-black prose-headings:text-slate-900 prose-a:text-brand">
+      <h2>Pourquoi Boulevard du Vélo existe ?</h2>
+      <p>
+        Le marché du vélo à assistance électrique (VAE) s'est considérablement diversifié : vélos urbains à cadre bas, VTT tout suspendus, modèles pliants compacts pour l'intermodalité, draisiennes électriques, batteries de remplacement et kits de motorisation. Entre des fiches techniques parfois incomplètes et des promesses marketing difficiles à vérifier, il est vite complexe de faire un choix rationnel.
+      </p>
+      <p>
+        Notre mission est simple : décortiquer les caractéristiques techniques clés (couple moteur, capacité réelle de la batterie en Wh, qualité du freinage, géométrie du cadre, poids et fiabilité des composants) et croiser ces données avec les retours vérifiés d'utilisateurs sur la durée pour produire des <a href="/comparatifs/">comparatifs structurés</a> et des <a href="/avis/">tests détaillés</a>.
+      </p>
 
-                <h2>Notre modèle économique</h2>
-                <p>
-                    Pour maintenir ce site gratuit et produire des contenus de qualité, nous utilisons l'affiliation. Lorsque vous cliquez sur un bouton "Vérifiez le prix sur Amazon" et que vous effectuez un achat, nous percevons une petite commission sans aucun surcoût pour vous.
-                </p>
-                <p>
-                    Cette transparence est au cœur de notre démarche E-E-A-T (Expertise, Expérience, Autorité, Fiabilité) demandée par Google pour garantir un contenu utile et honnête.
-                </p>
+      <h2>Notre méthodologie d'évaluation indépendante</h2>
+      <p>
+        Chaque fiche produit publiée sur Boulevard du Vélo suit une grille d'analyse homogène :
+      </p>
+      <ul>
+        <li><strong>Motorisation et comportement routier :</strong> couple en Nm, progressivité de l'assistance, tenue en côte et réactivité du capteur.</li>
+        <li><strong>Batterie et autonomie réelle :</strong> capacité en Wh, facilité de retrait pour la recharge, temps de charge et endurance estimée selon le profil d'utilisation.</li>
+        <li><strong>Confort et sécurité :</strong> type de freins (disques mécaniques ou hydrauliques), suspensions, section des pneus, éclairage et ergonomie générale.</li>
+        <li><strong>Retours d'expérience vérifiés :</strong> synthèse factuelle des points forts et points de vigilance remontés par les cyclistes après plusieurs semaines d'utilisation.</li>
+      </ul>
 
-                <h2>Nous contacter</h2>
-                <p>
-                    Une question ? Un modèle que vous aimeriez voir analysé ? N'hésitez pas à nous suivre dans nos aventures cyclistes.
-                </p>
-            </div>
-        </div>
-	</div>
+      <h2>Notre modèle économique en toute transparence</h2>
+      <p>
+        L'accès à l'ensemble de nos guides, comparatifs et fiches techniques est entièrement gratuit. Pour financer l'hébergement, la veille produit et la rédaction de nos dossiers, {siteConfig.siteName} participe au Programme Partenaires d'Amazon EU. Lorsque vous cliquez sur un bouton « Vérifiez le prix sur Amazon » et effectuez un achat éligible, nous percevons une commission sans aucun surcoût pour vous.
+      </p>
+      <p>
+        Ce modèle n'influence jamais nos analyses : nous signalons systématiquement les limites de chaque modèle (poids élevé, fourche basique, autonomie moindre en mode maximal, encombrement) afin que vous choisissiez un vélo réellement adapté à votre usage.
+      </p>
+
+      <h2>Aller plus loin dans votre choix</h2>
+      <p>
+        Vous hésitez encore entre plusieurs catégories de vélos électriques ? Consultez notre <a href="/guide-achat/">guide d'achat complet</a>, explorez nos <a href="/comparatifs/">comparatifs par usage</a> ou parcourez l'ensemble de nos <a href="/avis/">avis et tests vérifiés</a>.
+      </p>
+    </div>
+  </article>
 </Layout>

@@ -1,71 +1,75 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
-@import "tailwindcss";
-@plugin "@tailwindcss/typography";
-
-@theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  
-  --color-brand: #4f46e5; /* Professional Indigo */
-  --color-brand-hover: #4338ca;
-  
-  --color-slate-50: #f8fafc;
-  --color-slate-100: #f1f5f9;
-  --color-slate-200: #e2e8f0;
-  --color-slate-900: #0f172a;
-
-  --radius-xl: 0.75rem;
-  --radius-2xl: 1rem;
-  --radius-3xl: 1.5rem;
-
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
-}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+    color: #1e293b;
+    background-color: #fafaf8;
+  }
+  
   body {
-    @apply font-sans text-slate-900 bg-white antialiased selection:bg-indigo-100 selection:text-indigo-900;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
   }
 
-  h1, h2, h3, h4 {
-    @apply font-bold tracking-tight text-slate-900;
+  h1, h2, h3, h4, h5, h6 {
+    color: #0f172a;
+    letter-spacing: -0.025em;
   }
 }
 
-@layer utilities {
-  .container {
-    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
-  }
+.badge-winner {
+  background: linear-gradient(135deg, var(--color-primary, #1e40af) 0%, var(--color-primary-hover, #1d4ed8) 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 14px 0 rgba(0, 0, 0, 0.2);
+}
 
-  .glass {
-    @apply bg-white/80 backdrop-blur-md border border-slate-200/50;
-  }
-  
-  .badge {
-    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-indigo-50 text-indigo-700 border border-indigo-100;
-  }
+.badge-top-pick {
+  background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 14px 0 rgba(22, 163, 74, 0.3);
+}
 
-  /* Enhanced Prose for SaaS editorial feel */
-  .prose-premium {
-    @apply prose prose-slate prose-lg max-w-none;
-    @apply prose-headings:text-slate-900 prose-headings:font-extrabold prose-headings:tracking-tight prose-headings:mb-6 prose-headings:mt-12;
-    @apply prose-p:text-slate-500 prose-p:leading-relaxed prose-p:mb-8 prose-p:font-medium;
-    @apply prose-strong:text-slate-900 prose-strong:font-bold;
-    @apply prose-a:text-indigo-600 prose-a:no-underline hover:prose-a:underline prose-a:font-bold;
-    @apply prose-ul:list-none prose-ul:pl-0 prose-ul:space-y-4;
-    @apply prose-li:relative prose-li:pl-8 prose-li:text-slate-500 prose-li:font-medium;
-  }
+.cta-pulse {
+  position: relative;
+}
 
-  .prose-premium ul li::before {
-    content: "";
-    @apply absolute left-0 top-3 w-2 h-2 rounded-full bg-indigo-500;
-  }
+.cta-pulse::after {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  border-radius: inherit;
+  border: 2px solid var(--color-accent, #f59e0b);
+  animation: pulse-ring 2.5s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+  pointer-events: none;
+}
 
-  .prose-premium h2 {
-    @apply text-3xl pb-4 border-b border-slate-100;
-  }
+@keyframes pulse-ring {
+  0% { transform: scale(0.98); opacity: 0.8; }
+  50% { transform: scale(1.04); opacity: 0; }
+  100% { transform: scale(0.98); opacity: 0; }
+}
 
-  .prose-premium h3 {
-    @apply text-xl text-indigo-600 uppercase tracking-wider font-black;
-  }
+/* Scrollbar discrète */
+.table-scrollbar::-webkit-scrollbar,
+.no-scrollbar::-webkit-scrollbar {
+  height: 4px;
+}
+.table-scrollbar::-webkit-scrollbar-track,
+.no-scrollbar::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 9999px;
+}
+.table-scrollbar::-webkit-scrollbar-thumb,
+.no-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
 }

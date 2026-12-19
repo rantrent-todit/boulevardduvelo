@@ -1,11 +1,11 @@
 export function slugify(text: string): string {
   return text
     .toString()
-    .normalize('NFD')                   // split accented characters into their base characters and diacritical marks
-    .replace(/[\u0300-\u036f]/g, '')     // remove all the accents, which happen to be all in the \u03xx range
-    .trim()                              // trim leading or trailing whitespace
-    .toLowerCase()                       // convert to lowercase
-    .replace(/[^a-z0-9 -]/g, '')         // remove non-alphanumeric characters
-    .replace(/\s+/g, '-')                // replace spaces with hyphens
-    .replace(/-+/g, '-');                // remove consecutive hyphens
+    .normalize('NFD') // Sépare les accents des lettres
+    .replace(/[\u0300-\u036f]/g, '') // Supprime les accents
+    .toLowerCase()
+    .trim()
+    .replace(/\s+/g, '-') // Remplace les espaces par des tirets
+    .replace(/[^\w-]+/g, '') // Supprime les caractères spéciaux
+    .replace(/--+/g, '-'); // Évite les doubles tirets
 }

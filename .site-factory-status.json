@@ -1,0 +1,730 @@
+{
+  "folderName": "boulevardduvelo",
+  "domain": "boulevardduvelo.fr",
+  "siteName": "Boulevard du Vélo",
+  "amazonTag": "amazonwp0b-21",
+  "status": "completed",
+  "startedAt": "2026-12-18T17:22:43.874Z",
+  "lastUpdated": "2026-12-18T17:22:43.874Z",
+  "completedAt": "2026-12-18T17:22:43.874Z",
+  "totalProducts": 63,
+  "completedCount": 63,
+  "products": [
+    {
+      "asin": "B0D66QBX11",
+      "title": "27M204 Vélo Électrique 27,5\\\"",
+      "titre_h1": "Avis 27M204 Vélo Électrique 27,5\\\"",
+      "slug": "27m204-velo-electrique-275",
+      "categories": [
+        "velo-electrique-tout-suspendu"
+      ],
+      "status": "completed",
+      "words": 2187
+    },
+    {
+      "asin": "B09X782BS9",
+      "title": "Argento Mini Max GT",
+      "titre_h1": "Avis Argento Mini Max GT",
+      "slug": "argento-mini-max-gt",
+      "categories": [
+        "velo-electrique-haut-de-gamme"
+      ],
+      "status": "completed",
+      "words": 2096
+    },
+    {
+      "asin": "B0BRCM727R",
+      "title": "Batterie 36V 14Ah Megamo",
+      "titre_h1": "Avis Batterie 36V 14Ah Megamo",
+      "slug": "batterie-36v-14ah-megamo",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2019
+    },
+    {
+      "asin": "B0B5Q76WTH",
+      "title": "Batterie 36V 9Ah pour vélo électrique",
+      "titre_h1": "Avis Batterie 36V 9Ah pour vélo électrique",
+      "slug": "batterie-36v-9ah-pour-velo-electrique",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2208
+    },
+    {
+      "asin": "B0BKKF9Y31",
+      "title": "Batterie 36V Lithium-ION 9Ah-20Ah",
+      "titre_h1": "Avis Batterie 36V Lithium-ION 9Ah-20Ah",
+      "slug": "batterie-36v-lithium-ion-9ah-20ah",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2102
+    },
+    {
+      "asin": "B07NS5WYC6",
+      "title": "Batterie au Lithium Hailong 36V 10.4Ah",
+      "titre_h1": "Avis Batterie au Lithium Hailong 36V 10.4Ah",
+      "slug": "batterie-au-lithium-hailong-36v-104ah",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2078
+    },
+    {
+      "asin": "B0FB8WPXMZ",
+      "title": "Batterie Ebike 24V 12Ah",
+      "titre_h1": "Avis Batterie Ebike 24V 12Ah",
+      "slug": "batterie-ebike-24v-12ah",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2016
+    },
+    {
+      "asin": "B0CDPN1G6F",
+      "title": "Batterie Ebike 48V Hailong 15Ah",
+      "titre_h1": "Avis Batterie Ebike 48V Hailong 15Ah",
+      "slug": "batterie-ebike-48v-hailong-15ah",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2208
+    },
+    {
+      "asin": "B0CZQKXXPR",
+      "title": "Batterie Electrique Hailong 36V 15Ah",
+      "titre_h1": "Avis Batterie Electrique Hailong 36V 15Ah",
+      "slug": "batterie-electrique-hailong-36v-15ah",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2191
+    },
+    {
+      "asin": "B0BKK8M1F6",
+      "title": "Batterie Li-ION 24V 12Ah",
+      "titre_h1": "Avis Batterie Li-ION 24V 12Ah",
+      "slug": "batterie-li-ion-24v-12ah",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2175
+    },
+    {
+      "asin": "B0BKKJJY4P",
+      "title": "Batterie Li-Ion 24V 17.5Ah",
+      "titre_h1": "Avis Batterie Li-Ion 24V 17.5Ah",
+      "slug": "batterie-li-ion-24v-175ah",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2509
+    },
+    {
+      "asin": "B0BKK6FXSC",
+      "title": "Batterie Lithium-ION 36V 12Ah",
+      "titre_h1": "Avis Batterie Lithium-ION 36V 12Ah",
+      "slug": "batterie-lithium-ion-36v-12ah",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2277
+    },
+    {
+      "asin": "B0DVSZ48K5",
+      "title": "Batterie Lithium RichBit TOP-860 36V",
+      "titre_h1": "Avis Batterie Lithium RichBit TOP-860 36V",
+      "slug": "batterie-lithium-richbit-top-860-36v",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2422
+    },
+    {
+      "asin": "B0C49FPPVD",
+      "title": "Batterie Phylion XH370-10J/13J 36V 13Ah",
+      "titre_h1": "Avis Batterie Phylion XH370-10J/13J 36V 13Ah",
+      "slug": "batterie-phylion-xh370-10j13j-36v-13ah",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2146
+    },
+    {
+      "asin": "B0FNK4512F",
+      "title": "Batterie Remplacement 36V 13Ah",
+      "titre_h1": "Avis Batterie Remplacement 36V 13Ah",
+      "slug": "batterie-remplacement-36v-13ah",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2305
+    },
+    {
+      "asin": "B0DMTLS12G",
+      "title": "Boîtier Supérieur Retro 38L",
+      "titre_h1": "Avis Boîtier Supérieur Retro 38L",
+      "slug": "boitier-superieur-retro-38l",
+      "categories": [
+        "sacoche-pour-velo-electrique"
+      ],
+      "status": "completed",
+      "words": 2149
+    },
+    {
+      "asin": "B0CFVFCPNZ",
+      "title": "CityBike C5 Centro",
+      "titre_h1": "Avis CityBike C5 Centro",
+      "slug": "citybike-c5-centro",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "status": "completed",
+      "words": 2215
+    },
+    {
+      "asin": "B0D8NTSRL1",
+      "title": "Cysum Cityrun",
+      "titre_h1": "Avis Cysum Cityrun",
+      "slug": "cysum-cityrun",
+      "categories": [
+        "velo-electrique-pour-femme"
+      ],
+      "status": "completed",
+      "words": 2372
+    },
+    {
+      "asin": "B0F28ZXMTQ",
+      "title": "Cysum X-City 26''",
+      "titre_h1": "Avis Cysum X-City 26''",
+      "slug": "cysum-x-city-26",
+      "categories": [
+        "velo-electrique-pour-femme"
+      ],
+      "status": "completed",
+      "words": 2544
+    },
+    {
+      "asin": "B0FQNQ6KWB",
+      "title": "Cysum X-City",
+      "titre_h1": "Avis Cysum X-City",
+      "slug": "cysum-x-city",
+      "categories": [
+        "velo-electrique-pour-femme"
+      ],
+      "status": "completed",
+      "words": 2433
+    },
+    {
+      "asin": "B0F1DH67HY",
+      "title": "Draisienne Électrique RIRIBIKE RTX3 24V",
+      "titre_h1": "Avis Draisienne Électrique RIRIBIKE RTX3 24V",
+      "slug": "draisienne-electrique-riribike-rtx3-24v",
+      "categories": [
+        "velo-electrique-sans-pedale"
+      ],
+      "status": "completed",
+      "words": 2198
+    },
+    {
+      "asin": "B0F1DGDFGG",
+      "title": "Draisienne électrique RIRIBIKE RTX3",
+      "titre_h1": "Avis Draisienne électrique RIRIBIKE RTX3",
+      "slug": "draisienne-electrique-riribike-rtx3",
+      "categories": [
+        "velo-electrique-sans-pedale"
+      ],
+      "status": "completed",
+      "words": 2079
+    },
+    {
+      "asin": "B0F197LRWF",
+      "title": "Draisienne électrique RIRIBIKE RTX6 24V",
+      "titre_h1": "Avis Draisienne électrique RIRIBIKE RTX6 24V",
+      "slug": "draisienne-electrique-riribike-rtx6-24v",
+      "categories": [
+        "velo-electrique-sans-pedale"
+      ],
+      "status": "completed",
+      "words": 2217
+    },
+    {
+      "asin": "B0FP5G69J4",
+      "title": "DYU D3S Vélo Électrique Pliant 14\\\"",
+      "titre_h1": "Avis DYU D3S Vélo Électrique Pliant 14\\\"",
+      "slug": "dyu-d3s-velo-electrique-pliant-14",
+      "categories": [
+        "velo-electrique-pour-femme"
+      ],
+      "status": "completed",
+      "words": 2168
+    },
+    {
+      "asin": "B0DDP5JKPS",
+      "title": "E-bike R8SE",
+      "titre_h1": "Avis E-bike R8SE",
+      "slug": "e-bike-r8se",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "status": "completed",
+      "words": 2143
+    },
+    {
+      "asin": "B0CQC25F7V",
+      "title": "Eleglide Mopride 2",
+      "titre_h1": "Avis Eleglide Mopride 2",
+      "slug": "eleglide-mopride-2",
+      "categories": [
+        "velo-electrique-tout-suspendu"
+      ],
+      "status": "completed",
+      "words": 2359
+    },
+    {
+      "asin": "B09ZP6ZLNF",
+      "title": "Eleglide T1 Step-Thru",
+      "titre_h1": "Avis Eleglide T1 Step-Thru",
+      "slug": "eleglide-t1-step-thru",
+      "categories": [
+        "velo-electrique-pour-femme"
+      ],
+      "status": "completed",
+      "words": 2262
+    },
+    {
+      "asin": "B0F3DCVHNW",
+      "title": "Eleglide T2 Vélo Électrique",
+      "titre_h1": "Avis Eleglide T2 Vélo Électrique",
+      "slug": "eleglide-t2-velo-electrique",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "status": "completed",
+      "words": 2449
+    },
+    {
+      "asin": "B0D93VSGZ3",
+      "title": "EMotorad Plymouth",
+      "titre_h1": "Avis EMotorad Plymouth",
+      "slug": "emotorad-plymouth",
+      "categories": [
+        "velo-electrique-pour-femme"
+      ],
+      "status": "completed",
+      "words": 2231
+    },
+    {
+      "asin": "B0DTKQ66YL",
+      "title": "EMotorad T-Rex Air",
+      "titre_h1": "Avis EMotorad T-Rex Air",
+      "slug": "emotorad-t-rex-air",
+      "categories": [
+        "velo-electrique-tout-suspendu"
+      ],
+      "status": "completed",
+      "words": 2169
+    },
+    {
+      "asin": "B0DSJR1R1N",
+      "title": "EMotorad Toledo",
+      "titre_h1": "Avis EMotorad Toledo",
+      "slug": "emotorad-toledo",
+      "categories": [
+        "velo-electrique-pour-femme"
+      ],
+      "status": "completed",
+      "words": 2351
+    },
+    {
+      "asin": "B0DLJY2KSF",
+      "title": "HYPERGOGO Challenger 12 Plus",
+      "titre_h1": "Avis HYPERGOGO Challenger 12 Plus",
+      "slug": "hypergogo-challenger-12-plus",
+      "categories": [
+        "velo-electrique-style-moto",
+        "velo-electrique-sans-pedale"
+      ],
+      "status": "completed",
+      "words": 2340
+    },
+    {
+      "asin": "B07PX73NLP",
+      "title": "Legend Ebikes Etna",
+      "titre_h1": "Avis Legend Ebikes Etna",
+      "slug": "legend-ebikes-etna",
+      "categories": [
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "status": "completed",
+      "words": 2139
+    },
+    {
+      "asin": "B0778Q5F7V",
+      "title": "LEGEND EBIKES Milano",
+      "titre_h1": "Avis LEGEND EBIKES Milano",
+      "slug": "legend-ebikes-milano",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "status": "completed",
+      "words": 2639
+    },
+    {
+      "asin": "B0778P5YST",
+      "title": "LEGEND EBIKES Monza",
+      "titre_h1": "Avis LEGEND EBIKES Monza",
+      "slug": "legend-ebikes-monza",
+      "categories": [
+        "velo-electrique-haut-de-gamme",
+        "velo-electrique-pour-femme"
+      ],
+      "status": "completed",
+      "words": 1930
+    },
+    {
+      "asin": "B07NJVS811",
+      "title": "LEGEND EBIKES Siena",
+      "titre_h1": "Avis LEGEND EBIKES Siena",
+      "slug": "legend-ebikes-siena",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "status": "completed",
+      "words": 2190
+    },
+    {
+      "asin": "B0D9NV8TLB",
+      "title": "Lohang Vélo Électrique Adulte",
+      "titre_h1": "Avis Lohang Vélo Électrique Adulte",
+      "slug": "lohang-velo-electrique-adulte",
+      "categories": [
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "status": "completed",
+      "words": 2293
+    },
+    {
+      "asin": "B0DFQBQ7Z1",
+      "title": "Lohang Vélo Électrique Adultes 26 Pouces",
+      "titre_h1": "Avis Lohang Vélo Électrique Adultes 26 Pouces",
+      "slug": "lohang-velo-electrique-adultes-26-pouces",
+      "categories": [
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "status": "completed",
+      "words": 1922
+    },
+    {
+      "asin": "B0DFYTKLZB",
+      "title": "Lohang VTT Électrique 26 pouces",
+      "titre_h1": "Avis Lohang VTT Électrique 26 pouces",
+      "slug": "lohang-vtt-electrique-26-pouces",
+      "categories": [
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "status": "completed",
+      "words": 2325
+    },
+    {
+      "asin": "B09STYG3LB",
+      "title": "Nilox E-Bike X8 Plus",
+      "titre_h1": "Avis Nilox E-Bike X8 Plus",
+      "slug": "nilox-e-bike-x8-plus",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "status": "completed",
+      "words": 2286
+    },
+    {
+      "asin": "B0FG2CBYD4",
+      "title": "Oryxearth Pedelec",
+      "titre_h1": "Avis Oryxearth Pedelec",
+      "slug": "oryxearth-pedelec",
+      "categories": [
+        "velo-electrique-style-moto",
+        "velo-electrique-tout-suspendu"
+      ],
+      "status": "completed",
+      "words": 2161
+    },
+    {
+      "asin": "B0DRVGWF4F",
+      "title": "SEASON Batterie de rechange Ebike 36V",
+      "titre_h1": "Avis SEASON Batterie de rechange Ebike 36V",
+      "slug": "season-batterie-de-rechange-ebike-36v",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 1955
+    },
+    {
+      "asin": "B09XHKDB8X",
+      "title": "SEASON E-Bike Batterie 36V 10.4Ah/14Ah",
+      "titre_h1": "Avis SEASON E-Bike Batterie 36V 10.4Ah/14Ah",
+      "slug": "season-e-bike-batterie-36v-104ah14ah",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2575
+    },
+    {
+      "asin": "B0CWRHYNPD",
+      "title": "SEASON E-Bike Batterie 36V",
+      "titre_h1": "Avis SEASON E-Bike Batterie 36V",
+      "slug": "season-e-bike-batterie-36v",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2309
+    },
+    {
+      "asin": "B0D9YB5377",
+      "title": "SEASON Ebike Kit de Conversion",
+      "titre_h1": "Avis SEASON Ebike Kit de Conversion",
+      "slug": "season-ebike-kit-de-conversion",
+      "categories": [
+        "roues-electrique-pour-velo",
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2213
+    },
+    {
+      "asin": "B07V36X716",
+      "title": "SEASON Hailong Batterie 36V",
+      "titre_h1": "Avis SEASON Hailong Batterie 36V",
+      "slug": "season-hailong-batterie-36v",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2087
+    },
+    {
+      "asin": "B0D5HNT7RJ",
+      "title": "Touroll J1",
+      "titre_h1": "Avis Touroll J1",
+      "slug": "touroll-j1",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "status": "completed",
+      "words": 2307
+    },
+    {
+      "asin": "B0GGHF277W",
+      "title": "Touroll S2 Pro",
+      "titre_h1": "Avis Touroll S2 Pro",
+      "slug": "touroll-s2-pro",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "status": "completed",
+      "words": 2344
+    },
+    {
+      "asin": "B0D5PVVSVH",
+      "title": "Touroll U1 Vélo Électrique",
+      "titre_h1": "Avis Touroll U1 Vélo Électrique",
+      "slug": "touroll-u1-velo-electrique",
+      "categories": [
+        "velo-electrique-tout-suspendu"
+      ],
+      "status": "completed",
+      "words": 2354
+    },
+    {
+      "asin": "B0FCFRQKDX",
+      "title": "Touroll Urbano 3",
+      "titre_h1": "Avis Touroll Urbano 3",
+      "slug": "touroll-urbano-3",
+      "categories": [
+        "velo-electrique-pour-femme",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "status": "completed",
+      "words": 2336
+    },
+    {
+      "asin": "B07N7PKC5V",
+      "title": "UrbanGlide Draisienne e-Bike 140 Black",
+      "titre_h1": "Avis UrbanGlide Draisienne e-Bike 140 Black",
+      "slug": "urbanglide-draisienne-e-bike-140-black",
+      "categories": [
+        "velo-electrique-sans-pedale"
+      ],
+      "status": "completed",
+      "words": 2055
+    },
+    {
+      "asin": "B0DBVSS18G",
+      "title": "URBANGLIDE eBike 140",
+      "titre_h1": "Avis URBANGLIDE eBike 140",
+      "slug": "urbanglide-ebike-140",
+      "categories": [
+        "velo-electrique-sans-pedale"
+      ],
+      "status": "completed",
+      "words": 1931
+    },
+    {
+      "asin": "B0DSN6ZJXT",
+      "title": "Vélo électrique 20x4.0 Pouces A20PRO",
+      "titre_h1": "Avis Vélo électrique 20x4.0 Pouces A20PRO",
+      "slug": "velo-electrique-20x40-pouces-a20pro",
+      "categories": [
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-style-moto"
+      ],
+      "status": "completed",
+      "words": 2041
+    },
+    {
+      "asin": "B0CL9LP9HD",
+      "title": "Vélo Électrique 28' EG31",
+      "titre_h1": "Avis Vélo Électrique 28' EG31",
+      "slug": "velo-electrique-28-eg31",
+      "categories": [
+        "velo-electrique-pour-femme"
+      ],
+      "status": "completed",
+      "words": 1932
+    },
+    {
+      "asin": "B0CXJBKHLM",
+      "title": "Vélo Électrique A20 Pliable",
+      "titre_h1": "Avis Vélo Électrique A20 Pliable",
+      "slug": "velo-electrique-a20-pliable",
+      "categories": [
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-style-moto"
+      ],
+      "status": "completed",
+      "words": 2328
+    },
+    {
+      "asin": "B0F18KS9SK",
+      "title": "Vélo Électrique Double Moteur 52V",
+      "titre_h1": "Avis Vélo Électrique Double Moteur 52V",
+      "slug": "velo-electrique-double-moteur-52v",
+      "categories": [
+        "velo-electrique-style-moto",
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "status": "completed",
+      "words": 2342
+    },
+    {
+      "asin": "B0BR3L8K9W",
+      "title": "Vélo Électrique Pliable 12''/14''",
+      "titre_h1": "Avis Vélo Électrique Pliable 12''/14''",
+      "slug": "velo-electrique-pliable-1214",
+      "categories": [
+        "velo-electrique-sans-pedale"
+      ],
+      "status": "completed",
+      "words": 2297
+    },
+    {
+      "asin": "B0BVVTJWL8",
+      "title": "Vélo Électrique Pliant CEAYA R8",
+      "titre_h1": "Avis Vélo Électrique Pliant CEAYA R8",
+      "slug": "velo-electrique-pliant-ceaya-r8",
+      "categories": [
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-style-moto"
+      ],
+      "status": "completed",
+      "words": 2407
+    },
+    {
+      "asin": "B0D5DNF25K",
+      "title": "vhbw Chargeur Bosch PowerPack 400/500",
+      "titre_h1": "Avis vhbw Chargeur Bosch PowerPack 400/500",
+      "slug": "vhbw-chargeur-bosch-powerpack-400500",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2066
+    },
+    {
+      "asin": "B0DWSLSPCF",
+      "title": "VTT Électrique A20PRO",
+      "titre_h1": "Avis VTT Électrique A20PRO",
+      "slug": "vtt-electrique-a20pro",
+      "categories": [
+        "velo-electrique-tout-suspendu",
+        "velo-electrique-haut-de-gamme"
+      ],
+      "status": "completed",
+      "words": 2114
+    },
+    {
+      "asin": "B01ITGAXTY",
+      "title": "YOSE POWER Batterie Ebike Hailong",
+      "titre_h1": "Avis YOSE POWER Batterie Ebike Hailong",
+      "slug": "yose-power-batterie-ebike-hailong",
+      "categories": [
+        "batterie-pour-velos-electrique"
+      ],
+      "status": "completed",
+      "words": 2428
+    },
+    {
+      "asin": "B07N62QPWX",
+      "title": "YOSE POWER Kit Conversion Vélo Électrique",
+      "titre_h1": "Avis YOSE POWER Kit Conversion Vélo Électrique",
+      "slug": "yose-power-kit-conversion-velo-electrique",
+      "categories": [
+        "roues-electrique-pour-velo"
+      ],
+      "status": "completed",
+      "words": 2261
+    },
+    {
+      "asin": "B0D9Y37TCS",
+      "title": "YOSE POWER Kit de Conversion vélo électrique",
+      "titre_h1": "Avis YOSE POWER Kit de Conversion vélo électrique",
+      "slug": "yose-power-kit-de-conversion-velo-electrique",
+      "categories": [
+        "roues-electrique-pour-velo"
+      ],
+      "status": "completed",
+      "words": 2209
+    }
+  ]
+}
