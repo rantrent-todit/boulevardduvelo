@@ -13,7 +13,7 @@ const categoryMap = new Map();
 
 for (const cat of categoryContent) {
   const name = cat.id === HOME_CATEGORY_SLUG
-    ? 'Meilleur vélo électrique femme'
+    ? 'Comparatif : vélo électrique femme'
     : (cat.data.titre_h1 || formatCategoryLabel(cat.id));
   categoryMap.set(cat.id, {
     slug: cat.id,
