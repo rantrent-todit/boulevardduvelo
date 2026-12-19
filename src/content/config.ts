@@ -14,6 +14,7 @@ const produits = defineCollection({
     meta_title: z.string().optional(),
     meta_description: z.string().optional(),
     categories: z.array(z.string()),
+    en_stock: z.boolean().optional(),
     avis_clients: z.array(z.object({
       auteur: z.string(),
       note: z.number().optional().default(5),

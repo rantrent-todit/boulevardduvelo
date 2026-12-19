@@ -5,6 +5,7 @@ marque: "EMotorad"
 description_courte: "Découvrez notre test vérifié du EMotorad Plymouth : cadre bas aluminium 6061, moteur 250W, batterie amovible 420 Wh et autonomie 80 km."
 description_longue: "Le EMotorad Plymouth s'impose comme un vélo à assistance électrique urbain conçu pour conjuguer accessibilité, robustesse et confort au quotidien. Doté d'un cadre bas en aluminium 6061 garanti à vie, d'une motorisation réglementaire de 36V 250W et d'une batterie amovible de 420 Wh offrant jusqu'à 80 km d'autonomie, il répond aux exigences des trajets urbains comme des balades prolongées sur voies vertes."
 categories: ["velo-electrique-pour-femme"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/518RNyuPtYL._AC_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0D93VSGZ3/?tag=amazonwp0b-21"
 meta_title: "Avis EMotorad Plymouth"

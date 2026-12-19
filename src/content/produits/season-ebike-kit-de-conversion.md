@@ -5,6 +5,7 @@ marque: "Season"
 description_courte: "Test vérifié du kit de conversion SEASON Ebike 28 pouces : moteur moyeu arrière 250W/350W, couple 40 Nm et batterie 36V 13Ah ou 18Ah."
 description_longue: "Le SEASON Ebike Kit de Conversion transforme un vélo classique de 28 pouces en véritable vélo à assistance électrique grâce à son moteur moyeu arrière sans balais de 250W ou 350W délivrant 40 Nm de couple. Accompagné d'une batterie 36V disponible en 13Ah ou 18Ah, cet ensemble complet vise les cyclistes urbains et les amateurs de balades qui recherchent une électrification fiable, silencieuse et durable."
 categories: ["roues-electrique-pour-velo","batterie-pour-velos-electrique"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/61JOGBHaqaL._AC_SL1000_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0D9YB5377/?tag=amazonwp0b-21"
 meta_title: "Avis SEASON Ebike Kit de Conversion"

@@ -9,6 +9,7 @@ import StickyMobileCta from '../../components/StickyMobileCta.astro';
 import { slugify } from '../../utils/slugify';
 import { formatCategoryLabel } from '../../utils/formatCategory';
 import { siteConfig } from '../../config/site.config';
+import { sortProductsByQuality, findBestAlternative } from '../../utils/rankProducts';
 
 export async function getStaticPaths() {
   const products = await getCollection('produits');
@@ -22,9 +23,17 @@ const { product } = Astro.props;
 const { Content } = await render(product);
 
 const allProducts = await getCollection('produits');
-const similarProducts = allProducts
-  .filter(p => p.id !== product.id && p.data.categories?.some(cat => product.data.categories?.includes(cat)))
-  .slice(0, 3);
+const isOutOfStock = product.data.en_stock !== true;
+const bestAlternative = isOutOfStock ? findBestAlternative(product, allProducts) : null;
+const effectiveAffiliateUrl = bestAlternative ? bestAlternative.data.lien_affiliation : product.data.lien_affiliation;
+const effectiveCtaTitle = bestAlternative ? bestAlternative.data.titre : product.data.titre;
+const effectiveCtaImage = bestAlternative ? bestAlternative.data.image_url : product.data.image_url;
+
+const similarProducts = sortProductsByQuality(
+  allProducts.filter(
+    p => p.id !== product.id && p.data.categories?.some(cat => product.data.categories?.includes(cat))
+  )
+).slice(0, 3);
 
 const brandName = (product.data.marque && product.data.marque.trim()) || product.data.titre.split(' ')[0] || siteConfig.siteName;
 
@@ -148,9 +157,9 @@ const productJsonLd: Record<string, any> = {
   },
   "offers": {
     "@type": "AggregateOffer",
-    "url": product.data.lien_affiliation,
+    "url": effectiveAffiliateUrl,
     "priceCurrency": "EUR",
-    "availability": "https://schema.org/InStock",
+    "availability": isOutOfStock ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
     "offerCount": 1
   }
 };
@@ -238,25 +247,67 @@ if (realRating) {
         </p>
 
         <!-- CTA Principal Amazon Bento -->
-        <div class="bg-gradient-to-r from-stone-50 via-white to-stone-50 border border-slate-200/90 rounded-2xl p-6 shadow-xs">
-          <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div>
-              <p class="text-xs font-black uppercase tracking-wider text-slate-900 mb-1">
-                Disponibilité & Tarif
-              </p>
-              <p class="text-xs text-slate-600">
-                Offre officielle vérifiée en direct sur Amazon.fr
-              </p>
+        {isOutOfStock && bestAlternative ? (
+          <div class="bg-amber-50/70 border-2 border-amber-300/80 rounded-2xl p-5 sm:p-6 shadow-xs">
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-100 text-amber-900 text-[11px] font-black uppercase tracking-wider mb-3">
+              <span>⚠️ Modèle actuellement indisponible • Meilleure alternative en stock</span>
             </div>
-            <BoutonAmazon 
-              href={product.data.lien_affiliation} 
-              variant="winner"
-              texte="Vérifier le meilleur prix"
-              sousTexte="Livraison rapide • Retour garanti"
-              class="w-full sm:w-auto"
-            />
+            <div class="flex flex-col sm:flex-row items-center gap-4">
+              <a
+                href={`/avis/${bestAlternative.id}/`}
+                class="w-20 h-20 flex-shrink-0 bg-white rounded-xl border border-amber-200 p-2 flex items-center justify-center overflow-hidden"
+              >
+                <img
+                  src={bestAlternative.data.image_url}
+                  alt={bestAlternative.data.titre}
+                  class="w-full h-full object-contain"
+                  loading="lazy"
+                />
+              </a>
+              <div class="flex-1 text-center sm:text-left min-w-0">
+                <p class="text-[11px] font-extrabold uppercase tracking-wider text-brand mb-0.5">
+                  🏆 N°1 disponible dans cette catégorie
+                </p>
+                <a
+                  href={`/avis/${bestAlternative.id}/`}
+                  class="font-black text-sm sm:text-base text-slate-900 hover:text-brand transition-colors line-clamp-2 leading-snug"
+                >
+                  {bestAlternative.data.titre}
+                </a>
+                <p class="text-xs text-slate-600 mt-1">
+                  En stock officiel sur Amazon.fr • Mieux noté de sa catégorie
+                </p>
+              </div>
+              <BoutonAmazon 
+                href={bestAlternative.data.lien_affiliation} 
+                variant="winner"
+                texte="Voir l'alternative"
+                sousTexte="En stock sur Amazon.fr"
+                class="w-full sm:w-auto flex-shrink-0"
+              />
+            </div>
           </div>
-        </div>
+        ) : (
+          <div class="bg-gradient-to-r from-stone-50 via-white to-stone-50 border border-slate-200/90 rounded-2xl p-6 shadow-xs">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+              <div>
+                <p class="text-xs font-black uppercase tracking-wider text-slate-900 mb-1">
+                  Disponibilité & Tarif
+                </p>
+                <p class="text-xs text-slate-600">
+                  Offre officielle vérifiée en direct sur Amazon.fr
+                </p>
+              </div>
+              <BoutonAmazon 
+                href={effectiveAffiliateUrl} 
+                variant="winner"
+                texte="Vérifier le meilleur prix"
+                sousTexte="Livraison rapide • Retour garanti"
+                class="w-full sm:w-auto"
+              />
+            </div>
+          </div>
+        )}
       </div>
     </div>
 
@@ -266,7 +317,7 @@ if (realRating) {
     <!-- PREUVE SOCIALE ET RETOURS D'EXPÉRIENCE CLIENTS VÉRIFIÉS -->
     <BlocAvisClientsVerifies 
       titreProduit={cleanProductName}
-      lienAmazon={product.data.lien_affiliation}
+      lienAmazon={effectiveAffiliateUrl}
       avisClients={product.data.avis_clients}
       satisfaction={product.data.satisfaction_globale}
     />
@@ -274,14 +325,24 @@ if (realRating) {
     <!-- BANNIÈRE INTERMÉDIAIRE CRO -->
     <div class="my-10 bg-slate-900 text-white rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg">
       <div>
-        <span class="text-xs font-black uppercase tracking-wider text-brand-accent">Offre Partenaire Vérifiée</span>
-        <h3 class="text-xl font-black text-white !my-1">Consulter les disponibilités actuelles</h3>
-        <p class="text-xs text-slate-300">Accédez aux avis d'acheteurs vérifiés et aux meilleures offres en direct sur Amazon.</p>
+        <span class="text-xs font-black uppercase tracking-wider text-brand-accent">
+          {isOutOfStock && bestAlternative ? "Alternative Recommandée en Stock" : "Offre Partenaire Vérifiée"}
+        </span>
+        <h3 class="text-xl font-black text-white !my-1">
+          {isOutOfStock && bestAlternative
+            ? `Ce modèle est indisponible — Découvrez le ${bestAlternative.data.titre}`
+            : "Consulter les disponibilités actuelles"}
+        </h3>
+        <p class="text-xs text-slate-300">
+          {isOutOfStock && bestAlternative
+            ? "Modèle équivalent en stock et parmi les mieux notés de sa catégorie sur Amazon.fr."
+            : "Accédez aux avis d'acheteurs vérifiés et aux meilleures offres en direct sur Amazon."}
+        </p>
       </div>
       <BoutonAmazon 
-        href={product.data.lien_affiliation}
+        href={effectiveAffiliateUrl}
         variant="winner"
-        texte="Voir l'offre sur Amazon"
+        texte={isOutOfStock && bestAlternative ? "Voir l'alternative sur Amazon" : "Voir l'offre sur Amazon"}
         class="w-full md:w-auto flex-shrink-0"
       />
     </div>
@@ -294,18 +355,22 @@ if (realRating) {
     <!-- BLOC FINAL DE CONVERSION -->
     <div class="mt-12 p-8 bg-white rounded-3xl border border-slate-200 text-center max-w-2xl mx-auto shadow-xs">
       <span class="text-[11px] font-black uppercase tracking-wider text-brand bg-brand-light px-3 py-1 rounded-full inline-block mb-3">
-        Conclusion de l'essai
+        {isOutOfStock && bestAlternative ? "Alternative Disponible Recommandée" : "Conclusion de l'essai"}
       </span>
       <h3 class="text-xl font-black text-slate-900 mb-2 !my-0">
-        Obtenir le {product.data.titre} au meilleur tarif
+        {isOutOfStock && bestAlternative
+          ? `Découvrir le ${bestAlternative.data.titre} (en stock)`
+          : `Obtenir le ${product.data.titre} au meilleur tarif`}
       </h3>
       <p class="text-xs sm:text-sm text-slate-600 mb-6 mt-2">
-        Bénéficiez de la livraison rapide, des garanties officielles constructeur et de la politique de retour.
+        {isOutOfStock && bestAlternative
+          ? "Le modèle testé ci-dessus étant actuellement en rupture, nous vous recommandons cette alternative supérieure disponible en stock sur Amazon.fr."
+          : "Bénéficiez de la livraison rapide, des garanties officielles constructeur et de la politique de retour."}
       </p>
       <BoutonAmazon 
-        href={product.data.lien_affiliation} 
+        href={effectiveAffiliateUrl} 
         variant="primary"
-        texte="Vérifier le prix sur Amazon"
+        texte={isOutOfStock && bestAlternative ? "Voir l'alternative sur Amazon" : "Vérifier le prix sur Amazon"}
         class="w-full sm:w-auto mx-auto"
       />
     </div>
@@ -338,9 +403,9 @@ if (realRating) {
 
   <!-- STICKY MOBILE CTA BAR -->
   <StickyMobileCta 
-    titre={product.data.titre}
-    image={product.data.image_url}
-    lien={product.data.lien_affiliation}
+    titre={effectiveCtaTitle}
+    image={effectiveCtaImage}
+    lien={effectiveAffiliateUrl}
     slot="after-body"
   />
 </Layout>

@@ -4,6 +4,7 @@ titre_h1: "Avis Batterie Li-ION 24V 12Ah"
 description_courte: "Batterie Li-ION 24V 12Ah compacte de 1,4 kg avec connecteur XT60 et gaine PVC étanche : une alimentation fiable pour vélo électrique et kit VAE."
 description_longue: "Pensée pour alimenter les vélos électriques urbains, les kits de conversion légers, les scooters électriques et les chariots de golf en 24V, la Batterie Li-ION 24V 12Ah combine un format rectangulaire compact de 270 x 70 x 50 mm, un poids plume de 1,4 kg, une gaine PVC étanche et un connecteur XT60 standard. Découvrez notre test vérifié complet pour évaluer son autonomie, sa fiabilité et sa compatibilité avec votre montage."
 categories: ["batterie-pour-velos-electrique"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/61eCjZKLksL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0BKK8M1F6/?tag=amazonwp0b-21"
 meta_title: "Avis Batterie Li-ION 24V 12Ah"
@@ -27,6 +28,8 @@ avis_clients:
     commentaire: "Utilisé de façon hebdomadaire. Dimensions compactes de 270 x 70 x 50 mm : Permet une intégration aisée dans une sacoche de cadre, un porte-bagages, un vélo pliant ou le boîtier d'origine d'un ancien VAE.. Le rapport qualité/prix est excellent par rapport aux modèles équivalents testés."
     usage: "Client vérifié Amazon.fr"
     achat_verifie: true
+satisfaction_globale:
+  total_avis: 0
 ---
 
 ## Introduction et positionnement

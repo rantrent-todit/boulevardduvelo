@@ -5,6 +5,7 @@ marque: "EMotorad"
 description_courte: "Découvrez notre test vérifié du VAE pliable EMotorad Toledo : cadre en aluminium 6061, moteur 36V 250W et pliage en trois étapes ultra-rapide."
 description_longue: "Le EMotorad Toledo est un vélo à assistance électrique pliable conçu autour d'un cadre en alliage d'aluminium 6061 et d'une motorisation 36V de 250W conforme à la réglementation européenne. Pensé pour conjuguer encombrement réduit, facilité de transport et polyvalence sur les parcours urbains comme sur les sorties plus longues, il mise sur une mécanique de pliage en trois temps et une ergonomie ajustable."
 categories: ["velo-electrique-pour-femme"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/61QU649EvpL._AC_SL1080_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0DSJR1R1N/?tag=amazonwp0b-21"
 meta_title: "Avis EMotorad Toledo"

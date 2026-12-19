@@ -5,6 +5,7 @@ marque: "Lohang"
 description_courte: "VTT électrique tout-suspendu 26 pouces à double moteur, fourche double épaule et châssis robuste, pensé pour les terrains exigeants et variés."
 description_longue: "Le Lohang Vélo Électrique Adultes 26 Pouces s'adresse aux cyclistes qui recherchent une machine tout-terrain robuste, capable d'encaisser les dénivelés prononcés et les chemins dégradés. Doté d'une architecture à double moteur, d'une fourche avant à double épaule et d'un amortisseur arrière, ce modèle mise sur la motricité, l'absorption des chocs et la durabilité de sa partie cycle."
 categories: ["velo-electrique-tout-suspendu","velo-electrique-haut-de-gamme"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/71nK3f2hsFL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0DFQBQ7Z1/?tag=amazonwp0b-21"
 meta_title: "Avis Lohang Vélo Électrique Adultes 26 Pouces"

@@ -5,6 +5,7 @@ marque: "UrbanGlide"
 description_courte: "Test vérifié de la draisienne électrique UrbanGlide : roues à chambre à air, freins à disque, autonomie de 20 km et conduite assise sans pédales."
 description_longue: "Découvrez notre avis vérifié complet sur la draisienne électrique UrbanGlide. Pensée pour les déplacements urbains courts et fluides, cette alternative compacte au vélo classique mise sur une conduite assise sans pédales, des roues pneumatiques à chambre à air disponibles en 12, 14 ou 16 pouces, des freins à disque rassurants et une autonomie annoncée jusqu'à 20 km. Proposée à un tarif indicatif de 377,99 € et créditée d'une note moyenne de 4,1/5, elle mérite une analyse approfondie de ses performances réelles, de son ergonomie et de sa fiabilité sur le terrain."
 categories: ["velo-electrique-sans-pedale"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/61wt+K3p9mL._AC_UL960_FMwebp_QL65_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B09V5766XB/?tag=amazonwp0b-21"
 meta_title: "Avis UrbanGlide - Draisienne Électrique - Autonomie jusqu'à 20 km - Roues 12, 14 ou 16 Pouces à Chambre à Air - Freins à Disque - Conduite Assise sans Pédales"

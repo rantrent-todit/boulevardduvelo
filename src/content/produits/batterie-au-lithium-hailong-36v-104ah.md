@@ -5,6 +5,7 @@ marque: "Hailong"
 description_courte: "Batterie cadre Hailong 36V 10.4Ah (385Wh) légère de 2,7 kg avec prise 4 broches, idéale pour conversions VAE et trajets quotidiens fiables."
 description_longue: "Découvrez notre test vérifié de la batterie au Lithium Hailong 36V 10.4Ah. Conçue pour se fixer sur le tube diagonal du cadre, cette batterie compacte de 2,7 kg et 385Wh avec connecteur 4 broches s'adresse aux propriétaires de vélos électriques et aux amateurs de kits de conversion VAE recherchant un compromis équilibré entre autonomie, sécurité CE/RoHS et maniabilité."
 categories: ["batterie-pour-velos-electrique"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/51J7liLlsvL._AC_SL1200_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B07NS5WYC6/?tag=amazonwp0b-21"
 meta_title: "Avis Batterie au Lithium Hailong 36V 10.4Ah"

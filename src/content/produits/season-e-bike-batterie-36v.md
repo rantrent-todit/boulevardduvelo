@@ -5,6 +5,7 @@ marque: "Season"
 description_courte: "Batterie lithium 36V compacte de 2,5 kg à cellules DMEGC 2600 mAh et BMS 20A, certifiée CE, ROHS et UN38.3 pour vélos électriques et kits VAE."
 description_longue: "La SEASON E-Bike Batterie 36V est une batterie lithium-ion de remplacement et de conversion conçue pour les vélos électriques et les kits de motorisation VAE. Équipée de cellules DMEGC de 2600 mAh et protégée par un BMS de 20A, elle associe un format compact de 388 x 113 x 75 mm à un poids contenu d'environ 2,5 kg. Certifiée CE, ROHS et UN38.3, elle s'adresse aux cyclistes urbains comme aux amateurs de randonnées recherchant une alimentation fiable et conforme aux exigences de sécurité européennes."
 categories: ["batterie-pour-velos-electrique"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/51lduG0p0oL._AC_SL1000_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0CWRHYNPD/?tag=amazonwp0b-21"
 meta_title: "Avis SEASON E-Bike Batterie 36V"

@@ -5,6 +5,7 @@ marque: "UrbanGlide"
 description_courte: "Test vérifié de la draisienne électrique URBANGLIDE eBike 140 : châssis aluminium pliable, vitesse de 25 km/h et autonomie urbaine de 18 km."
 description_longue: "L'URBANGLIDE eBike 140 est une draisienne électrique pliable conçue pour simplifier les déplacements urbains quotidiens. Dotée d'un châssis en aluminium léger, d'un guidon ajustable et d'une motorisation atteignant 25 km/h pour 18 km d'autonomie annoncée, elle s'impose comme une solution d'entrée de gamme pragmatique pour les trajets courts et l'intermodalité."
 categories: ["velo-electrique-sans-pedale"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/51tQhJY3y7L._AC_SL1000_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0DBVSS18G/?tag=amazonwp0b-21"
 meta_title: "Avis URBANGLIDE eBike 140"

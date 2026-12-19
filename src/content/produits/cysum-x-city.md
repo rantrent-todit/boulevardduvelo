@@ -5,6 +5,7 @@ marque: "Cysum"
 description_courte: "Découvrez le Cysum X-City, vélo électrique urbain à cadre bas en aluminium avec panier avant, porte-bagages arrière et posture droite confortable."
 description_longue: "Le Cysum X-City est un vélo à assistance électrique urbain conçu autour d'un cadre en aluminium à enjambement bas. Pensé pour les trajets quotidiens, il associe un guidon de style européen favorisant une posture droite, une selle amortissante et un double espace de chargement composé d'un panier avant et d'un porte-bagages arrière."
 categories: ["velo-electrique-pour-femme"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/61M3QSXi+OL._AC_SL1200_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0FQNQ6KWB/?tag=amazonwp0b-21"
 meta_title: "Avis Cysum X-City"

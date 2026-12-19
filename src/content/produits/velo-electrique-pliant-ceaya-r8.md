@@ -5,6 +5,7 @@ marque: "CEAYA"
 description_courte: "Test vérifié du vélo électrique pliant CEAYA R8 : cadre aluminium 6061, pneus larges 20x4.0 et moteur 80 Nm pour rouler sur tous les terrains."
 description_longue: "Le vélo électrique pliant CEAYA R8 associe un cadre compact en alliage d'aluminium 6061, un moteur moyeu arrière sans balais de 80 Nm et des pneus larges de 20x4.0 pouces sur jantes à trois rayons. Découvrez notre test vérifié complet sur ses performances, son confort au quotidien et les retours d'expérience après plusieurs semaines d'utilisation."
 categories: ["velo-electrique-tout-suspendu","velo-electrique-style-moto"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/81l4k9sA+aL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0BVVTJWL8/?tag=amazonwp0b-21"
 meta_title: "Avis Vélo Électrique Pliant CEAYA R8"

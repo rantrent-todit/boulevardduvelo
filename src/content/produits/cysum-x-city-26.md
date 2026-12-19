@@ -5,6 +5,7 @@ marque: "Cysum"
 description_courte: "Vélo électrique urbain à cadre bas aluminium, moteur 250 W et couple de 45 Nm : découvrez notre avis vérifié sur le Cysum X-City 26''."
 description_longue: "Le Cysum X-City 26'' s'adresse aux cyclistes urbains recherchant un vélo à assistance électrique accessible, élégant et pensé pour le quotidien. Doté d'un cadre bas Step-Thru en alliage d'aluminium, d'un moteur de 250 W développant 45 Nm de couple et d'un équipement pratique incluant un panier avant, ce modèle conjugue esthétique citadine et efficacité mécanique. Découvrez notre test vérifié complet pour évaluer son comportement sur route, sa fiabilité et son rapport qualité-prix."
 categories: ["velo-electrique-pour-femme"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/713pI2mQTXL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0F28ZXMTQ/?tag=amazonwp0b-21"
 meta_title: "Avis Cysum X-City 26''"

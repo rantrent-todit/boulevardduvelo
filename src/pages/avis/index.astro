@@ -3,8 +3,9 @@ import Layout from '../../layouts/Layout.astro';
 import CarteApercu from '../../components/CarteApercu.astro';
 import { getCollection } from 'astro:content';
 import { siteConfig } from '../../config/site.config';
+import { sortProductsByQuality } from '../../utils/rankProducts';
 
-const allProducts = await getCollection('produits');
+const allProducts = sortProductsByQuality(await getCollection('produits'));
 
 const breadcrumbs = [
   { name: "Accueil", url: "/" },

@@ -4,6 +4,7 @@ titre_h1: "Avis Vélo électrique 20x4.0 Pouces A20PRO"
 description_courte: "Fat bike électrique 20x4.0 pouces tout-suspendu avec cadre aluminium 6061, moteur 75 Nm et batterie 48V 20Ah offrant jusqu'à 100 km d'autonomie."
 description_longue: "Le vélo électrique 20x4.0 pouces A20PRO associe une géométrie accessible à enjambement bas à une motorisation coupleuse de 75 Nm et une batterie haute capacité de 960 Wh. Conçu en alliage d'aluminium 6061 avec de larges pneus fat bike, il répond aux besoins des cyclistes recherchant polyvalence, stabilité et endurance aussi bien sur bitume dégradé que sur chemins stabilisés."
 categories: ["velo-electrique-tout-suspendu","velo-electrique-style-moto"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/81PR4GMwN2L._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0DSN6ZJXT/?tag=amazonwp0b-21"
 meta_title: "Avis Vélo électrique 20x4.0 Pouces A20PRO"

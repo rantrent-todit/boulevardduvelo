@@ -5,6 +5,7 @@ marque: "Argento"
 description_courte: "Vélo électrique pliant en aluminium au design rouge et noir, équipé d'un moteur 250 W, d'une batterie 615 Wh et de pneus 20 pouces crantés."
 description_longue: "L'Argento Mini Max GT est un vélo électrique pliant au format compact pensé pour les trajets multimodaux et les escapades sur chemins mixtes. Doté d'un cadre en aluminium léger, d'une motorisation de 250 W et d'une batterie généreuse de 615 Wh, il combine praticité urbaine, confort d'assise et motricité rassurante grâce à ses roues de 20 pouces à crampons."
 categories: ["velo-electrique-haut-de-gamme"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/717-OK9pyoL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B09X782BS9/?tag=amazonwp0b-21"
 meta_title: "Avis Argento Mini Max GT"

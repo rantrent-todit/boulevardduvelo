@@ -5,6 +5,7 @@ marque: "UrbanGlide"
 description_courte: "Test vérifié de la draisienne électrique UrbanGlide Bike 120+ Noir : 25 km/h, pneus 12 pouces, double frein à disque et 15,5 kg. Avis d'expert."
 description_longue: "La draisienne électrique pliable UrbanGlide Bike 120+ Noir s'impose comme une solution de mobilité urbaine compacte, rassurante et accessible. Affichée à un tarif indicatif de 299,99 € pour une note utilisateur de 4,2/5, elle associe des roues de 12 pouces, une vitesse maximale de 25 km/h, un double frein à disque et un poids contenu de 15,5 kg. Découvrez notre test vérifié complet pour évaluer ses performances réelles, son ergonomie et son intérêt face aux alternatives du marché."
 categories: ["velo-electrique-sans-pedale"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/616uj4XK1HL._AC_UL960_FMwebp_QL65_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0FJG5GYHK/?tag=amazonwp0b-21"
 meta_title: "Avis UrbanGlide Draisienne Électrique Pliable Bike 120+ Noir - Vitesse 25 km/h - Pneus 12 Pouces - Selle Réglable - Double Frein à Disque - Légère 15,5 kg"

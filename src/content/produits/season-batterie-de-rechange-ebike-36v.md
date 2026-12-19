@@ -5,6 +5,7 @@ marque: "Season"
 description_courte: "Batterie de rechange VAE 36V 12,8 Ah à cellules DMEGC 2600 mAh et port 5 broches, conçue pour prolonger l'autonomie des vélos NCM, LLobe et Fitifito."
 description_longue: "La SEASON Batterie de rechange Ebike 36V 12,8 Ah est un accumulateur lithium-ion destiné à remplacer ou seconder la batterie d'origine de nombreux vélos à assistance électrique compatibles, notamment chez NCM, LLobe, Fitifito et Vousons. Assemblée autour de cellules DMEGC 2600 mAh et équipée d'un connecteur de décharge à 5 broches, elle vise un équilibre rigoureux entre capacité énergétique de 460,8 Wh, longévité supérieure à 1000 cycles et intégration soignée dans le cadre."
 categories: ["batterie-pour-velos-electrique"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/51frcxVBuJL._AC_SL1000_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0DRVGWF4F/?tag=amazonwp0b-21"
 meta_title: "Avis SEASON Batterie de rechange Ebike 36V"

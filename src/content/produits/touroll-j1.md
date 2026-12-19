@@ -5,6 +5,7 @@ marque: "Touroll"
 description_courte: "Vélo électrique polyvalent en aluminium, le Touroll J1 associe batterie 15,6 Ah, pneus 27,5 pouces et porte-bagages pour la ville et les chemins."
 description_longue: "Le Touroll J1 se positionne comme un vélo à assistance électrique de trekking pensé pour enchaîner les trajets quotidiens en zone urbaine et les sorties prolongées sur chemins stabilisés. Doté d'un cadre en alliage d'aluminium, d'une batterie amovible de 15,6 Ah offrant jusqu'à 100 km d'autonomie et de pneus polyvalents de 27,5 x 2,1 pouces, il vise l'équilibre entre endurance, confort et accessibilité mécanique."
 categories: ["velo-electrique-pour-femme","velo-electrique-haut-de-gamme"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/71UBS1FcGrL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0D5HNT7RJ/?tag=amazonwp0b-21"
 meta_title: "Avis Touroll J1"

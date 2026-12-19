@@ -5,6 +5,7 @@ marque: "DYU"
 description_courte: "Vélo électrique pliant 14 pouces ultra-compact de 19,7 kg avec moteur sans balais 30 Nm, freins à disque avant/arrière et phare LED StVZO."
 description_longue: "Le DYU D3S est un vélo électrique pliant au format 14 pouces conçu pour répondre aux exigences de la mobilité urbaine et intermodale. Doté d'un cadre en acier au carbone de 19,7 kg, d'un moteur sans balais développant 30 Nm de couple, de freins à disque avant et arrière ainsi que d'un éclairage LED homologué StVZO, il vise les cyclistes recherchant un engin maniable, facile à ranger et sécurisant pour les trajets quotidiens en ville."
 categories: ["velo-electrique-pour-femme"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/71TRINocJ+L._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0FP5G69J4/?tag=amazonwp0b-21"
 meta_title: "Avis DYU D3S Vélo Électrique Pliant 14\""

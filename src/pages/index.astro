@@ -8,10 +8,19 @@ import { getCollection } from 'astro:content';
 import { slugify } from '../utils/slugify';
 import { formatCategoryLabel } from '../utils/formatCategory';
 import { siteConfig } from '../config/site.config';
+import { selectTopProducts } from '../utils/rankProducts';
 
 const allProducts = await getCollection('produits');
-const topPickProduct = allProducts[0];
-const otherProducts = allProducts.length > 3 ? allProducts.slice(3, 6) : allProducts.slice(0, 3);
+const rankedHomeBikes = selectTopProducts(allProducts, {
+  limit: 6,
+  onlyBikes: true,
+  includeDraisiennes: false,
+  onlyInStock: true,
+  minRating: 4.0,
+});
+const topPickProduct = rankedHomeBikes[0];
+const top3HomeBikes = rankedHomeBikes.slice(0, 3);
+const otherProducts = rankedHomeBikes.length > 3 ? rankedHomeBikes.slice(3, 6) : [];
 
 const categoryContent = await getCollection('categories');
 const categoryMap = new Map();
@@ -90,11 +99,11 @@ const websiteSchema = {
       "email": siteConfig.contactEmail,
       "logo": `${siteUrl}/favicon.svg`
     },
-    ...(allProducts.length > 0 ? [{
+    ...(top3HomeBikes.length > 0 ? [{
       "@type": "ItemList",
       "name": `Sélection des Meilleurs Modèles | ${homeH1}`,
       "description": `Sélection des meilleurs modèles recommandés selon nos tests vérifiés comparatifs.`,
-      "itemListElement": allProducts.slice(0, 3).map((p, idx) => ({
+      "itemListElement": top3HomeBikes.map((p, idx) => ({
         "@type": "ListItem",
         "position": idx + 1,
         "name": p.data.titre,
@@ -231,9 +240,9 @@ const websiteSchema = {
   </section>
 
   <!-- PODIUM TOP 3 BENTO -->
-  {allProducts.length >= 3 && (
+  {top3HomeBikes.length >= 1 && (
     <div id="podium" class="scroll-mt-24">
-      <BlocVerdictTop3 produits={allProducts} />
+      <BlocVerdictTop3 produits={top3HomeBikes} />
     </div>
   )}
 

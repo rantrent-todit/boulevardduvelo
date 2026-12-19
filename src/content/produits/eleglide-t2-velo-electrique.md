@@ -5,6 +5,7 @@ marque: "Eleglide"
 description_courte: "Test vérifié du vélo électrique Eleglide T2 : cadre aluminium, freins à disque hydrauliques, moteur 250W et éclairage StVZO pour vos trajets."
 description_longue: "L'Eleglide T2 est un vélo électrique de trekking conçu pour conjuguer déplacements urbains quotidiens et escapades sur chemins stabilisés. Doté d'un cadre en aluminium ergonomique, d'un moteur brushless de 250W bridé à 25 km/h, de freins à disque hydrauliques performants et d'un éclairage homologué StVZO, il vise les cyclistes recherchant un VAE fiable, sécurisant et bien équipé."
 categories: ["velo-electrique-pour-femme","velo-electrique-haut-de-gamme"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/71016yUWL1L._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0F3DCVHNW/?tag=amazonwp0b-21"
 meta_title: "Avis Eleglide T2 Vélo Électrique"

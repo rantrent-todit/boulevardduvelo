@@ -5,6 +5,7 @@ marque: "Touroll"
 description_courte: "Test complet du Touroll Urbano 3 : moteur central 70 Nm, batterie 468 Wh et freins hydrauliques. Découvrez notre avis vérifié sur ce VAE urbain."
 description_longue: "Le Touroll Urbano 3 se positionne comme un vélo électrique de ville à cadre ouvert particulièrement équilibré, combinant un moteur central de 70 Nm avec capteur de couple, des freins à disque hydrauliques et une batterie intégrée amovible de 468 Wh. Destiné aux trajets quotidiens comme aux balades périurbaines, il mise sur une ergonomie accessible et une partie cycle rassurante."
 categories: ["velo-electrique-pour-femme","velo-electrique-haut-de-gamme"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/71iUN4FHcVL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0FCFRQKDX/?tag=amazonwp0b-21"
 meta_title: "Avis Touroll Urbano 3"

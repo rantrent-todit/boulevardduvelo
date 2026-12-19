@@ -4,6 +4,7 @@ titre_h1: "Avis Batterie 36V Lithium-ION 9Ah-20Ah"
 description_courte: "Batterie VAE 36V Lithium-ION compacte (9Ah à 20Ah) avec gaine PVC étanche et prise XT60. Découvrez notre test vérifié et notre avis d'expert."
 description_longue: "Conçue pour alimenter les vélos électriques et les kits de conversion VAE en 36V, la Batterie 36V Lithium-ION 9Ah-20Ah combine un format compact de 190x70x70 mm, une enveloppe en PVC imperméable et une connectique XT60 fiable. Déclinée en quatre capacités de 9Ah à 20Ah, elle s'adresse aux cyclistes qui recherchent une source d'énergie légère, modulable et adaptée aux trajets urbains comme aux sorties longues."
 categories: ["batterie-pour-velos-electrique"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/61s6UJXQgiL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0BKKF9Y31/?tag=amazonwp0b-21"
 meta_title: "Avis Batterie 36V Lithium-ION 9Ah-20Ah"

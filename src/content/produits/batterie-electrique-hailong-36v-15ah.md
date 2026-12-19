@@ -5,6 +5,7 @@ marque: "Hailong"
 description_courte: "Test vérifié de la batterie électrique Hailong 36V 15Ah : autonomie de 540 Wh, fixation sur cadre, sécurité antivol et avis d'expert VAE."
 description_longue: "La batterie électrique Hailong 36V 15Ah s'adresse aux cyclistes souhaitant équiper un kit de conversion VAE ou remplacer un accumulateur d'origine par une solution de 540 Wh au format compact. Fixation sur les œillets de porte-bidon, serrure antivol intégrée, boîtier antichoc et interrupteur marche/arrêt en font une option pragmatique pour les trajets urbains comme pour les sorties loisirs."
 categories: ["batterie-pour-velos-electrique"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/61Z15681qrL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0CZQKXXPR/?tag=amazonwp0b-21"
 meta_title: "Avis Batterie Electrique Hailong 36V 15Ah"

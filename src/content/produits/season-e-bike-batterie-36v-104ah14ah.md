@@ -5,6 +5,7 @@ marque: "Season"
 description_courte: "Batterie lithium 36V compacte (10.4Ah ou 14Ah) avec cellules A Grade et BMS 20A, conçue pour les moteurs VAE de 250W à 500W au quotidien."
 description_longue: "La batterie SEASON E-Bike 36V disponible en 10.4Ah et 14Ah associe un format compact de 320 x 123 x 50 mm, des cellules lithium-ion A Grade et un BMS de 20A. Pensée pour alimenter les moteurs électriques de 250W à 500W, elle s'adresse aussi bien au remplacement d'un pack vieillissant qu'aux projets de conversion VAE exigeant fiabilité et encombrement réduit."
 categories: ["batterie-pour-velos-electrique"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/41gbmn-UNpS._AC_SL1000_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B09XHKDB8X/?tag=amazonwp0b-21"
 meta_title: "Avis SEASON E-Bike Batterie 36V 10.4Ah/14Ah"

@@ -4,6 +4,7 @@ titre_h1: "Avis Batterie Lithium-ION 36V 12Ah"
 description_courte: "Batterie Lithium-ION 36V 12Ah compacte de 1950 g sous gaine PVC étanche, compatible moteurs 50W à 1000W pour VAE, VTTAE et kits de conversion."
 description_longue: "Pensée pour alimenter efficacement les vélos électriques urbains, les VTTAE et les kits de conversion, la Batterie Lithium-ION 36V 12Ah combine un gabarit compact de 190 x 90 x 70 mm, un poids contenu de 1950 g et une enveloppe en PVC imperméable. Découvrez notre test vérifié complet pour évaluer son autonomie réelle, sa gestion électrique et sa fiabilité sur la durée."
 categories: ["batterie-pour-velos-electrique"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/61Fvham2MvL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0BKK6FXSC/?tag=amazonwp0b-21"
 meta_title: "Avis Batterie Lithium-ION 36V 12Ah"

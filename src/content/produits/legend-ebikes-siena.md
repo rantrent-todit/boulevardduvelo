@@ -5,6 +5,7 @@ marque: "Legend eBikes"
 description_courte: "Découvrez notre test vérifié du LEGEND EBIKES Siena : un vélo électrique pliable 24 pouces agile, confortable et bien équipé pour la ville."
 description_longue: "Le LEGEND EBIKES Siena réunit la compacité d'un vélo électrique pliable et le confort de roulement de roues de 24 pouces. Pensé pour les trajets urbains quotidiens, il associe un cadre en aluminium renforcé, une motorisation de 250 W fluide, une selle en gel, un éclairage Spanninga Kendo et une béquille brevetée KA88 pour répondre aux exigences de la mobilité moderne."
 categories: ["velo-electrique-pour-femme","velo-electrique-haut-de-gamme"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/71iWQe+lKFL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B07NJVS811/?tag=amazonwp0b-21"
 meta_title: "Avis LEGEND EBIKES Siena"

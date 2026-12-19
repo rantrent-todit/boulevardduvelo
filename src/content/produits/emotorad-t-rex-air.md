@@ -5,6 +5,7 @@ marque: "EMotorad"
 description_courte: "Test vérifié du EMotorad T-Rex Air : VTT électrique robuste à pneus 29x2.4, cadre acier 16,5 pouces et fourche 100 mm. Notre avis complet."
 description_longue: "Le EMotorad T-Rex Air est un vélo tout-terrain à assistance électrique conçu pour encaisser les chemins exigeants grâce à son cadre en acier haute résistance de 16,5 pouces, ses pneus larges de 29 x 2.4 pouces et sa fourche suspendue de 100 mm. Découvrez notre test vérifié complet, nos analyses techniques et les retours concrets d'utilisation sur la durée."
 categories: ["velo-electrique-tout-suspendu"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/61U-ZLzrJyL._AC_SL1080_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0DTKQ66YL/?tag=amazonwp0b-21"
 meta_title: "Avis EMotorad T-Rex Air"

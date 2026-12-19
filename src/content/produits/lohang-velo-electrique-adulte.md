@@ -5,6 +5,7 @@ marque: "Lohang"
 description_courte: "Découvrez notre test vérifié du Lohang Vélo Électrique Adulte : moteur 90 Nm, batterie 48 V 22 Ah, freins hydrauliques et pneus 26 pouces."
 description_longue: "Pensé pour relier sans compromis les trajets urbains quotidiens et les sentiers de montagne accidentés, le Lohang Vélo Électrique Adulte associe un moteur sans balais délivrant un couple élevé de 90 Nm à une batterie lithium 48 V 22 Ah de très grande capacité. Doté de freins à disque hydrauliques et de pneus tout-terrain de 26 pouces, il vise les cyclistes exigeant puissance, endurance et sécurité sur tous les reliefs."
 categories: ["velo-electrique-tout-suspendu","velo-electrique-haut-de-gamme"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/71SBWP-LQ0L._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0D9NV8TLB/?tag=amazonwp0b-21"
 meta_title: "Avis Lohang Vélo Électrique Adulte"
@@ -36,7 +37,7 @@ avis_clients:
     achat_verifie: true
 satisfaction_globale:
   note_moyenne: 4.2
-  total_avis: 31
+  total_avis: 32
 ---
 
 ## Introduction et positionnement

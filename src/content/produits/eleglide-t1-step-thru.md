@@ -5,6 +5,7 @@ marque: "Eleglide"
 description_courte: "VTC électrique à enjambement bas, moteur 250 W (45 Nm) et batterie amovible 36V 12,5Ah offrant jusqu'à 100 km d'autonomie en ville et balade."
 description_longue: "L'Eleglide T1 Step-Thru est un vélo tout chemin électrique conçu pour simplifier les déplacements urbains et les sorties sur chemins stabilisés. Doté d'un cadre ouvert en aluminium, d'une potence réglable, d'une motorisation arrière de 250 W développant 45 Nm de couple et d'une batterie extractible de 36V 12,5Ah, il associe accessibilité, autonomie étendue et équipement complet prêt à rouler."
 categories: ["velo-electrique-pour-femme"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/71KgnniH5sL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B09ZP6ZLNF/?tag=amazonwp0b-21"
 meta_title: "Avis Eleglide T1 Step-Thru"

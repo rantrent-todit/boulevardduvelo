@@ -5,6 +5,7 @@ marque: "Yose Power"
 description_courte: "Transformez votre vélo en VAE fiable avec le YOSE POWER Kit de Conversion vélo électrique 250W : moteur discret, montage guidé et certifié CE."
 description_longue: "Le YOSE POWER Kit de Conversion vélo électrique permet d'électrifier un vélo de ville, un VTC ou un VTT grâce à un moteur moyeu à engrenages sans balais de 250W. Conforme aux normes européennes CE et RoHS, il combine un fonctionnement silencieux, une vitesse d'assistance réglementaire d'environ 25 km/h et une installation accessible accompagnée d'un manuel multilingue et d'un guide vidéo."
 categories: ["roues-electrique-pour-velo"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/61zffdDF4rL._AC_SL1000_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0D9Y37TCS/?tag=amazonwp0b-21"
 meta_title: "Avis YOSE POWER Kit de Conversion vélo électrique"

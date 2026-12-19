@@ -5,6 +5,7 @@ marque: "Nilox"
 description_courte: "Vélo électrique pliant fat bike à pneus 20x4 pouces, moteur brushless 250W, freins à disque doubles et cadre aluminium robuste pour trajets mixtes."
 description_longue: "Le Nilox E-Bike X8 Plus combine la compacité d'un cadre pliable en aluminium et la stabilité rassurante d'un fat bike chaussé de pneus 20 x 4 pouces. Pensé pour alterner entre déplacements urbains quotidiens et sorties sur chemins ruraux, il s'appuie sur un moteur brushless 36V de 250W bridé à 25 km/h et sur des freins à disque doubles pour sécuriser chaque trajet."
 categories: ["velo-electrique-pour-femme","velo-electrique-haut-de-gamme"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/71h5Jubi9EL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B09STYG3LB/?tag=amazonwp0b-21"
 meta_title: "Avis Nilox E-Bike X8 Plus"

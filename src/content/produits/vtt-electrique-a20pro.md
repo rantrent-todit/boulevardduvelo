@@ -4,6 +4,7 @@ titre_h1: "Avis VTT Électrique A20PRO"
 description_courte: "VTT électrique tout-suspendu en aluminium 6061 avec batterie 48V 20Ah, moteur brushless puissant et charge utile de 180 kg pour tous les terrains."
 description_longue: "Le VTT Électrique A20PRO associe un cadre renforcé en alliage d'aluminium 6061, une suspension intégrale à fourche double épaulement et une batterie lithium haute capacité de 48V 20Ah. Conçu pour supporter jusqu'à 180 kg et s'adapter aux gabarits de 160 à 195 cm, il vise les cyclistes recherchant endurance, stabilité et absorption des chocs sur chemins accidentés."
 categories: ["velo-electrique-tout-suspendu","velo-electrique-haut-de-gamme"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/81RH-vGp3cL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0DWSLSPCF/?tag=amazonwp0b-21"
 meta_title: "Avis VTT Électrique A20PRO"

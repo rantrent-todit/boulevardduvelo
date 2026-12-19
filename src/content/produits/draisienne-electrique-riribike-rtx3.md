@@ -5,6 +5,7 @@ marque: "Riribike"
 description_courte: "Draisienne électrique RIRIBIKE RTX3 avec cadre acier, moteur 100W, siège PU réglable et frein à disque pour initier les jeunes enfants."
 description_longue: "La draisienne électrique RIRIBIKE RTX3 associe un châssis en acier résistant aux chocs, un moteur de 100 watts pensé pour une prise en main progressive et un frein à disque rarement proposé sur ce segment. Conçue pour accompagner les jeunes cyclistes dans l'apprentissage de l'équilibre, elle mise sur une ergonomie évolutive grâce à sa selle réglable en polyuréthane souple et une finition rose soignée."
 categories: ["velo-electrique-sans-pedale"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/71b1HwTJA7L._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0F1DGDFGG/?tag=amazonwp0b-21"
 meta_title: "Avis Draisienne électrique RIRIBIKE RTX3"

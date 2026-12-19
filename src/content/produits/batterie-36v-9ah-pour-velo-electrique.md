@@ -4,6 +4,7 @@ titre_h1: "Avis Batterie 36V 9Ah pour vélo électrique"
 description_courte: "Batterie 36V 9Ah (324 Wh) pour vélo électrique avec boîtier robuste, BMS intelligent et indicateur LED. Idéale en remplacement fiable au quotidien."
 description_longue: "Découvrez notre test vérifié complet de la Batterie 36V 9Ah pour vélo électrique. Avec sa capacité énergétique de 324 Wh, son boîtier noir résistant aux chocs et aux éclaboussures, son indicateur LED intégré et son système BMS multi-protections, elle constitue une solution de remplacement équilibrée pour redonner de l'autonomie à un VAE urbain ou polyvalent."
 categories: ["batterie-pour-velos-electrique"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/51hhSHaahTL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0B5Q76WTH/?tag=amazonwp0b-21"
 meta_title: "Avis Batterie 36V 9Ah pour vélo électrique"

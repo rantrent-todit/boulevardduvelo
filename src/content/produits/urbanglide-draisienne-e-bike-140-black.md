@@ -5,6 +5,7 @@ marque: "UrbanGlide"
 description_courte: "Découvrez notre test vérifié de l'UrbanGlide Draisienne e-Bike 140 Black : format compact de 12 kg, vitesse de 25 km/h et avis complet."
 description_longue: "L'UrbanGlide Draisienne e-Bike 140 Black s'impose comme une solution de mobilité urbaine assise, compacte et légère. Dotée d'un cadre en aluminium de 12 kg, de roues de 14 pouces et d'une motorisation atteignant 25 km/h pour une autonomie annoncée de 18 km, elle offre une alternative rassurante aux trottinettes électriques classiques pour les trajets quotidiens courts et les déplacements multimodaux."
 categories: ["velo-electrique-sans-pedale"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/61nipT05FHL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B07N7PKC5V/?tag=amazonwp0b-21"
 meta_title: "Avis UrbanGlide Draisienne e-Bike 140 Black"

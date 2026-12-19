@@ -5,6 +5,7 @@ marque: "Legend eBikes"
 description_courte: "VTTAE tout-suspendu pliable de 27,5 pouces avec moteur 250 W et batterie 36 V. Un vélo électrique polyvalent conçu pour la ville et les chemins."
 description_longue: "Le Legend Ebikes Etna associe un cadre pliable en aluminium à une architecture tout-suspendue chaussée de roues de 27,5 pouces. Pensé en Espagne pour les cyclistes à la recherche d'un VTT électrique transportable sans compromis sur le confort, il associe un moteur 250 W, deux capacités de batterie 36 V (10,4 Ah ou 14 Ah) et des composants fiables pour rouler aussi bien en milieu urbain que sur chemins accidentés."
 categories: ["velo-electrique-tout-suspendu","velo-electrique-haut-de-gamme"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/710ukpuhUcL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B07PX73NLP/?tag=amazonwp0b-21"
 meta_title: "Avis Legend Ebikes Etna"

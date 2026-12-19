@@ -4,6 +4,7 @@ titre_h1: "Avis Batterie Ebike 24V 12Ah"
 description_courte: "Test vérifié de la Batterie Ebike 24V 12Ah : format 380x86x87 mm compatible Phylion Zhenlong, cellules lithium-ion, BMS complet et avis détaillé."
 description_longue: "Pensée pour redonner toute son autonomie aux vélos à assistance électrique fonctionnant en 24 volts, la Batterie Ebike 24V 12Ah combine un boîtier compact de 380 x 86 x 87 mm, des cellules lithium-ion de qualité et une carte électronique BMS complète. Compatible notamment avec les configurations Phylion Zhenlong, elle vise les cyclistes urbains et les utilisateurs réguliers en quête d'un remplacement fiable et sécurisé."
 categories: ["batterie-pour-velos-electrique"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/61fPp-5wGgL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0FB8WPXMZ/?tag=amazonwp0b-21"
 meta_title: "Avis Batterie Ebike 24V 12Ah"

@@ -5,6 +5,7 @@ marque: "Season"
 description_courte: "Batterie lithium-ion 36V au format Hailong avec cellules 2600 mAh en 10S5P et BMS intégré pour kits de conversion et vélos électriques."
 description_longue: "La SEASON Hailong Batterie 36V s'adresse aux cyclistes souhaitant équiper un kit de conversion VAE ou remplacer l'accumulateur d'origine de leur vélo à assistance électrique. Grâce à son boîtier ergonomique de 367 x 90 x 92 mm, son architecture lithium-ion 10S5P à cellules 2600 mAh et son système de gestion électronique BMS intégré, elle combine compacité, sécurité électrique et compatibilité étendue avec les motorisations 36V."
 categories: ["batterie-pour-velos-electrique"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/51a-uFwwcKL._AC_SL1000_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B07V36X716/?tag=amazonwp0b-21"
 meta_title: "Avis SEASON Hailong Batterie 36V"

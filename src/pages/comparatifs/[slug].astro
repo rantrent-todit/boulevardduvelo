@@ -5,6 +5,7 @@ import BlocVerdictTop3 from '../../components/BlocVerdictTop3.astro';
 import BadgeConfiance from '../../components/BadgeConfiance.astro';
 import { slugify } from '../../utils/slugify';
 import { formatCategoryLabel } from '../../utils/formatCategory';
+import { selectTopProducts } from '../../utils/rankProducts';
 
 export async function getStaticPaths() {
   const allProducts = await getCollection('produits');
@@ -61,42 +62,13 @@ export async function getStaticPaths() {
 const { categoryName, products = [], content, slug } = Astro.props;
 const Content = content ? (await render(content)).Content : null;
 
-// Algorithme de scoring de conversion Top 3 : Marque + Prix sérieux + Volume Avis + Note
-const scoredProducts = products.map(p => {
-  let score = 0;
-  const brand = (p.data.marque || '').trim();
-  const title = (p.data.titre || '').trim();
-  const firstWord = title.split(' ')[0] || '';
-  const isGeneric = brand
-    ? (brand.toLowerCase() === 'générique' || brand.toLowerCase() === 'sans marque')
-    : /^(inverter|convertisseur|poste|raboteuse|decoupeur|scooter|valise|controleur|remontoir|jumelle|télescope)/i.test(firstWord);
-
-  // 1. Bonus Marque réputée / détectée (+500 pts)
-  if (!isGeneric && (brand.length > 1 || firstWord.length > 2)) {
-    score += 500;
-  }
-
-  // 2. Bonus Panier sérieux (> 80 € : +200 pts, gadget < 50 € : -150 pts)
-  const prixNum = parseFloat((p.data.prix || '0').replace(',', '.'));
-  if (prixNum >= 80) {
-    score += 200;
-  } else if (prixNum > 0 && prixNum < 50) {
-    score -= 150;
-  }
-
-  // 3. Bonus Preuve Sociale (Volume total d'avis clients)
-  const totalAvis = p.data.satisfaction_globale?.total_avis || 0;
-  score += Math.min(Math.log10(Math.max(totalAvis, 1)) * 100, 350);
-
-  // 4. Bonus Note de satisfaction client
-  const note = p.data.satisfaction_globale?.note_moyenne || 4.0;
-  score += (note - 4.0) * 200;
-
-  return { produit: p, score };
+// Sélection Top 3 centrée sur les meilleures notes réelles et la disponibilité en stock
+const top3Products = selectTopProducts(products, {
+  limit: 3,
+  onlyBikes: false,
+  onlyInStock: true,
+  minRating: 4.0,
 });
-
-const sortedScored = [...scoredProducts].sort((a, b) => b.score - a.score);
-const top3Products = sortedScored.slice(0, 3).map(item => item.produit);
 
 // SEO Title anti-cannibalisation : strictement dédié à 'Comparatif [Catégorie]'
 let rawTitle = content?.data.titre_seo || `Comparatif ${categoryName} : Guide d'Achat et Tests`;

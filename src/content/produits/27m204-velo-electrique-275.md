@@ -4,6 +4,7 @@ titre_h1: "Avis 27M204 Vélo Électrique 27,5\""
 description_courte: "Test complet du 27M204 Vélo Électrique 27,5\" : cadre Step-Thru aluminium, moteur 250 W de 45 Nm et batterie 36 V 12,5 Ah passés au crible."
 description_longue: "Découvrez notre test vérifié du 27M204 Vélo Électrique 27,5\", un modèle à cadre Step-Thru en aluminium conçu pour les trajets urbains et les balades polyvalentes. Motorisation brushless de 250 W développant 45 N.m, batterie lithium-ion de 36 V et 12,5 Ah (450 Wh), ergonomie adaptée de 155 à 198 cm et retours d'expérience sur la durée : nos experts détaillent ses performances réelles."
 categories: ["velo-electrique-tout-suspendu"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/71+xBKByVPL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0D66QBX11/?tag=amazonwp0b-21"
 meta_title: "Avis 27M204 Vélo Électrique 27,5\""

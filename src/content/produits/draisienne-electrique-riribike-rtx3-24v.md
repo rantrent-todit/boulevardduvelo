@@ -5,6 +5,7 @@ marque: "Riribike"
 description_courte: "Draisienne électrique 24V pour enfants avec moteur 100W, double mode de vitesse (7,5 et 15 km/h), frein à disque et selle réglable en PU."
 description_longue: "La Draisienne Électrique RIRIBIKE RTX3 24V combine l'apprentissage naturel de l'équilibre d'une draisienne sans pédales avec une assistance motorisée progressive de 100W. Équipée de deux paliers de vitesse, d'un freinage à disque rassurant et d'une selle souple réglable, elle accompagne les jeunes pilotes jusqu'à 30 kg dans leurs premières expériences sur deux roues motorisées."
 categories: ["velo-electrique-sans-pedale"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/61A7Gnp6rXL._AC_SL1447_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0F1DH67HY/?tag=amazonwp0b-21"
 meta_title: "Avis Draisienne Électrique RIRIBIKE RTX3 24V"

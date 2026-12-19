@@ -5,6 +5,7 @@ marque: "Yose Power"
 description_courte: "Batterie lithium Hailong YOSE POWER pour cadre diagonal, compatible moteurs 350W à 1000W, cellules de grade A, rail sécurisé et verrou antivol."
 description_longue: "La batterie YOSE POWER Ebike Hailong s'adresse aux cyclistes souhaitant équiper un kit de conversion VAE ou remplacer un pack d'origine sur un vélo électrique compatible. Conçue pour se fixer sur le tube diagonal grâce à son rail dédié et son verrou mécanique, elle associe des cellules lithium de grade A à une plage de compatibilité moteur allant de 350W à 1000W, le tout dans un format compact d'environ 2,5 kg."
 categories: ["batterie-pour-velos-electrique"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/41PKdLUGESL._AC_SL1000_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B01ITGAXTY/?tag=amazonwp0b-21"
 meta_title: "Avis YOSE POWER Batterie Ebike Hailong"

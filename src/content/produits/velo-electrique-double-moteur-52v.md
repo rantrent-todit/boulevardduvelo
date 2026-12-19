@@ -4,6 +4,7 @@ titre_h1: "Avis Vélo Électrique Double Moteur 52V"
 description_courte: "Fatbike électrique 52V à double moteur brushless (2x80 Nm), batterie amovible 24Ah et pneus 20x4 pouces pour une traction tout-terrain maîtrisée."
 description_longue: "Découvrez notre analyse complète du Vélo Électrique Double Moteur 52V, un fatbike à cadre aluminium combinant deux moteurs brushless de 80 Nm chacun, une batterie lithium-ion amovible de 52V 24Ah et des pneus larges de 20x4 pouces. Pensé pour les amateurs de traction intégrale et de polyvalence sur terrains exigeants, ce modèle mise sur la robustesse structurelle et une réserve de couple hors norme."
 categories: ["velo-electrique-style-moto","velo-electrique-tout-suspendu","velo-electrique-haut-de-gamme"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/71KUtl5C+BL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0F18KS9SK/?tag=amazonwp0b-21"
 meta_title: "Avis Vélo Électrique Double Moteur 52V"

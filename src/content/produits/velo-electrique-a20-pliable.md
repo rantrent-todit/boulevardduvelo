@@ -4,6 +4,7 @@ titre_h1: "Avis Vélo Électrique A20 Pliable"
 description_courte: "Vélo électrique pliable tout-suspendu à pneus fat 20x4.0 et batterie 48V 20Ah. Confort tout-terrain, freins 160 mm et format compact au quotidien."
 description_longue: "Le Vélo Électrique A20 Pliable combine un cadre pliable en aluminium, une double suspension et des pneus fat de 20x4,0 pouces pour passer sans contrainte du bitume urbain aux chemins accidentés. Alimenté par une batterie lithium-ion de 48V et 20Ah, il vise une grande polyvalence avec un freinage à disque de 160 mm et un encombrement réduit une fois replié."
 categories: ["velo-electrique-tout-suspendu","velo-electrique-style-moto"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/812d7KCCT9L._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0CXJBKHLM/?tag=amazonwp0b-21"
 meta_title: "Avis Vélo Électrique A20 Pliable"

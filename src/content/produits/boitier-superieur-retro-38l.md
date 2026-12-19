@@ -4,6 +4,7 @@ titre_h1: "Avis Boîtier Supérieur Retro 38L"
 description_courte: "Top case rigide en ABS de 38 litres au style rétro pour vélo électrique. Protection contre les chocs, verrouillage intégré et grand volume."
 description_longue: "Le Boîtier Supérieur Retro 38L est un coffre arrière rigide en plastique ABS conçu pour étendre la capacité d'emport des vélos électriques urbains, vélotafs et deux-roues motorisés. Grâce à son volume utile de 38 litres, sa finition noire intemporelle et sa serrure intégrée, il protège efficacement vos équipements, batteries de rechange, chargeurs et effets personnels contre les intempéries et les chocs du quotidien."
 categories: ["sacoche-pour-velo-electrique"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/61Pq4ZroCpL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0DMTLS12G/?tag=amazonwp0b-21"
 meta_title: "Avis Boîtier Supérieur Retro 38L"

@@ -5,6 +5,7 @@ marque: "Touroll"
 description_courte: "Test vérifié du vélo électrique pliable Touroll S2 Pro : moteur 250W, couple 55 Nm, pneus fatbike 20x4.0 pouces et cadre aluminium bas."
 description_longue: "Le Touroll S2 Pro est un vélo électrique pliable de type fatbike conçu pour conjuguer compacité urbaine et capacités tout-terrain. Équipé d'un cadre bas en aluminium, d'un moteur de 250W développant 55 Nm de couple et de larges pneus de 20x4.0 pouces, il vise les cyclistes recherchant un VAE polyvalent, stable et facile à ranger."
 categories: ["velo-electrique-pour-femme","velo-electrique-haut-de-gamme"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/71QDrzkSWML._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0GGHF277W/?tag=amazonwp0b-21"
 meta_title: "Avis Touroll S2 Pro"

@@ -5,6 +5,7 @@ marque: "Touroll"
 description_courte: "VTT électrique Touroll U1 à roues 29 pouces, moteur brushless 250 W (45 Nm) et pneus CST 2,25 pouces. Découvrez notre test vérifié complet."
 description_longue: "Le Touroll U1 Vélo Électrique est un VTT à assistance électrique pensé pour conjuguer accessibilité, franchissement et polyvalence. Doté de roues de 29 pouces chaussées de pneus CST de 2,25 pouces, d'une suspension avant absorbant les irrégularités et d'un moteur sans balais de 250 W délivrant 45 Nm de couple jusqu'à 25 km/h, il vise aussi bien les randonnées sur chemins forestiers que les déplacements quotidiens sur revêtements dégradés."
 categories: ["velo-electrique-tout-suspendu"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/71Uf576mvaL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0D5PVVSVH/?tag=amazonwp0b-21"
 meta_title: "Avis Touroll U1 Vélo Électrique"

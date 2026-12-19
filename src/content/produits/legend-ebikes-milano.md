@@ -5,6 +5,7 @@ marque: "Legend eBikes"
 description_courte: "Vélo électrique urbain polyvalent en aluminium, le LEGEND EBIKES Milano allie moteur 250 W, freins hydrauliques et confort sur roues 26 pouces."
 description_longue: "Le LEGEND EBIKES Milano est un vélo à assistance électrique urbain conçu pour conjuguer esthétique soignée, robustesse structurelle et confort au quotidien. Doté d'un cadre en aluminium renforcé, d'une motorisation 250 W fluide, de roues de 26 pouces et de freins à disque hydrauliques, il s'adresse aux cyclistes de 160 à 180 cm en quête d'un moyen de déplacement fiable en ville comme sur les chemins stabilisés."
 categories: ["velo-electrique-pour-femme","velo-electrique-haut-de-gamme"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/71ypXmzA54L._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0778Q5F7V/?tag=amazonwp0b-21"
 meta_title: "Avis LEGEND EBIKES Milano"

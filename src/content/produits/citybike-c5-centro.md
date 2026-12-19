@@ -5,6 +5,7 @@ marque: "CityBike"
 description_courte: "Vélo électrique urbain polyvalent à moteur central 70 Nm et cadre bas en aluminium, conçu pour allier confort, stabilité et aisance en côte."
 description_longue: "Le CityBike C5 Centro se positionne comme un vélo à assistance électrique urbain et périurbain pensé pour la polyvalence. Doté d'un cadre bas en aluminium léger, de pneus larges tout chemin, d'une selle ergonomique antifatigue et d'un moteur central SachsenRAD XCruise V7 de 70 Nm, il vise les cyclistes recherchant un compromis fiable entre accessibilité quotidienne et capacités sur parcours vallonnés."
 categories: ["velo-electrique-pour-femme","velo-electrique-haut-de-gamme"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/61su4Aw1B-L._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0CFVFCPNZ/?tag=amazonwp0b-21"
 meta_title: "Avis CityBike C5 Centro"

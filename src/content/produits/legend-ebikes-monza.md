@@ -5,6 +5,7 @@ marque: "Legend eBikes"
 description_courte: "Vélo électrique pliant en aluminium renforcé de 25 kg avec moteur 250W, capteur 32 impulsions et roues 20 pouces, pensé pour la mobilité urbaine."
 description_longue: "Le LEGEND EBIKES Monza est un vélo à assistance électrique pliant conçu pour conjuguer encombrement réduit et confort de roulage au quotidien. Doté d'un cadre en aluminium renforcé, d'un moteur de 250W assisté jusqu'à 25 km/h et d'un capteur d'assistance à 32 impulsions par coup de pédale, il répond aux exigences des trajets urbains réguliers comme des déplacements multimodaux."
 categories: ["velo-electrique-haut-de-gamme","velo-electrique-pour-femme"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/71BkoBTA55L._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0778P5YST/?tag=amazonwp0b-21"
 meta_title: "Avis LEGEND EBIKES Monza"

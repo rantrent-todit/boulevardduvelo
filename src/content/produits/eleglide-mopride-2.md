@@ -5,6 +5,7 @@ marque: "Eleglide"
 description_courte: "Découvrez notre test vérifié du VTTAE Eleglide Mopride 2 : cadre aluminium 29 pouces, couple de 55 Nm, autonomie et comportement tout-terrain."
 description_longue: "L'Eleglide Mopride 2 s'impose comme un VTT à assistance électrique polyvalent pensé pour les amateurs de sentiers forestiers, de pistes roulantes et de trajets quotidiens exigeants. Doté d'un cadre robuste en alliage d'aluminium, de roues de 29 pouces chaussées de pneus larges de 2,35 pouces et d'un moteur sans balais délivrant 55 Nm de couple, il combine confort de franchissement, freinage hydraulique sécurisant et transmission complète à 24 vitesses. Retrouvez notre test vérifié et l'analyse détaillée de nos spécialistes Boulevard du Vélo."
 categories: ["velo-electrique-tout-suspendu"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/71MJ1u8P2GL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0CQC25F7V/?tag=amazonwp0b-21"
 meta_title: "Avis Eleglide Mopride 2"

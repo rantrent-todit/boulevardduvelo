@@ -4,6 +4,7 @@ titre_h1: "Avis Batterie Li-Ion 24V 17.5Ah"
 description_courte: "Test vérifié de la batterie Li-Ion 24V 17.5Ah : autonomie, connecteur XT60, étanchéité PVC et fiabilité sur vélo électrique et kit VAE."
 description_longue: "Découvrez notre test vérifié complet de la batterie Li-Ion 24V 17.5Ah. Avec son énergie embarquée de 420 Wh, son format compact de 230 x 70 x 70 mm, son poids contenu de 1,85 kg et sa connectique XT60 standardisée, ce pack sous gaine PVC étanche s'adresse aux propriétaires de vélos électriques, de vélos pliants et de kits de conversion 24V souhaitant retrouver ou augmenter leur autonomie."
 categories: ["batterie-pour-velos-electrique"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/61nZylvVfuL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0BKKJJY4P/?tag=amazonwp0b-21"
 meta_title: "Avis Batterie Li-Ion 24V 17.5Ah"

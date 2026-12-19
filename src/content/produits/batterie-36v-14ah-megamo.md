@@ -5,6 +5,7 @@ marque: "Megamo"
 description_courte: "Découvrez notre test vérifié de la batterie 36V 14Ah Megamo de 504Wh : cellules A+, autonomie réelle, compatibilité Ridon 10 et verdict complet."
 description_longue: "Spécialement pensée pour redonner toute son endurance au Megamo Ridon 10 ainsi qu'aux cadres compatibles avec son format intégré compact, la batterie 36V 14Ah Megamo combine 40 cellules automobiles de grade A+ et une capacité énergétique de 504Wh. Notre équipe spécialisée en vélos électriques et VTTAE a analysé sa conception interne, sa gestion électronique, son autonomie en conditions réelles et sa tenue dans le temps."
 categories: ["batterie-pour-velos-electrique"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/41N7GFB-DkL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0BRCM727R/?tag=amazonwp0b-21"
 meta_title: "Avis Batterie 36V 14Ah Megamo"

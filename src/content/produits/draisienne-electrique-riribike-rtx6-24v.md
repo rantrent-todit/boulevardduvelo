@@ -5,6 +5,7 @@ marque: "Riribike"
 description_courte: "Draisienne électrique RIRIBIKE RTX6 24V : cadre aluminium léger, frein à disque et selle PU réglable. Notre test vérifié et avis complet."
 description_longue: "Pensée pour accompagner les jeunes pilotes dans la découverte de la mobilité électrique, la draisienne électrique RIRIBIKE RTX6 24V associe un cadre en aluminium léger, une selle réglable en PU souple et un freinage à disque rassurant. Découvrez notre analyse technique et nos retours terrain pour évaluer sa pertinence."
 categories: ["velo-electrique-sans-pedale"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/61ATZq1zCiL._AC_SL1407_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0F197LRWF/?tag=amazonwp0b-21"
 meta_title: "Avis Draisienne électrique RIRIBIKE RTX6 24V"

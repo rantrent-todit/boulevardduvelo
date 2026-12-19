@@ -5,6 +5,7 @@ marque: "Lohang"
 description_courte: "VTT électrique tout-suspendu 26 pouces avec cadre aluminium, moteur brushless 80 N·m et freins à disque hydrauliques pour tous les terrains."
 description_longue: "Le Lohang VTT Électrique 26 pouces est un VTTAE tout-suspendu pensé pour la polyvalence entre sentiers forestiers, pistes cassantes et trajets quotidiens exigeants. Doté d'un cadre en aluminium robuste, d'une double suspension avant et arrière, de freins à disque hydrauliques et d'un moteur sans balais développant 80 N·m de couple, il combine confort d'amortissement et capacité de franchissement sur les dénivelés prononcés."
 categories: ["velo-electrique-tout-suspendu","velo-electrique-haut-de-gamme"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/71pX0p1NM0L._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0DFYTKLZB/?tag=amazonwp0b-21"
 meta_title: "Avis Lohang VTT Électrique 26 pouces"

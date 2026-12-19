@@ -4,6 +4,7 @@ titre_h1: "Avis E-bike R8SE"
 description_courte: "Test vérifié du E-bike R8SE : cadre bas en aluminium, moteur arrière 750W de 75 Nm et batterie amovible 720Wh. Analyse complète et avis."
 description_longue: "Le E-bike R8SE associe un cadre ouvert en aluminium à une motorisation arrière généreuse de 750W développant 75 Nm de couple et une batterie externe amovible de 48V 15Ah (720Wh). Conçu pour supporter jusqu'à 150 kg de charge, ce vélo à assistance électrique mise sur l'accessibilité, le confort d'enjambement et une autonomie étendue de 70 à 80 km pour les trajets quotidiens comme pour les sorties de loisir."
 categories: ["velo-electrique-pour-femme","velo-electrique-haut-de-gamme"]
+en_stock: true
 image_url: "https://m.media-amazon.com/images/I/81oE6+X3xlL._AC_SL1500_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0DDP5JKPS/?tag=amazonwp0b-21"
 meta_title: "Avis E-bike R8SE"
@@ -27,6 +28,8 @@ avis_clients:
     commentaire: "Bonne puissance et conception sérieuse. Poids total élevé : Avec environ 35 kg sur la balance, le vélo reste difficile à porter dans les escaliers ou à charger seul sur un porte-vélo classique., mais une fois pris en main, l'appareil se révèle très pratique et performant."
     usage: "Usage intensif vérifié sur Amazon"
     achat_verifie: true
+satisfaction_globale:
+  total_avis: 0
 ---
 
 ## Introduction et positionnement

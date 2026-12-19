@@ -5,6 +5,7 @@ marque: "Cysum"
 description_courte: "Vélo électrique urbain en aluminium de 26 pouces avec moteur 250W et fourche suspendue, pensé pour des trajets quotidiens fluides et confortables."
 description_longue: "Le Cysum Cityrun s'adresse aux cyclistes urbains qui recherchent un vélo à assistance électrique fiable, conforme à la réglementation routière et agréable à piloter au quotidien. Doté d'un cadre léger en aluminium, d'une fourche avant suspendue, de roues de 26 pouces et d'une motorisation de 250W bridée à 25 km/h, il mise sur l'équilibre entre maniabilité, confort d'assise et facilité de prise en main."
 categories: ["velo-electrique-pour-femme"]
+en_stock: false
 image_url: "https://m.media-amazon.com/images/I/61XpMvxWhgL._AC_SL1050_.jpg"
 lien_affiliation: "https://www.amazon.fr/dp/B0D8NTSRL1/?tag=amazonwp0b-21"
 meta_title: "Avis Cysum Cityrun"
