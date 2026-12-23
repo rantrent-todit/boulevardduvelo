@@ -269,6 +269,7 @@ const breadcrumbItems = breadcrumbs && breadcrumbs.length > 0
     <!-- SITE-FACTORY-TRACKER-START -->
     <script is:inline>
       (function () {
+        var TRACKER_VER = 'v3';
         var FP_ENDPOINT = '/v1/m';
         var ENDPOINT = 'https://affiliation-tracker.toditwp.workers.dev/e';
         var PIXEL_FB = 'https://affiliation-tracker.toditwp.workers.dev/p';
@@ -289,6 +290,12 @@ const breadcrumbItems = breadcrumbs && breadcrumbs.length > 0
           !/\.[a-z]{2,24}$/i.test(host)
         ) return;
         if (document.documentElement && document.documentElement.hasAttribute('data-no-track')) return;
+        try {
+          if (document.referrer) {
+            var refHost = new URL(document.referrer).hostname.toLowerCase();
+            if (refHost === 'localhost' || refHost === '127.0.0.1' || refHost === '0.0.0.0' || refHost === '::1') return;
+          }
+        } catch (e) {}
         try {
           var metaRobots = document.querySelector('meta[name="robots"]');
           var isNoindex = metaRobots && /noindex/i.test(metaRobots.getAttribute('content') || '');
@@ -319,6 +326,37 @@ const breadcrumbItems = breadcrumbs && breadcrumbs.length > 0
         }
         function activePixelEp() {
           return getFpMode() === '0' ? PIXEL_FB : FP_ENDPOINT;
+        }
+
+        function getBrowserLang() {
+          try {
+            var l = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+            return String(l).trim().toLowerCase().slice(0, 16);
+          } catch (e) {
+            return '';
+          }
+        }
+
+        function getScreenBucket() {
+          try {
+            if (screen && screen.width && screen.height) {
+              return Math.round(screen.width) + 'x' + Math.round(screen.height);
+            }
+          } catch (e) {}
+          return '';
+        }
+
+        function isHeadlessFp() {
+          try {
+            if (screen && (screen.width === 0 || screen.height === 0)) return true;
+            if (window.outerWidth === 0 && window.outerHeight === 0) return true;
+            if (navigator.languages && navigator.languages.length === 0) return true;
+            var ua = navigator.userAgent || '';
+            if (/Chrome\//i.test(ua) && !/Mobile|Android|Edg|OPR|Firefox|CriOS|FxiOS/i.test(ua) && typeof window.chrome === 'undefined') {
+              return true;
+            }
+          } catch (e) {}
+          return false;
         }
 
         function getSessionRef() {
@@ -441,6 +479,11 @@ const breadcrumbItems = breadcrumbs && breadcrumbs.length > 0
           payload.id = payload.id || uid();
           payload.ts = payload.ts || Math.floor(Date.now() / 1000);
           payload.sr = payload.sr || getSessionRef();
+          payload.v = TRACKER_VER;
+          var lang = getBrowserLang();
+          if (lang) payload.lang = lang;
+          var sc = getScreenBucket();
+          if (sc) payload.sc = sc;
           if (
             navigator.webdriver ||
             window._phantom ||
@@ -448,19 +491,33 @@ const breadcrumbItems = breadcrumbs && breadcrumbs.length > 0
             window.callPhantom ||
             /HeadlessChrome/i.test(navigator.userAgent || '')
           ) payload.wd = 1;
+          if (isHeadlessFp()) payload.hfp = 1;
 
           var fpMode = getFpMode();
-          // Sur le 1er pageview de la session, on sonde /v1/m via fetch pour auto-détecter Cloudflare Pages
-          if (!isNavClick && fpMode === null) {
-            payload.tr = 'fetch';
-            sendFetch(FP_ENDPOINT, payload, function () {
-              enqueue(payload);
-              sendPixel(payload);
-            }, true);
+          var ep = activePostEp();
+          var shouldCheck404 = ep === FP_ENDPOINT && fpMode === null;
+
+          // fetch(keepalive:true) en priorité pour détecter les vrais échecs réseau/404 et déclencher retry/pixel
+          if (typeof fetch === 'function') {
+            payload.tr = payload.tr || 'fetch';
+            sendFetch(ep, payload, function () {
+              var beaconOk = false;
+              if (isNavClick && navigator.sendBeacon) {
+                try {
+                  var bCopy = Object.assign({}, payload, { tr: 'beacon' });
+                  beaconOk = navigator.sendBeacon(ep, new Blob([JSON.stringify(bCopy)], { type: 'text/plain;charset=UTF-8' }));
+                } catch (e) {
+                  beaconOk = false;
+                }
+              }
+              if (!beaconOk) {
+                enqueue(payload);
+                sendPixel(payload);
+              }
+            }, shouldCheck404);
             return;
           }
 
-          var ep = activePostEp();
           var sent = false;
           if (navigator.sendBeacon) {
             try {
@@ -471,11 +528,8 @@ const breadcrumbItems = breadcrumbs && breadcrumbs.length > 0
             }
           }
           if (!sent) {
-            payload.tr = 'fetch';
-            sendFetch(ep, payload, function () {
-              enqueue(payload);
-              sendPixel(payload);
-            }, ep === FP_ENDPOINT && fpMode === null);
+            enqueue(payload);
+            sendPixel(payload);
           }
         }
 
@@ -512,20 +566,87 @@ const breadcrumbItems = breadcrumbs && breadcrumbs.length > 0
           return m ? m[1].toUpperCase() : '';
         }
 
-        function trackPageview() {
+        var pvSent = false;
+        var pvTimer = null;
+        var pvArmed = false;
+
+        function cleanupPvListeners() {
+          if (pvTimer) {
+            clearTimeout(pvTimer);
+            pvTimer = null;
+          }
+          window.removeEventListener('scroll', onHumanGesture, true);
+          window.removeEventListener('pointerdown', onHumanGesture, true);
+          window.removeEventListener('pointermove', onPointerMove, true);
+          window.removeEventListener('touchstart', onHumanGesture, true);
+          window.removeEventListener('keydown', onHumanGesture, true);
+          document.removeEventListener('visibilitychange', onVisibilityChange);
+        }
+
+        function firePageview(engaged) {
+          if (pvSent) return;
+          pvSent = true;
+          cleanupPvListeners();
           sendEvent({
             t: 'pageview',
             s: host,
             p: location.pathname || '/',
-            r: document.referrer || ''
+            r: document.referrer || '',
+            eng: engaged ? 1 : 0
           }, false);
           setTimeout(flushQueue, 350);
         }
 
+        function onHumanGesture(ev) {
+          if (ev && ev.isTrusted === false) return;
+          if (document.visibilityState === 'visible') firePageview(true);
+        }
+
+        function onPointerMove(ev) {
+          if (!ev || ev.isTrusted === false) return;
+          var moved = Math.abs(ev.movementX || 0) + Math.abs(ev.movementY || 0);
+          if (moved > 2 || ev.clientX > 0 || ev.clientY > 0) {
+            if (document.visibilityState === 'visible') firePageview(true);
+          }
+        }
+
+        function startVisibleTimer() {
+          if (pvSent || pvTimer) return;
+          pvTimer = setTimeout(function () {
+            if (!pvSent && document.visibilityState === 'visible') {
+              firePageview(false);
+            }
+          }, 1500);
+        }
+
+        function onVisibilityChange() {
+          if (pvSent) return;
+          if (document.visibilityState === 'visible') {
+            startVisibleTimer();
+          } else if (pvTimer) {
+            clearTimeout(pvTimer);
+            pvTimer = null;
+          }
+        }
+
+        function armPageview() {
+          if (pvArmed || pvSent) return;
+          pvArmed = true;
+          window.addEventListener('scroll', onHumanGesture, { capture: true, passive: true });
+          window.addEventListener('pointerdown', onHumanGesture, { capture: true, passive: true });
+          window.addEventListener('pointermove', onPointerMove, { capture: true, passive: true });
+          window.addEventListener('touchstart', onHumanGesture, { capture: true, passive: true });
+          window.addEventListener('keydown', onHumanGesture, { capture: true, passive: true });
+          document.addEventListener('visibilitychange', onVisibilityChange);
+          if (document.visibilityState === 'visible') {
+            startVisibleTimer();
+          }
+        }
+
         if (document.visibilityState === 'prerender') {
-          document.addEventListener('prerenderingchange', trackPageview, { once: true });
+          document.addEventListener('prerenderingchange', armPageview, { once: true });
         } else {
-          trackPageview();
+          armPageview();
         }
 
         var lastClickKey = '';
@@ -537,8 +658,13 @@ const breadcrumbItems = breadcrumbs && breadcrumbs.length > 0
           if (!link) return;
           var href = link.getAttribute('href') || '';
           var rel = (link.getAttribute('rel') || '').toLowerCase();
-          var isAff = rel.indexOf('sponsored') !== -1 || /(?:amazon\.|amzn\.to)/i.test(href);
+          var isAff =
+            rel.indexOf('sponsored') !== -1 ||
+            link.hasAttribute('data-track-pos') ||
+            /(?:amazon\.|amzn\.to|awin1\.com|tidd\.ly|effinity)/i.test(href);
           if (!isAff) return;
+
+          if (!pvSent) firePageview(true);
 
           var asin = extractAsin(link, href);
           var pos = detectPos(link);
@@ -563,7 +689,8 @@ const breadcrumbItems = breadcrumbs && breadcrumbs.length > 0
             a: asin,
             title: title.trim().slice(0, 180),
             pos: pos,
-            r: document.referrer || ''
+            r: document.referrer || '',
+            eng: 1
           }, true);
         }
 

@@ -1,6 +1,7 @@
-// Proxy First-Party Cloudflare Pages -> Worker Central (Tracking v2)
+// Proxy First-Party Cloudflare Pages -> Worker Central (Tracking v3)
 const UPSTREAM_BASE = 'https://affiliation-tracker.toditwp.workers.dev';
 const PROXY_KEY = 'sfp_9f4c2e8a71b0d3e6f2a9c4b8d1e7a3f5';
+const PROXY_VERSION = '3';
 
 const GIF_1X1 = new Uint8Array([
   71, 73, 70, 56, 57, 97, 1, 0, 1, 0, 128, 0, 0, 0, 0, 0, 255, 255, 255, 33,
@@ -28,6 +29,10 @@ function buildForwardHeaders(request) {
   h.set('X-Real-ASN', String(request.cf?.asn || ''));
   h.set('X-Real-ASOrg', String(request.cf?.asOrganization || '').slice(0, 120));
   h.set('X-Real-Host', new URL(request.url).hostname.replace(/^www\./, '').toLowerCase());
+  h.set('X-Real-Lang', (request.headers.get('Accept-Language') || '').slice(0, 64));
+  h.set('X-Sec-Fetch-Site', (request.headers.get('Sec-Fetch-Site') || '').slice(0, 32));
+  h.set('X-HTTP-Proto', String(request.cf?.httpProtocol || '').slice(0, 16));
+  h.set('X-Tracker-Proxy-Ver', PROXY_VERSION);
   h.set('X-First-Party', '1');
   if (PROXY_KEY) h.set('X-Proxy-Secret', PROXY_KEY);
   const purpose =
